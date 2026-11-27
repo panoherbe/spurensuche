@@ -1,0 +1,872 @@
+[
+  {
+    "kennung": "1d60195c-5205-4006-8a3a-9bcef89dbd48",
+    "erstellt": "2026-11-27T21:58:33.514Z",
+    "freigegeben": "2026-11-27T21:59:08.437Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "basteibruecke"
+    ],
+    "datei": "1d60195c-5205-4006-8a3a-9bcef89dbd48.png",
+    "vorschau": "1d60195c-5205-4006-8a3a-9bcef89dbd48-vorschau.webp",
+    "sha256": "e40f774ac763fab64ba9235e61f87b5d069f2fe0a36f8b705be587c68c75dd8b"
+  },
+  {
+    "kennung": "e7836424-6ca6-4ef6-a6fb-135b36f6acfa",
+    "erstellt": "2026-11-27T21:58:34.185Z",
+    "freigegeben": "2026-11-27T21:59:08.439Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "turmkreuz",
+      "dampflok"
+    ],
+    "datei": "e7836424-6ca6-4ef6-a6fb-135b36f6acfa.png",
+    "vorschau": "e7836424-6ca6-4ef6-a6fb-135b36f6acfa-vorschau.webp",
+    "sha256": "87f4cf8b70a49f174a8c8977a566690e6969f7261584d5d8441b9df1adde561c"
+  },
+  {
+    "kennung": "230015ad-e038-44ca-8152-3a77f886077d",
+    "erstellt": "2026-11-27T21:58:34.991Z",
+    "freigegeben": "2026-11-27T21:59:08.444Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bastei",
+      "lot",
+      "schiefer-turm"
+    ],
+    "datei": "230015ad-e038-44ca-8152-3a77f886077d.png",
+    "vorschau": "230015ad-e038-44ca-8152-3a77f886077d-vorschau.webp",
+    "sha256": "693c732b71ab52511d15ef6ee50fe498e9a582273efbc573e957bc8e0e93f5b5"
+  },
+  {
+    "kennung": "09b5a85b-5976-4086-a03b-ac45c4780a88",
+    "erstellt": "2026-11-27T21:58:35.589Z",
+    "freigegeben": "2026-11-27T21:59:08.447Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh"
+    ],
+    "datei": "09b5a85b-5976-4086-a03b-ac45c4780a88.png",
+    "vorschau": "09b5a85b-5976-4086-a03b-ac45c4780a88-vorschau.webp",
+    "sha256": "554a4194c174af32fce1be692df1b444f8551e8fe358171ee7ffcef013d1fc6f"
+  },
+  {
+    "kennung": "2f2d3cc4-5e27-4361-9fbe-254a0a61eddf",
+    "erstellt": "2026-11-27T21:58:36.242Z",
+    "freigegeben": "2026-11-27T21:59:08.452Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel"
+    ],
+    "datei": "2f2d3cc4-5e27-4361-9fbe-254a0a61eddf.png",
+    "vorschau": "2f2d3cc4-5e27-4361-9fbe-254a0a61eddf-vorschau.webp",
+    "sha256": "3b027b929a9fc2dd9387762b194159078239a397dbfef774c0cd0c79db7842b0"
+  },
+  {
+    "kennung": "09a31d82-97dd-417c-b2f9-d1c5a3a5a2af",
+    "erstellt": "2026-11-27T21:58:36.894Z",
+    "freigegeben": "2026-11-27T21:59:08.457Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "09a31d82-97dd-417c-b2f9-d1c5a3a5a2af.png",
+    "vorschau": "09a31d82-97dd-417c-b2f9-d1c5a3a5a2af-vorschau.webp",
+    "sha256": "2342fe42cfa9dc540f2cdccb8209f611d1db24fb36f72237792df55b97da8790"
+  },
+  {
+    "kennung": "c9d47387-4ae5-440d-b7cb-fe71964dcc00",
+    "erstellt": "2026-11-27T21:58:37.461Z",
+    "freigegeben": "2026-11-27T21:59:08.460Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "kuppel",
+      "alter-stein",
+      "wanderschuh",
+      "felsturm",
+      "basteibruecke",
+      "abzeichen-bautzen",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "c9d47387-4ae5-440d-b7cb-fe71964dcc00.png",
+    "vorschau": "c9d47387-4ae5-440d-b7cb-fe71964dcc00-vorschau.webp",
+    "sha256": "7be38ccf5cb872ca2cd129e3d44c86f7b3eb26901d804eb52ead352897d55575"
+  },
+  {
+    "kennung": "a8607c54-b0ef-46ed-b946-8c505b297d3c",
+    "erstellt": "2026-11-27T21:58:38.223Z",
+    "freigegeben": "2026-11-27T21:59:08.467Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm"
+    ],
+    "datei": "a8607c54-b0ef-46ed-b946-8c505b297d3c.png",
+    "vorschau": "a8607c54-b0ef-46ed-b946-8c505b297d3c-vorschau.webp",
+    "sha256": "c62438e35bdc2921b05519869f5ccf86b38958e7f083925905761f5b716a59be"
+  },
+  {
+    "kennung": "4f27ca08-ba51-453c-bb27-de756e757afa",
+    "erstellt": "2026-11-27T21:58:38.919Z",
+    "freigegeben": "2026-11-27T21:59:08.471Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke"
+    ],
+    "datei": "4f27ca08-ba51-453c-bb27-de756e757afa.png",
+    "vorschau": "4f27ca08-ba51-453c-bb27-de756e757afa-vorschau.webp",
+    "sha256": "f5ca98f0cc9160f3a45e6eb28053ea0c95f6dd3d2185d9b463e8ee2745d0ae45"
+  },
+  {
+    "kennung": "b2c8743c-a805-4fe1-b908-0568f3fa897d",
+    "erstellt": "2026-11-27T21:58:39.807Z",
+    "freigegeben": "2026-11-27T21:59:08.476Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh",
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok"
+    ],
+    "datei": "b2c8743c-a805-4fe1-b908-0568f3fa897d.png",
+    "vorschau": "b2c8743c-a805-4fe1-b908-0568f3fa897d-vorschau.webp",
+    "sha256": "aa9c1a930a53c902f802923561e08dbfd877bf6af10a7a8fbbabda338a60ebcb"
+  },
+  {
+    "kennung": "486ca15c-82ce-43f6-a41d-37f30947656a",
+    "erstellt": "2026-11-27T21:58:40.468Z",
+    "freigegeben": "2026-11-27T21:59:08.481Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bastei",
+      "lot",
+      "schiefer-turm",
+      "ortsschild",
+      "ziegel",
+      "goeltzschtalbruecke",
+      "dampflok",
+      "turmkreuz",
+      "kuppel",
+      "alter-stein",
+      "wanderschuh"
+    ],
+    "datei": "486ca15c-82ce-43f6-a41d-37f30947656a.png",
+    "vorschau": "486ca15c-82ce-43f6-a41d-37f30947656a-vorschau.webp",
+    "sha256": "faaf98f55df527e5560654264e3d8cc0753fd942da4257eaf79e65e54dd1c3f4"
+  },
+  {
+    "kennung": "e599e040-2256-40ed-9830-346abd20608f",
+    "erstellt": "2026-11-27T21:58:41.082Z",
+    "freigegeben": "2026-11-27T21:59:08.485Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh"
+    ],
+    "datei": "e599e040-2256-40ed-9830-346abd20608f.png",
+    "vorschau": "e599e040-2256-40ed-9830-346abd20608f-vorschau.webp",
+    "sha256": "fe22a230c4b38ffb8ac6b7a895fefc118cfc5770ec535f84e7c09f00c8c6ce38"
+  },
+  {
+    "kennung": "10ef745d-2f4a-4f38-854c-009ea70e6d99",
+    "erstellt": "2026-11-27T21:58:41.630Z",
+    "freigegeben": "2026-11-27T21:59:08.492Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bastei"
+    ],
+    "datei": "10ef745d-2f4a-4f38-854c-009ea70e6d99.png",
+    "vorschau": "10ef745d-2f4a-4f38-854c-009ea70e6d99-vorschau.webp",
+    "sha256": "2f47425792232776c69063f79033cd6a66c654e2e119562127924e8ddb544f78"
+  },
+  {
+    "kennung": "96ed009c-4c66-4abf-adce-3a16865a6ced",
+    "erstellt": "2026-11-27T21:58:43.758Z",
+    "freigegeben": "2026-11-27T21:59:08.526Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh",
+      "alter-stein",
+      "kuppel"
+    ],
+    "datei": "96ed009c-4c66-4abf-adce-3a16865a6ced.png",
+    "vorschau": "96ed009c-4c66-4abf-adce-3a16865a6ced-vorschau.webp",
+    "sha256": "937323c38b0ab3f69720023eda419b9dc6559d8c36826f9cb9886c607dea5732"
+  },
+  {
+    "kennung": "c771fb36-95cb-45e1-bf33-6ca3be43b153",
+    "erstellt": "2026-11-27T21:58:44.349Z",
+    "freigegeben": "2026-11-27T21:59:08.531Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm"
+    ],
+    "datei": "c771fb36-95cb-45e1-bf33-6ca3be43b153.png",
+    "vorschau": "c771fb36-95cb-45e1-bf33-6ca3be43b153-vorschau.webp",
+    "sha256": "b5951b345f2057d6f1aefc4624f3fad37c0dc80733b678978b0b06986f98c98a"
+  },
+  {
+    "kennung": "3a0b45f3-c452-4bf3-8e7b-dba7983b4bc8",
+    "erstellt": "2026-11-27T21:58:44.861Z",
+    "freigegeben": "2026-11-27T21:59:08.535Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "basteibruecke",
+      "abzeichen-bautzen",
+      "abzeichen-goeltzschtal",
+      "abzeichen-frauenkirche",
+      "abzeichen-bastei",
+      "lot",
+      "schiefer-turm"
+    ],
+    "datei": "3a0b45f3-c452-4bf3-8e7b-dba7983b4bc8.png",
+    "vorschau": "3a0b45f3-c452-4bf3-8e7b-dba7983b4bc8-vorschau.webp",
+    "sha256": "72b2cb76090900cfc848467e5eef51eb4054e83db2378a6df849b4554d20108a"
+  },
+  {
+    "kennung": "2340967f-c39c-4b02-bb45-8ac16ba6ce2b",
+    "erstellt": "2026-11-27T21:58:45.546Z",
+    "freigegeben": "2026-11-27T21:59:08.540Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh",
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok"
+    ],
+    "datei": "2340967f-c39c-4b02-bb45-8ac16ba6ce2b.png",
+    "vorschau": "2340967f-c39c-4b02-bb45-8ac16ba6ce2b-vorschau.webp",
+    "sha256": "765d9514897bddce6816ba5b6c64547d8819bb3ef55498ce1e4748642547d6b2"
+  },
+  {
+    "kennung": "643b9010-74e6-4185-89b8-dbc7c2a1700e",
+    "erstellt": "2026-11-27T21:58:46.184Z",
+    "freigegeben": "2026-11-27T21:59:08.545Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei"
+    ],
+    "datei": "643b9010-74e6-4185-89b8-dbc7c2a1700e.png",
+    "vorschau": "643b9010-74e6-4185-89b8-dbc7c2a1700e-vorschau.webp",
+    "sha256": "4102fbd2afdd88a1e340c4fd97f1c47b1cef56fd6a837d24e176353625b4d65d"
+  },
+  {
+    "kennung": "d5993f7c-80cc-4d83-9e65-f17f147657ae",
+    "erstellt": "2026-11-27T21:58:46.711Z",
+    "freigegeben": "2026-11-27T21:59:08.549Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh"
+    ],
+    "datei": "d5993f7c-80cc-4d83-9e65-f17f147657ae.png",
+    "vorschau": "d5993f7c-80cc-4d83-9e65-f17f147657ae-vorschau.webp",
+    "sha256": "b49b7b8896e04d5a4859567c1b522d5acb2d1335df74a0cce2ec3168c9188535"
+  },
+  {
+    "kennung": "e5ad2e82-6170-4eb3-92da-20b18319c9e3",
+    "erstellt": "2026-11-27T21:58:47.428Z",
+    "freigegeben": "2026-11-27T21:59:08.554Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ziegel",
+      "goeltzschtalbruecke",
+      "dampflok",
+      "turmkreuz",
+      "kuppel",
+      "alter-stein",
+      "wanderschuh",
+      "felsturm",
+      "basteibruecke",
+      "abzeichen-bautzen",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "e5ad2e82-6170-4eb3-92da-20b18319c9e3.png",
+    "vorschau": "e5ad2e82-6170-4eb3-92da-20b18319c9e3-vorschau.webp",
+    "sha256": "105ed66db700385e05214b5957cf900c7eccdeee012063090970b3bece87d1e5"
+  },
+  {
+    "kennung": "bee1bf63-30ca-4896-94fa-158d630ee119",
+    "erstellt": "2026-11-27T21:58:48.078Z",
+    "freigegeben": "2026-11-27T21:59:08.558Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "bee1bf63-30ca-4896-94fa-158d630ee119.png",
+    "vorschau": "bee1bf63-30ca-4896-94fa-158d630ee119-vorschau.webp",
+    "sha256": "fb8ec5ae060e998e8a974f9e89086a883e94d440a08e12a3ba0a958b193dc0f5"
+  },
+  {
+    "kennung": "3636d5fe-8035-4273-bafc-8779153ccf8e",
+    "erstellt": "2026-11-27T21:58:48.587Z",
+    "freigegeben": "2026-11-27T21:59:08.563Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ziegel"
+    ],
+    "datei": "3636d5fe-8035-4273-bafc-8779153ccf8e.png",
+    "vorschau": "3636d5fe-8035-4273-bafc-8779153ccf8e-vorschau.webp",
+    "sha256": "d9ee3161511c112dc4c005e8b30dcc65b4e106add31605fca05ab4a0a1f29f01"
+  },
+  {
+    "kennung": "80e1bd42-f862-4977-862f-cc05d8a7dff1",
+    "erstellt": "2026-11-27T21:58:49.097Z",
+    "freigegeben": "2026-11-27T21:59:08.567Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "80e1bd42-f862-4977-862f-cc05d8a7dff1.png",
+    "vorschau": "80e1bd42-f862-4977-862f-cc05d8a7dff1-vorschau.webp",
+    "sha256": "6f1f65123eff5f0899bb52c01eddd1390977a1154d0218fd8ad59841f278cec7"
+  },
+  {
+    "kennung": "5cca190b-f7ed-43e2-9b06-fd15a7fcacf3",
+    "erstellt": "2026-11-27T21:58:49.524Z",
+    "freigegeben": "2026-11-27T21:59:08.569Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "kuppel",
+      "alter-stein",
+      "wanderschuh"
+    ],
+    "datei": "5cca190b-f7ed-43e2-9b06-fd15a7fcacf3.png",
+    "vorschau": "5cca190b-f7ed-43e2-9b06-fd15a7fcacf3-vorschau.webp",
+    "sha256": "8bd1a7ff4973b172a74214664fbbca8cd73204e54c0a89cb1b7b302e9b5c1c75"
+  },
+  {
+    "kennung": "0a158f1b-dec9-487d-85f6-1f4a6a9400a2",
+    "erstellt": "2026-11-27T21:58:50.112Z",
+    "freigegeben": "2026-11-27T21:59:08.575Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm"
+    ],
+    "datei": "0a158f1b-dec9-487d-85f6-1f4a6a9400a2.png",
+    "vorschau": "0a158f1b-dec9-487d-85f6-1f4a6a9400a2-vorschau.webp",
+    "sha256": "65ba3902daa36a00324e09328c9ff9642697388b9773b6dcfef97dab4ba5b6d5"
+  },
+  {
+    "kennung": "a869e80f-87d8-49b5-93a4-6dd5aa6345df",
+    "erstellt": "2026-11-27T21:58:50.672Z",
+    "freigegeben": "2026-11-27T21:59:08.579Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke"
+    ],
+    "datei": "a869e80f-87d8-49b5-93a4-6dd5aa6345df.png",
+    "vorschau": "a869e80f-87d8-49b5-93a4-6dd5aa6345df-vorschau.webp",
+    "sha256": "4f4b67fce1102efdf4df1048899bc402fa9e980b9e1fc8e77417145672294cb8"
+  },
+  {
+    "kennung": "fcde10f1-5b07-449b-bc2b-557b248c55ad",
+    "erstellt": "2026-11-27T21:58:53.049Z",
+    "freigegeben": "2026-11-27T21:59:08.616Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh",
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel"
+    ],
+    "datei": "fcde10f1-5b07-449b-bc2b-557b248c55ad.png",
+    "vorschau": "fcde10f1-5b07-449b-bc2b-557b248c55ad-vorschau.webp",
+    "sha256": "12a4b755103e0f29fcdeb2d8ea8e89ab9371c8fe66f3fda61d1b65e481f54fdb"
+  },
+  {
+    "kennung": "233bd7f1-a3b3-48fb-979e-a1da2021ff7c",
+    "erstellt": "2026-11-27T21:58:53.587Z",
+    "freigegeben": "2026-11-27T21:59:08.619Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "233bd7f1-a3b3-48fb-979e-a1da2021ff7c.png",
+    "vorschau": "233bd7f1-a3b3-48fb-979e-a1da2021ff7c-vorschau.webp",
+    "sha256": "a21e43236599d04a9d4f7adff38edd85231eced256a3927d762cab6686677cf1"
+  },
+  {
+    "kennung": "cd1bb127-3c4f-4455-915c-6b1e2a302071",
+    "erstellt": "2026-11-27T21:58:54.254Z",
+    "freigegeben": "2026-11-27T21:59:08.623Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "kuppel",
+      "alter-stein",
+      "wanderschuh",
+      "felsturm",
+      "basteibruecke",
+      "abzeichen-bautzen",
+      "abzeichen-goeltzschtal",
+      "abzeichen-frauenkirche",
+      "abzeichen-bastei",
+      "lot",
+      "schiefer-turm"
+    ],
+    "datei": "cd1bb127-3c4f-4455-915c-6b1e2a302071.png",
+    "vorschau": "cd1bb127-3c4f-4455-915c-6b1e2a302071-vorschau.webp",
+    "sha256": "2a3ff353d8543ce0c93bf227d2688c7a1fed6a0f2e4fc29d7d3516f01557a3d7"
+  },
+  {
+    "kennung": "c5ca2df2-83cf-4923-8aad-11d507e30597",
+    "erstellt": "2026-11-27T21:58:54.919Z",
+    "freigegeben": "2026-11-27T21:59:08.628Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh",
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm"
+    ],
+    "datei": "c5ca2df2-83cf-4923-8aad-11d507e30597.png",
+    "vorschau": "c5ca2df2-83cf-4923-8aad-11d507e30597-vorschau.webp",
+    "sha256": "a9dd0bfc4ac43984ac0d0b91318c59649a814a365e3997dae70c884bd50bb1b2"
+  },
+  {
+    "kennung": "0a628b26-939b-4174-a2b7-92fc08290fce",
+    "erstellt": "2026-11-27T21:58:55.342Z",
+    "freigegeben": "2026-11-27T21:59:08.631Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "kuppel"
+    ],
+    "datei": "0a628b26-939b-4174-a2b7-92fc08290fce.png",
+    "vorschau": "0a628b26-939b-4174-a2b7-92fc08290fce-vorschau.webp",
+    "sha256": "65a163162ed230a1a27f43624336ff411759fcee8e86eee340d5af30f384f3b9"
+  },
+  {
+    "kennung": "08455bb8-f87f-4756-b808-e9811e8aac8b",
+    "erstellt": "2026-11-27T21:58:55.932Z",
+    "freigegeben": "2026-11-27T21:59:08.637Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ortsschild",
+      "schiefer-turm"
+    ],
+    "datei": "08455bb8-f87f-4756-b808-e9811e8aac8b.png",
+    "vorschau": "08455bb8-f87f-4756-b808-e9811e8aac8b-vorschau.webp",
+    "sha256": "4ff7681db94e22c089e1676af3bc02ffd6142b7784812cd904ea75053f8ba3db"
+  },
+  {
+    "kennung": "987a91fe-a7f8-4555-bb05-2ece6cbdd0c0",
+    "erstellt": "2026-11-27T21:58:56.454Z",
+    "freigegeben": "2026-11-27T21:59:08.640Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "basteibruecke",
+      "abzeichen-bautzen",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "987a91fe-a7f8-4555-bb05-2ece6cbdd0c0.png",
+    "vorschau": "987a91fe-a7f8-4555-bb05-2ece6cbdd0c0-vorschau.webp",
+    "sha256": "102f1bd639570e0aad4c34a3d811fb56e3c9a8c2baf1e51cceb256a59d1d0a2b"
+  },
+  {
+    "kennung": "8243d216-9fbc-4b41-9075-6e7f97983cd9",
+    "erstellt": "2026-11-27T21:58:57.004Z",
+    "freigegeben": "2026-11-27T21:59:08.644Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok"
+    ],
+    "datei": "8243d216-9fbc-4b41-9075-6e7f97983cd9.png",
+    "vorschau": "8243d216-9fbc-4b41-9075-6e7f97983cd9-vorschau.webp",
+    "sha256": "55f58f0aad2b305240669c44054dd567cfeb7cb6159d3f9267a998e774d822aa"
+  },
+  {
+    "kennung": "239bec7f-47d3-4e3f-863b-fe4e318e2147",
+    "erstellt": "2026-11-27T21:58:57.593Z",
+    "freigegeben": "2026-11-27T21:59:08.649Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei"
+    ],
+    "datei": "239bec7f-47d3-4e3f-863b-fe4e318e2147.png",
+    "vorschau": "239bec7f-47d3-4e3f-863b-fe4e318e2147-vorschau.webp",
+    "sha256": "9190b9c2cb12b15d13b3f83dc3a4359e6018cf8117cf78ee451381327a86003c"
+  },
+  {
+    "kennung": "a33717a9-5e96-46e1-aad3-6baa23af386e",
+    "erstellt": "2026-11-27T21:58:58.068Z",
+    "freigegeben": "2026-11-27T21:59:08.652Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh"
+    ],
+    "datei": "a33717a9-5e96-46e1-aad3-6baa23af386e.png",
+    "vorschau": "a33717a9-5e96-46e1-aad3-6baa23af386e-vorschau.webp",
+    "sha256": "3ddb3e58dcaa23c336ae7f948d3d661d04f967330f99627dee391bd864f5e60e"
+  },
+  {
+    "kennung": "24dc3b37-0f35-474a-a05e-059d178b7b56",
+    "erstellt": "2026-11-27T21:58:58.650Z",
+    "freigegeben": "2026-11-27T21:59:08.658Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "ziegel",
+      "goeltzschtalbruecke",
+      "dampflok",
+      "turmkreuz",
+      "kuppel",
+      "alter-stein",
+      "wanderschuh"
+    ],
+    "datei": "24dc3b37-0f35-474a-a05e-059d178b7b56.png",
+    "vorschau": "24dc3b37-0f35-474a-a05e-059d178b7b56-vorschau.webp",
+    "sha256": "90654f8a21a0f953a572d418a50055438d2fa6f7facb4ec2f3d16d58d780bf62"
+  },
+  {
+    "kennung": "0fa675e4-e767-4a6e-b361-a859d10e00ee",
+    "erstellt": "2026-11-27T21:58:59.304Z",
+    "freigegeben": "2026-11-27T21:59:08.663Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "0fa675e4-e767-4a6e-b361-a859d10e00ee.png",
+    "vorschau": "0fa675e4-e767-4a6e-b361-a859d10e00ee-vorschau.webp",
+    "sha256": "b2643c5a1479f6ae6c755698c60fe81b0527759649f85ac5ecc9e56182a87370"
+  },
+  {
+    "kennung": "bd1cd3e7-af9f-4313-85eb-8864f5d51767",
+    "erstellt": "2026-11-27T21:58:59.977Z",
+    "freigegeben": "2026-11-27T21:59:08.668Z",
+    "art": "item-collage",
+    "herkunft": "schule",
+    "items": [
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh",
+      "alter-stein",
+      "kuppel"
+    ],
+    "datei": "bd1cd3e7-af9f-4313-85eb-8864f5d51767.png",
+    "vorschau": "bd1cd3e7-af9f-4313-85eb-8864f5d51767-vorschau.webp",
+    "sha256": "7beb3684c45254e3a3fa15dd1379fb0fe888e0e62644f0b6c0d91a9186070ea4"
+  },
+  {
+    "kennung": "250fcb63-aee6-48e6-96e5-63c3f9de54eb",
+    "erstellt": "2026-11-27T21:59:02.374Z",
+    "freigegeben": "2026-11-27T21:59:08.250Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "basteibruecke"
+    ],
+    "datei": "250fcb63-aee6-48e6-96e5-63c3f9de54eb.png",
+    "vorschau": "250fcb63-aee6-48e6-96e5-63c3f9de54eb-vorschau.webp",
+    "sha256": "4d1283eac858cf68bbf057b53ea3eeb793478c8e8f614d3326fe0ee346525f1a"
+  },
+  {
+    "kennung": "7f844394-0170-489e-b0d0-0d7037bc0647",
+    "erstellt": "2026-11-27T21:59:02.911Z",
+    "freigegeben": "2026-11-27T21:59:08.273Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "turmkreuz",
+      "dampflok"
+    ],
+    "datei": "7f844394-0170-489e-b0d0-0d7037bc0647.png",
+    "vorschau": "7f844394-0170-489e-b0d0-0d7037bc0647-vorschau.webp",
+    "sha256": "6a41371a1117c0948bdcad1290057e98949d220ab352bc6ecb07110c58eb4aec"
+  },
+  {
+    "kennung": "c3189250-0c7a-4c60-8998-66ca5ed053e0",
+    "erstellt": "2026-11-27T21:59:03.423Z",
+    "freigegeben": "2026-11-27T21:59:08.289Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "abzeichen-bastei",
+      "lot",
+      "schiefer-turm"
+    ],
+    "datei": "c3189250-0c7a-4c60-8998-66ca5ed053e0.png",
+    "vorschau": "c3189250-0c7a-4c60-8998-66ca5ed053e0-vorschau.webp",
+    "sha256": "64055874f121b1458236cc5161c6770d7a8406788c8a4b89c06dd9a9f415a005"
+  },
+  {
+    "kennung": "94fe769b-d43d-475b-b150-be255161a752",
+    "erstellt": "2026-11-27T21:59:03.920Z",
+    "freigegeben": "2026-11-27T21:59:08.312Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "abzeichen-bautzen",
+      "basteibruecke",
+      "felsturm",
+      "wanderschuh"
+    ],
+    "datei": "94fe769b-d43d-475b-b150-be255161a752.png",
+    "vorschau": "94fe769b-d43d-475b-b150-be255161a752-vorschau.webp",
+    "sha256": "af0cc4a9913c175d44b59fdb4faaa44779e004bc929bea57d0a995e994094aa3"
+  },
+  {
+    "kennung": "20d3af69-e96b-4f20-853a-6f2d23640437",
+    "erstellt": "2026-11-27T21:59:04.578Z",
+    "freigegeben": "2026-11-27T21:59:08.337Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel"
+    ],
+    "datei": "20d3af69-e96b-4f20-853a-6f2d23640437.png",
+    "vorschau": "20d3af69-e96b-4f20-853a-6f2d23640437-vorschau.webp",
+    "sha256": "d6c300c4f7f71fd1a42cfd4bf63025b6e3552d3c3f92aa7373f20259681b35e9"
+  },
+  {
+    "kennung": "e3bab338-7312-4632-ba1e-bfe6aaaebfe4",
+    "erstellt": "2026-11-27T21:59:05.115Z",
+    "freigegeben": "2026-11-27T21:59:08.357Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "e3bab338-7312-4632-ba1e-bfe6aaaebfe4.png",
+    "vorschau": "e3bab338-7312-4632-ba1e-bfe6aaaebfe4-vorschau.webp",
+    "sha256": "75c38d147c78b48ebfd55a8a25e11c5d14a0262b63c148b1be20d71f6048d64d"
+  },
+  {
+    "kennung": "e028e4dd-e8f8-43a0-8482-4d998861fca8",
+    "erstellt": "2026-11-27T21:59:05.670Z",
+    "freigegeben": "2026-11-27T21:59:08.384Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "kuppel",
+      "alter-stein",
+      "wanderschuh",
+      "felsturm",
+      "basteibruecke",
+      "abzeichen-bautzen",
+      "abzeichen-goeltzschtal"
+    ],
+    "datei": "e028e4dd-e8f8-43a0-8482-4d998861fca8.png",
+    "vorschau": "e028e4dd-e8f8-43a0-8482-4d998861fca8-vorschau.webp",
+    "sha256": "6398c22f1ed3c408d14af79f3b1a5e203f6f7f2d148374e8f4ec4391b98978fc"
+  },
+  {
+    "kennung": "65340269-d989-4008-b74a-8c0ea95e7dae",
+    "erstellt": "2026-11-27T21:59:06.363Z",
+    "freigegeben": "2026-11-27T21:59:08.402Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "alter-stein",
+      "kuppel",
+      "turmkreuz",
+      "dampflok",
+      "goeltzschtalbruecke",
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm"
+    ],
+    "datei": "65340269-d989-4008-b74a-8c0ea95e7dae.png",
+    "vorschau": "65340269-d989-4008-b74a-8c0ea95e7dae-vorschau.webp",
+    "sha256": "30aae4db9ee6c550879ab3f2264a81f404eacf19818207b74f6fc7a29a135234"
+  },
+  {
+    "kennung": "65d16731-a2e9-476a-9805-73dcb593faf3",
+    "erstellt": "2026-11-27T21:59:06.893Z",
+    "freigegeben": "2026-11-27T21:59:08.428Z",
+    "art": "item-collage",
+    "herkunft": "familie",
+    "items": [
+      "ziegel",
+      "ortsschild",
+      "schiefer-turm",
+      "lot",
+      "abzeichen-bastei",
+      "abzeichen-frauenkirche",
+      "abzeichen-goeltzschtal",
+      "abzeichen-bautzen",
+      "basteibruecke"
+    ],
+    "datei": "65d16731-a2e9-476a-9805-73dcb593faf3.png",
+    "vorschau": "65d16731-a2e9-476a-9805-73dcb593faf3-vorschau.webp",
+    "sha256": "71c03772bdbfcdb434d7e6922b937134deff7184385eaa9c91349f185e7c57d7"
+  }
+]

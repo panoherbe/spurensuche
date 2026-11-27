@@ -1,0 +1,114 @@
+{
+  "simuliert": true,
+  "hinweis": "Lehrkraft, Gruppen, Familien und Bilder sind simuliert (skriptgesteuert); die Bilder erzeugt das Collage-Modul der App aus den echten Sammelstücken.",
+  "wiederholteUebertragung": {
+    "status": 200,
+    "neu": false
+  },
+  "bildbeitraege": {
+    "erzeugt": 57,
+    "schule": 48,
+    "familie": 9,
+    "freigegeben": 48,
+    "abgelehnt": 6,
+    "wartet": 3,
+    "pngBytes": {
+      "min": 1328442,
+      "max": 3443572,
+      "summe": 139786047
+    },
+    "vorschau": {
+      "typen": [
+        "image/webp"
+      ],
+      "maxBytes": 36732
+    },
+    "stueckeJeBild": {
+      "min": 1,
+      "max": 12
+    },
+    "erzeugenMs": {
+      "median": 393,
+      "max": 1128
+    }
+  },
+  "quelle": {
+    "ausstellungEintraege": 48,
+    "ausstellungSeiten": 5
+  },
+  "export": {
+    "zipBytes": 124269298,
+    "dateien": 195,
+    "nutzlastBytes": 124200421,
+    "inhaltsdateien": 95,
+    "bildbeitraege": 48,
+    "bilddateien": 96,
+    "csvZeilen": 48,
+    "bagit": {
+      "ok": true,
+      "fehler": 0
+    },
+    "vollstaendig": {
+      "fehlen": 0,
+      "zuViel": 0,
+      "nichtFreigegebeneKennungenImPaket": 0,
+      "gruppennamenImBildteil": 0
+    },
+    "bytesWieUebertragen": 48,
+    "metadatenGleich": 48,
+    "dauerMs": 2269,
+    "pruefungMs": 748
+  },
+  "exportAusstellung": {
+    "zipBytes": 119890753,
+    "dateien": 100,
+    "nutzlastBytes": 119852850,
+    "inhaltsdateien": 0,
+    "bildbeitraege": 48,
+    "bilddateien": 96,
+    "csvZeilen": 48,
+    "bagit": {
+      "ok": true,
+      "fehler": 0
+    },
+    "vollstaendig": {
+      "fehlen": 0,
+      "zuViel": 0,
+      "nichtFreigegebeneKennungenImPaket": 0,
+      "gruppennamenImBildteil": 0
+    },
+    "bytesWieUebertragen": 48,
+    "metadatenGleich": 48,
+    "dauerMs": 2193
+  },
+  "uebernahme": {
+    "dateien": 95,
+    "bildbeitraege": 48,
+    "dauerMs": 1168,
+    "inhaltFehler": 0,
+    "ausstellung": {
+      "eintraege": 48,
+      "seiten": 5,
+      "kennungenGleich": true,
+      "adressenGleich": 48,
+      "bilderUndMetadatenGleich": 48
+    }
+  },
+  "zweiterExport": {
+    "dateien": 195,
+    "bagitOk": true,
+    "alleDateienGleich": true,
+    "verglichen": 195,
+    "abweichend": []
+  },
+  "gegenprobe": {
+    "veraendertesByte": 1,
+    "erkannt": true,
+    "meldungen": 1,
+    "uebernahmeVerweigert": true,
+    "bildbeitraegeDanach": 0
+  },
+  "zeitpunkt": "2026-11-27T21:59:22.370Z",
+  "format": "BagIt 1.0 (RFC 8493) in ZIP, SHA-256 je Datei",
+  "fehler": []
+}

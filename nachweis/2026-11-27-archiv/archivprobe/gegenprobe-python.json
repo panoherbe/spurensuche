@@ -1,0 +1,31 @@
+{
+  "werkzeug": "Python 3.12.3, nur Standardbibliothek",
+  "pakete": [
+    {
+      "paket": "spurensuche-archiv.zip",
+      "ok": true,
+      "fehler": [],
+      "dateienNutzlast": 195,
+      "bytesNutzlast": 124200421,
+      "sha256Gleich": 195,
+      "tagdateienGleich": 3,
+      "bildbeitraege": 48,
+      "png2048": 48,
+      "vorschauen": 48,
+      "indexEintraege": 48
+    },
+    {
+      "paket": "ausstellung-archiv.zip",
+      "ok": true,
+      "fehler": [],
+      "dateienNutzlast": 100,
+      "bytesNutzlast": 119852850,
+      "sha256Gleich": 100,
+      "tagdateienGleich": 3,
+      "bildbeitraege": 48,
+      "png2048": 48,
+      "vorschauen": 48,
+      "indexEintraege": 48
+    }
+  ]
+}

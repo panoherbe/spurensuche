@@ -1,0 +1,4 @@
+archivprobe=0
+sha256sum_spurensuche-archiv=0
+sha256sum_ausstellung-archiv=0
+gegenprobe_python=0

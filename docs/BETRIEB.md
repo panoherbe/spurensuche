@@ -150,7 +150,9 @@ gelöscht; freigegebene bleiben ohne Bezug zur Gruppe für die Ausstellung.
 In der Verwaltung: „Archiv herunterladen“ (BagIt nach RFC 8493: Inhalte, Konfiguration ohne Geheimnisse,
 freigegebene Bildbeiträge, jede Datei mit SHA-256) oder „Vollständiger Export“ (zusätzlich Gruppendaten als JSON und
 CSV). Übernahme in eine leere Instanz: `server/archiv.js` (`importiereArchiv`), geprüft im Test
-„Archiv: Export, Übernahme in eine leere Instanz, gleiche Prüfsummen“. Nach der Übergabe die alte Instanz mit
+„Archiv: Export, Übernahme in eine leere Instanz, gleiche Prüfsummen“. Probe mit 48 freigegebenen Bildbeiträgen,
+Gegenprobe mit `sha256sum -c` und Fehlerprobe: `tools/archivprobe.sh` (Docker),
+[Ergebnis vom 27.11.2026](../nachweis/2026-11-27-archiv/LIESMICH.md). Nach der Übergabe die alte Instanz mit
 `docker compose down -v` samt Volume löschen.
 
 ## Störungen

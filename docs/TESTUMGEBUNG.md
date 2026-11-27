@@ -40,6 +40,11 @@ docker compose -p spur-bt -f compose.betrieb.yaml down -v
 Werkzeug `betrieb/spur` und Betriebsdienst gegen echte Container (eigene Testinstanz auf Port 18090, räumt auf):
 `tools/betriebstest.sh nachweis/tmp`.
 
+Archivprobe mit Bildbeiträgen (echte Collagen aus dem Collage-Modul, Freigabe, Export, Übernahme in eine leere
+Instanz, Abgleich über die Ausstellungs-Schnittstelle, Gegenprobe mit `sha256sum -c` und in Python, Fehlerprobe):
+`tools/archivprobe.sh nachweis/tmp-archiv`. Die ZIP-Pakete (über 100 MB) bleiben im Ordner und kommen nicht ins
+Repository.
+
 ## Gegenprobe der Anmeldung mit Keycloak
 
 ```bash
