@@ -3,7 +3,7 @@
 Kurz: 48 freigegebene Bildbeiträge gingen in das Archivpaket. Sie wurden in eine leere Instanz übernommen und sind
 dort unter denselben Kennungen Byte für Byte gleich abrufbar. Ein zweiter Export ergab dieselben 195 Prüfsummen.
 Abgelehnte und wartende Bilder waren nicht im Paket. Lehrkraft, Gruppen, Familien und Bilder sind **simuliert**: Ein
-Programm spielt sie nach.
+Programm spielt sie nach. Ein MB sind hier 1.000.000 Byte.
 
 Die erste Archivprobe (`../2026-11-15-gesamt/archiv.json`) lief auf der Datenbank des Lasttests. Dort war kein
 Bildbeitrag freigegeben (`bildbeitraege: 0`). Diese Probe schließt die Lücke. App und Server sind dabei unverändert;

@@ -6,12 +6,15 @@
 #      Alpine-Container.
 #   3. Unabhängiger Prüfer in Python, nur Standardbibliothek (tools/bagit-gegenprobe.py).
 # Aufruf: tools/archivprobe.sh nachweis/<datum>-archiv     (unter flock starten, damit keine andere Messung mitläuft)
+# Umgebung: STAND (Commit der Code-Kopie für stand.txt; ohne Angabe der Commit des Klons, sonst „unbekannt“)
 set -uo pipefail
 ZIEL="${1:?Zielordner, z. B. nachweis/2026-11-27-archiv}"
 mkdir -p "$ZIEL/archivprobe"
+ZIEL="$(cd "$ZIEL" && pwd)"; ZIEL="${ZIEL#"$PWD"/}"   # relativ zum Repository: der Prüfcontainer sieht es unter /app
+STAND="${STAND:-$(git rev-parse --short HEAD 2>/dev/null || echo unbekannt)}"
 export UID_GID="$(id -u):$(id -g)"
 : > "$ZIEL/rueckgaben.txt"
-echo "${STAND:-unbekannt}" > "$ZIEL/stand.txt"
+echo "$STAND" > "$ZIEL/stand.txt"
 uptime > "$ZIEL/rechner-vorher.txt"; nproc >> "$ZIEL/rechner-vorher.txt"
 ergebnis() { echo "$2=$1" >> "$ZIEL/rueckgaben.txt"; echo "== $(date -u +%H:%M:%S) $2: Rückgabe $1"; }
 
