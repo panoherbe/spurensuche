@@ -16,3 +16,5 @@ nachweis/2026-11-15/betrieb/browser/konzept/
 nachweis/2026-11-15/nach-merge/browser/bilder/
 # Bildschirmfotos aller Messläufe bleiben lokal; ins Repository kommen nur die Bilder für das README (browser/konzept)
 nachweis/*/browser/bilder/
+# Archivprobe: die ZIP-Pakete selbst (über 100 MB) bleiben auf dem Messrechner; ins Repository kommen Manifest und Ergebnis
+nachweis/*/archivprobe/*.zip
