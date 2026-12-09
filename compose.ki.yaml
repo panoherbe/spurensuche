@@ -21,7 +21,7 @@ services:
       HOME: /tmp
       TORCHINDUCTOR_CACHE_DIR: /tmp/inductor
     tmpfs:
-      - /tmp:mode=1777
+      - /tmp:mode=1777,exec   # Triton legt übersetzte Module in /tmp ab und lädt sie von dort
     volumes:
       - ${HF_HOME_HOST:?Zwischenspeicher mit black-forest-labs/FLUX.2-klein-4B}:/hf:ro
     deploy:
