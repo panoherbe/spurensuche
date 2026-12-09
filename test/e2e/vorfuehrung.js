@@ -132,6 +132,16 @@ await schritt('Vorführung: Bild für die Ausstellung mit Reglern (Abschlussaufg
   await axe(spiel, 'v-bild-regler');
 });
 
+await schritt('Vorführung: KI-Bild aus Bausteinen (vorab erzeugtes Beispielbild, simuliert)', async () => {
+  await warteText(spiel, 'KI-Bild ausprobieren', 10000);
+  await klick(spiel, 'KI-Bild malen lassen', 'button');
+  await spiel.warte(`document.querySelector('.ki-bereich')?.dataset.kiErgebnis && document.querySelector('.ki-bereich').dataset.kiErgebnis !== 'laeuft'`, 35000);
+  messung.kiBild = await js(spiel, `(() => { const e = document.querySelector('.ki-bereich'); return { ergebnis: e.dataset.kiErgebnis, ms: Number(e.dataset.kiMs), marke: e.querySelector('.ki-marke')?.textContent ?? null, auftrag: e.querySelector('.ki-ergebnis .ki-auftrag')?.textContent ?? null, hinweis: e.querySelector('.ki-ergebnis .leise')?.textContent ?? null }; })()`);
+  if (messung.kiBild.ergebnis !== 'bild' || messung.kiBild.marke !== 'KI-generiert' || !/simuliert/.test(messung.kiBild.hinweis ?? '')) throw new Error(`KI-Bild in der Vorführung: ${JSON.stringify(messung.kiBild)}`);
+  await foto(spiel, 'v15-ki-bild');
+  await axe(spiel, 'v-ki-bild');
+});
+
 const dunkel = await seite({ breite: 390, hoehe: 844, mobil: true, dunkel: true, kontext: await neuerKontext() });
 await schritt('Vorführung: Telefon dunkel', async () => {
   await dunkel.gehe(`${VORF}/index.html`);

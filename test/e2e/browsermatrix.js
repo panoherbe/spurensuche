@@ -182,7 +182,19 @@ for (const [name, typ] of [['chromium', chromium], ['firefox', firefox], ['webki
   });
   const s2 = await kontext2.newPage();
   s2.on('pageerror', (e) => p.konsole.push(`Ausnahme: ${e.message}`));
-  await schritt(p, 'QR-Scan in der App (Kamera simuliert)', async () => {
+  // Kann dieser Browser im Prüfcontainer überhaupt einen Bildstrom abspielen? (WebKit unter Linux ohne Medienausgabe
+  // spielt einen MediaStream im video-Element nicht ab; dann ist der Kamera-Weg hier nicht prüfbar, der Decoder schon.)
+  await s2.goto(`${APP}/app/js/kern/qr.js`);
+  p.bildstrom = await s2.evaluate(async () => {
+    const c = document.createElement('canvas'); c.width = 64; c.height = 48; c.getContext('2d').fillRect(0, 0, 8, 8);
+    const v = document.createElement('video'); v.muted = true; v.srcObject = c.captureStream(10);
+    try { await Promise.race([v.play(), new Promise((_, nein) => setTimeout(() => nein(new Error('spielt nicht ab')), 5000))]); return { spielt: true }; }
+    catch (e) { return { spielt: false, grund: String(e.message ?? e) }; }
+  }).catch((e) => ({ spielt: false, grund: e.message.split('\n')[0] }));
+  if (!p.bildstrom.spielt) {
+    p.schritte.push({ name: 'QR-Scan in der App (Kamera simuliert)', ok: null, nichtPruefbar: `Bildstrom im video-Element spielt in diesem Browser-Build nicht ab (${p.bildstrom.grund}); Kamera-Weg hier nicht prüfbar, Decoder in Schritt 1 geprüft` });
+    console.log('  – QR-Scan in der App: hier nicht prüfbar (Bildstrom spielt nicht ab)');
+  } else await schritt(p, 'QR-Scan in der App (Kamera simuliert)', async () => {
     await s2.goto(`${APP}/`);
     await warteText(s2, 'Wie spielt ihr?');
     await klick(s2, 'Als Familie oder Gruppe');
@@ -281,7 +293,7 @@ for (const [name, typ] of [['chromium', chromium], ['firefox', firefox], ['webki
 
 proxy.close();
 ergebnis.zeitpunkt = new Date().toISOString();
-ergebnis.zusammenfassung = Object.fromEntries(Object.entries(ergebnis.browser).map(([n, p]) => [n, { version: p.version, schritte: `${p.schritte.filter((s) => s.ok).length} von ${p.schritte.length}`, fehler: p.fehler.length, qrWeg: p.qr?.weg ?? null }]));
+ergebnis.zusammenfassung = Object.fromEntries(Object.entries(ergebnis.browser).map(([n, p]) => [n, { version: p.version, schritte: `${p.schritte.filter((s) => s.ok).length} von ${p.schritte.filter((s) => s.ok !== null).length}`, nichtPruefbar: p.schritte.filter((s) => s.ok === null).map((s) => s.name), fehler: p.fehler.length, qrWeg: p.qr?.weg ?? null }]));
 writeFileSync(join(AUSGABE, 'browsermatrix.json'), JSON.stringify(ergebnis, null, 2));
 console.log('\n', JSON.stringify(ergebnis.zusammenfassung, null, 2));
 const fehler = Object.values(ergebnis.browser).flatMap((p) => p.fehler);

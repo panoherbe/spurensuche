@@ -1,7 +1,8 @@
 # Abhängigkeiten und Lizenzen
 
 Kurz: Zur Laufzeit braucht die Anwendung nur Node.js (mit eingebautem SQLite) im Container und einen Browser auf
-dem Gerät. Es gibt keine npm-Pakete, keine Cloud-Dienste und keine laufenden Lizenzkosten. Werkzeuge, die nur zum
+dem Gerät. Es gibt keine npm-Pakete, keine Cloud-Dienste und keine laufenden Lizenzkosten. Im Browser kommt eine
+einzige fremde Datei mit: der QR-Decoder jsQR für Browser ohne eingebaute QR-Erkennung. Werkzeuge, die nur zum
 Prüfen dienen, stehen getrennt.
 
 ## Laufzeit
@@ -13,6 +14,7 @@ Prüfen dienen, stehen getrennt.
 | Alpine Linux (Basis des Images) | Alpine Linux | verschiedene freie Lizenzen | Betriebssystem im Container | Debian (`node:24-bookworm-slim`) | keiner |
 | Docker Engine / Compose | Docker, Moby-Projekt | Apache-2.0 | Bereitstellung | Podman, systemd mit Node.js | gering |
 | Browser des Geräts | – | – | App, Service Worker, IndexedDB, Web Speech API (Vorlesen), BarcodeDetector (QR, wo vorhanden) | – | – |
+| jsQR 1.4.0 (`app/js/fremd/jsQR.js`, unverändert aus dem npm-Paket, SHA-256 `bc40c8a1…0859`) | Cosmo Wolfe und Beitragende | Apache-2.0 (`app/js/fremd/LICENSE-jsQR.txt`) | QR-Scan per Kamera in Browsern ohne eingebaute Erkennung (Safari/iPadOS, Firefox, Chrome unter Windows und Linux); wird erst bei Bedarf geladen | jeder andere QR-Decoder in JavaScript oder WebAssembly | gering: eine Funktion in `app/js/ortspruefung.js` |
 
 Keine Komponente wird über eine proprietäre Schnittstelle angesprochen. Vorlesen nutzt die Sprachausgabe des
 Geräts; ohne deutsche Stimme bleibt der Knopf verborgen.
@@ -36,6 +38,14 @@ Geräts; ohne deutsche Stimme bleibt der Knopf verborgen.
 |---|---|---|
 | `chromedp/headless-shell` (Chrome ohne Oberfläche) | BSD-3-Clause (Chromium) | Browser-Prüfläufe in `test/e2e/` |
 | axe-core 4.10.2 (zur Laufzeit des Prüflaufs von jsDelivr geladen) | MPL-2.0 | Barrierefreiheitsprüfung |
+| Playwright 1.65.2 (Image `mcr.microsoft.com/playwright:v1.65.2-noble`, npm `playwright-core`) mit Chromium, Firefox und WebKit | Apache-2.0 | Browser-Matrix `test/e2e/browsermatrix.js` (`compose.browser.yaml`) |
+
+## Nur für Option 1 (KI-Bild, getrennter Dienst)
+
+| Komponente | Lizenz | Wofür |
+|---|---|---|
+| FLUX.2 [klein] 4B (`black-forest-labs/FLUX.2-klein-4B`) | Apache-2.0 | Bildmodell; die erzeugten Bilder sind frei nutzbar |
+| PyTorch 2.11, diffusers 0.43, transformers 5.27, accelerate, bitsandbytes, Pillow (`tools/ki/Dockerfile`) | BSD-3-Clause, Apache-2.0, MIT, HPND | KI-Bilddienst `tools/ki-dienst.py`; nicht Teil der App, über `SPUR_KI_DIENST` austauschbar |
 
 ## Prüfen, dass es so bleibt
 

@@ -113,9 +113,9 @@ eigene Illustrationen kommen in einem Projekt dazu.
   Fachseite und werden über dasselbe Format eingespielt.
 - **Schulanmeldung:** gegen einen Testanbieter (Keycloak) geprüft. Die Vorgaben des Betreibers werden im Projekt
   eingebaut.
-- **QR-Code in der App:** nutzt die eingebaute Erkennung des Browsers (etwa Chrome auf Android, ChromeOS und macOS).
-  Sonst, etwa auf Windows-Laptops, dem iPad und in Firefox, liest die Kamera-App den Code, oder die Gruppe tippt den
-  Code vom Schild ein.
+- **QR-Code in der App:** nutzt die eingebaute Erkennung des Browsers, wo es sie gibt (Chrome auf Android, ChromeOS
+  und macOS), sonst den mitgelieferten Decoder jsQR (Apache-2.0). Im Prüflauf mit nachgestellter Kamera gemessen, nicht
+  mit einer echten Kamera auf einem iPad.
 - **Prüfungen von außen:** axe-core findet nur einen Teil der Barrierefreiheitsprobleme; ein Audit nach EN 301 549 und
   ein Penetrationstest gehören zu einem Projekt.
 - **Lasttest:** Server und Netz liefen im selben Rechner; Funknetze an Schulen und echte Endgeräte waren nicht Teil der

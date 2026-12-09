@@ -16,6 +16,12 @@ services:
     user: "${UID_GID:-1000:1000}"
     environment:
       HF_HOME: /hf
+      # ohne Eintrag in /etc/passwd braucht PyTorch einen Namen und einen beschreibbaren Zwischenspeicher
+      USER: spur
+      HOME: /tmp
+      TORCHINDUCTOR_CACHE_DIR: /tmp/inductor
+    tmpfs:
+      - /tmp:mode=1777
     volumes:
       - ${HF_HOME_HOST:?Zwischenspeicher mit black-forest-labs/FLUX.2-klein-4B}:/hf:ro
     deploy:

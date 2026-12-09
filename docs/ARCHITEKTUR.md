@@ -73,8 +73,8 @@ flowchart LR
 
 ## Grenzen dieses Prototyps
 
-- QR-Erkennung in der App nutzt die eingebaute Erkennung des Browsers (Chrome, Edge, Android, ChromeOS). Auf iPad und
-  in Firefox scannt die Kamera-App den Code oder die Gruppe tippt den Code vom Schild ein.
+- QR-Erkennung in der App: eingebaute Erkennung des Browsers, wo vorhanden; sonst der mitgelieferte Decoder jsQR
+  (`app/js/fremd/`, erst bei Bedarf geladen, offline verfügbar). Ohne Kamera bleiben Code vom Schild und GPS.
 - Die Anmeldung ist gegen eine Attrappe und gegen Keycloak geprüft; die Vorgaben eines bestimmten schulischen
   Anmeldedienstes (Merkmale, Rollen) kommen beim Anbinden über die Konfiguration hinzu.
 - Ein Gerät je Gruppe ist der vorgesehene Fall; mehrere Geräte einer Gruppe übertragen zusammen, sehen aber jeweils
