@@ -2,13 +2,13 @@
 
 Kurz: So wird aus jedem Workshop eine sichtbare Entscheidung. Rückmeldungen kommen aus drei Quellen: aus der App (drei
 Fragen nach jedem Spiel, ohne Namen), aus dem Beobachtungsbogen und von den Ideenkarten. Alles landet im
-Änderungsbericht, spätestens fünf Werktage nach dem Workshop; die Auftraggeberin gibt ihn frei.
+Änderungsbericht, spätestens fünf Werktage nach dem Workshop; der Auftraggeber gibt ihn frei.
 
 | Vorlage | Wofür | Wer füllt aus |
 |---|---|---|
 | [Beobachtungsbogen](BEOBACHTUNGSBOGEN.md) | eine Person je Kleingruppe schreibt auf, was beim Spielen passiert | Lehrkraft oder Moderation |
 | [Ideenkarten](IDEENKARTEN.md) | neue Spielideen und Änderungswünsche, mit Bildsymbolen für die einfache Fassung; Klebepunkte zum Abstimmen | Lernende |
-| [Änderungsbericht (Vorlage)](AENDERUNGSBERICHT-VORLAGE.md) | jede Rückmeldung mit Entscheidung, Grund, Priorität, Zielstand und Verknüpfung zum Repository | Entwicklung, Freigabe durch die Auftraggeberin |
+| [Änderungsbericht (Vorlage)](AENDERUNGSBERICHT-VORLAGE.md) | jede Rückmeldung mit Entscheidung, Grund, Priorität, Zielstand und Verknüpfung zum Repository | Entwicklung, Freigabe durch den Auftraggeber |
 | [Beispiel-Änderungsbericht (simuliert)](BEISPIEL-AENDERUNGSBERICHT.md) | so sieht ein Bericht aus, den das Werkzeug aus der CSV der App erzeugt | – |
 
 ## Ablauf eines Workshops (4–6 Stunden)

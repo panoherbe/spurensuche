@@ -157,7 +157,7 @@ function zeigeFertig({ haupt, neuZeichnen }, b, team) {
   return 'Euer Bild';
 }
 
-// --- KI-Bild (Option 1) ------------------------------------------------------------------------------------------
+// --- KI-Bild (optional) ------------------------------------------------------------------------------------------
 // Der Auftrag an die KI entsteht nur aus Bausteinen: ein Sammelstück als Hauptmotiv und die Farbstimmung der Collage.
 // Kein Freitext. Der Auftrag steht neben dem Bild; jedes KI-Bild trägt „KI-generiert“ (im Bild und daneben). Antwortet
 // die KI nicht innerhalb von 30 Sekunden, ist sie voll, aus oder ohne Netz, zeigt die App die Collage.

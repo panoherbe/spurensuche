@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Änderungsbericht aus den Rückmeldungen der App (Lehrkräfte-Ansicht, „Rückmeldungen als CSV“): Teil A je Spiel mit
 // Vergleich zum vorigen Stand, dazu ein Entwurf für Teil B nach festen Regeln. Die Entscheidungen bleiben ein Vorschlag:
-// Das Team prüft sie, ergänzt Beobachtungsbögen und Ideenkarten, die Auftraggeberin gibt frei (docs/workshop/).
+// Das Team prüft sie, ergänzt Beobachtungsbögen und Ideenkarten, der Auftraggeber gibt frei (docs/workshop/).
 //
 // Aufruf: node tools/aenderungsbericht.js <rueckmeldungen.csv> --workshop W2 [--stand W2] [--vorher W1]
 //           [--titel "…"] [--simuliert]
@@ -64,7 +64,7 @@ for (const k of reihenfolge) {
   const alt = davor.get(k.aufgabe);
   const delta = alt && k.verstanden !== null && alt.verstanden !== null ? k.verstanden - alt.verstanden : null;
   if (k.n < 3) continue; // zu wenige Antworten für einen Befund
-  if (k.verstanden < 70 && alt && delta !== null && delta < 5) vorschlaege.push({ k, befund: `nur ${k.verstanden} % verstanden, zum vorigen Stand ${delta >= 0 ? '+' : ''}${delta} Punkte: die Änderung hat nicht gewirkt`, entscheidung: 'umsetzen', grund: 'zweimal nicht besser: neue Fassung des Spiels statt weiterer Korrektur (Teil D)', prio: 'hoch' });
+  if (k.verstanden < 70 && alt && delta !== null && delta < 5) vorschlaege.push({ k, befund: `nur ${k.verstanden} % verstanden, zum vorigen Stand ${delta >= 0 ? '+' : ''}${delta} Punkte: die Änderung hat nicht gewirkt`, entscheidung: 'umsetzen', grund: 'nicht besser als im vorigen Stand: neue Fassung des Spiels statt weiterer Korrektur (Teil D)', prio: 'hoch' });
   else if (k.verstanden < 70) vorschlaege.push({ k, befund: `nur ${k.verstanden} % verstanden`, entscheidung: 'umsetzen', grund: 'verstanden geht vor: Anleitung kürzen, Beispiel zeigen, Vorlesen prüfen', prio: 'hoch' });
   if (k.zuSchwer >= 40) vorschlaege.push({ k, befund: `${k.zuSchwer} % „zu schwer“`, entscheidung: 'umsetzen', grund: 'Hinweis früher anbieten, eine Stufe leichter für Klasse 4–5', prio: 'mittel' });
   if (k.zuLeicht >= 50) vorschlaege.push({ k, befund: `${k.zuLeicht} % „zu leicht“`, entscheidung: 'später', grund: 'Lernziel erreicht; schwerere Stufe für Klasse 7–8 nach den Spielen mit Verständnisproblemen', prio: 'niedrig' });
@@ -84,8 +84,8 @@ const n = reihenfolge.reduce((s, k) => s + k.n, 0);
 const aus = [];
 aus.push(`# Änderungsbericht Workshop ${workshop}${simuliert ? ' (Beispiel, simuliert)' : ''}`, '');
 if (simuliert) aus.push('> **Simuliert.** Alle Rückmeldungen in diesem Beispiel sind skriptgesteuert erzeugt (keine echten Kinder, keine echte Schule). Sie liefen trotzdem den echten Weg: über die Schnittstelle der App in die Datenbank, als CSV aus der Lehrkräfte-Ansicht, dann durch `tools/aenderungsbericht.js`. Der Bericht zeigt, wie ein echter aussieht.', '');
-aus.push(`**Stand der App:** ${stand}${vorher ? ` (Vergleich mit ${vorher})` : ''}  **Antworten:** ${n} zu ${reihenfolge.length} Spielen  **Erstellt:** ${heute}  **Freigabe der Auftraggeberin:** offen`, '');
-aus.push('Kurz: Teil A rechnet das Werkzeug aus den Rückmeldungen der App; Teil B ist ein Entwurf nach festen Regeln, den das Team prüft und um Beobachtungsbögen und Ideenkarten ergänzt. Die Auftraggeberin gibt den Bericht frei, spätestens fünf Werktage nach dem Workshop.', '');
+aus.push(`**Stand der App:** ${stand}${vorher ? ` (Vergleich mit ${vorher})` : ''}  **Antworten:** ${n} zu ${reihenfolge.length} Spielen  **Erstellt:** ${heute}  **Freigabe des Auftraggebers:** offen`, '');
+aus.push('Kurz: Teil A rechnet das Werkzeug aus den Rückmeldungen der App; Teil B ist ein Entwurf nach festen Regeln, den das Team prüft und um Beobachtungsbögen und Ideenkarten ergänzt. Der Auftraggeber gibt den Bericht frei, spätestens fünf Werktage nach dem Workshop.', '');
 aus.push('## Teil A: Rückmeldungen aus der App', '');
 aus.push(`| Spiel | Antworten | verstanden | Spaß | zu schwer | zu leicht | verstanden zu ${vorher ?? 'vorher'} |`, '|---|---|---|---|---|---|---|');
 for (const k of reihenfolge) aus.push(`| ${k.aufgabe} ${k.titel.replace(/\|/g, '/')} | ${k.n} | ${pp(k.verstanden)} | ${pp(k.spass)} | ${pp(k.zuSchwer)} | ${pp(k.zuLeicht)} | ${trend(k)} |`);

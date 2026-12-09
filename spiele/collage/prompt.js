@@ -1,7 +1,8 @@
-// Vorschau auf ein KI-Bild (Erweiterung, nicht angebunden): Der Prompt entsteht nur aus geprüften Bausteinen der gewählten Sammelstücke und der
-// Regler; es gibt kein Freitextfeld. So lassen sich unangemessene Bilder schon beim Prompt vermeiden, und die Gruppe sieht
-// in einfachen Worten, was die KI malen soll. Ohne angebundenes Bildmodell bleibt es beim Sammelbild, das nach festen
-// Regeln ohne KI entsteht (collage/index.js).
+// Prompt-Baukasten für das KI-Bild (optional): Der Auftrag an die KI entsteht nur aus geprüften Bausteinen der gewählten
+// Sammelstücke und der Regler; es gibt kein Freitextfeld. So lassen sich unangemessene Bilder schon beim Auftrag
+// vermeiden, und die Gruppe sieht in einfachen Worten, was die KI malen soll. Das Bild malt ein austauschbarer Dienst
+// (server/ki.js, tools/ki-dienst.py); ohne ihn, bei Ausfall oder nach 30 Sekunden bleibt es beim Sammelbild, das nach
+// festen Regeln ohne KI entsteht (collage/index.js).
 
 import { einstellungen } from './regeln.js';
 
@@ -31,7 +32,7 @@ export function bauePrompt(itemIds, optionen, bausteine) {
 }
 
 /**
- * KI-Bild (Option 1): Auftrag aus genau einem Sammelstück als Hauptmotiv und der Farbstimmung, wieder nur aus geprüften
+ * KI-Bild (optional): Auftrag aus genau einem Sammelstück als Hauptmotiv und der Farbstimmung, wieder nur aus geprüften
  * Bausteinen. Liefert { de, en, motiv, farbstimmung, schluessel } oder null, wenn das Motiv keinen Baustein hat.
  * Der Schlüssel benennt das Paar (motiv--farbstimmung), etwa für vorab erzeugte Beispielbilder.
  */

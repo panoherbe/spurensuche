@@ -40,7 +40,7 @@ Geräts; ohne deutsche Stimme bleibt der Knopf verborgen.
 | axe-core 4.10.2 (zur Laufzeit des Prüflaufs von jsDelivr geladen) | MPL-2.0 | Barrierefreiheitsprüfung |
 | Playwright 1.65.2 (Image `mcr.microsoft.com/playwright:v1.65.2-noble`, npm `playwright-core`) mit Chromium, Firefox und WebKit | Apache-2.0 | Browser-Matrix `test/e2e/browsermatrix.js` (`compose.browser.yaml`) |
 
-## Nur für Option 1 (KI-Bild, getrennter Dienst)
+## Nur für das optionale KI-Bild (getrennter Dienst)
 
 | Komponente | Lizenz | Wofür |
 |---|---|---|

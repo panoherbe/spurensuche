@@ -20,7 +20,7 @@ Schnittstelle und Oberfläche sind echt.
 |---|---|
 | Baukasten | 16 Hauptmotive (alle Sammelstücke), 0 Textfelder im KI-Bereich; der sichtbare Auftrag ist in 3 Proben Zeichen für Zeichen der aus `spiele/collage/prompt.js` |
 | 5 Bilder über die Oberfläche (Klick bis Bild) | 5,8 / 4,9 / 4,2 / 4,2 / 4,1 Sekunden, Median 4,2 s; jedes mit „KI-generiert“ im Bild und daneben, der Auftrag neben dem Bild gleich dem gebauten |
-| 10 Aufträge nacheinander über die Schnittstelle | Rechenzeit des Modells 4,04–4,08 s (Median 4,07 s), Antwort gesamt Median 4,12 s; WebP 768 × 768, 25–37 KB |
+| 10 Aufträge nacheinander über die Schnittstelle | Rechenzeit des Modells 4,04–4,08 s (Median 4,07 s), Antwort gesamt Median 4,12 s; WebP 768 × 768, 13–37 KB |
 | Spitzenlast: 9 Aufträge gleichzeitig plus 1 über die Oberfläche | 7 Bilder (das letzte nach 28,9 s); 2 Aufträge und der über die Oberfläche kamen nicht innerhalb der Frist dran: nach 29,0 s die Collage, die Oberfläche zeigte sie nach 29,2 s (Grund „frist“) |
 | Ohne Netz | Collage nach 0,23 s (Grund „netz“) |
 | Barrierefreiheit | axe-core 4.10.2 (WCAG 2.1 AA) auf der Seite mit KI-Bild und mit Rückfall: 0 Verstöße |
@@ -44,5 +44,9 @@ Prüfsumme). Erzeugt am 09.12.2026 mit `tools/ki-dienst.py --stapel` auf derselb
 falsch macht, ist Stoff für die KI-Reflexion: Der „schiefe Turm“ steht meist gerade, ein Nachthimmel hat zwei Monde,
 aus „ein roter Ziegelstein“ wird oft eine Mauer. Die Beispielbilder gehören nicht ins Offline-Paket (das KI-Bild braucht
 ohnehin Netz).
+
+**Nach der Messung geändert (nur Text):** Der deutsche Ausschluss im sichtbaren Auftrag beginnt groß und nennt auch
+Waffen („Ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos, ohne Waffen“), wie es der englische Auftrag an das
+Modell schon immer tat; der englische Auftrag und damit die Bilder sind unverändert.
 
 Bildschirmfotos (`bilder/`) bleiben auf dem Messrechner; ein Ausschnitt steht als `medien/5-ki-bild.png` in der README.

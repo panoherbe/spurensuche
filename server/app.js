@@ -306,7 +306,7 @@ export async function erstelleApp(cfg) {
   });
 
   // Gerät einer Gruppe: Beitritt mit Code, danach Übertragung mit Gerätetoken
-  // KI-Bild (Option 1): nur Kennungen von Bausteinen, kein Freitext; Antwort mit Bild als data:-URL oder Grund
+  // KI-Bild (optional): nur Kennungen von Bausteinen, kein Freitext; Antwort mit Bild als data:-URL oder Grund
   route('POST', '/api/v1/ki-bild', async (req) => {
     if (!kiBremse.erlaubt(absender(req))) throw new HttpFehler(429, 'Zu viele Bilder in kurzer Zeit. Euer Bild ist die Collage.', { grund: 'bremse' });
     kiBremse.fehlschlag(absender(req));

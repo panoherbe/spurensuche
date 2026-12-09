@@ -1,4 +1,4 @@
-# Messung KI-Bild (Option 1): die Instanz mit den echten Inhalten (im Image unter /srv/spurensuche), der KI-Bilddienst mit Grafikkarte
+# Messung KI-Bild (optional): die Instanz mit den echten Inhalten (im Image unter /srv/spurensuche), der KI-Bilddienst mit Grafikkarte
 # (tools/ki/Dockerfile, Modell aus dem Hugging-Face-Zwischenspeicher des Messrechners), Chrome ohne Oberfläche und der
 # Prüflauf test/e2e/kibild.js. Alle teilen sich den Netzbereich des Browsers; nach außen wird kein Port geöffnet.
 #   HF_HOME_HOST=~/.cache/huggingface UID_GID="$(id -u):$(id -g)" docker compose -p spur-ki -f compose.ki.yaml up --build --abort-on-container-exit --exit-code-from pruefer

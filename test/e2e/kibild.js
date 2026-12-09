@@ -1,4 +1,4 @@
-// Messung KI-Bild (Option 1) im echten Browser gegen die Instanz mit den echten Inhalten und dem KI-Bilddienst mit
+// Messung KI-Bild (optional) im echten Browser gegen die Instanz mit den echten Inhalten und dem KI-Bilddienst mit
 // Grafikkarte (compose.ki.yaml): Eine Familie (simuliert) hat die Abschlussaufgabe geschafft und öffnet „Euer Bild“.
 //  1. Baukasten: Der Auftrag an die KI steht sichtbar, entsteht nur aus Bausteinen (kein Textfeld), ändert sich mit
 //     Hauptmotiv und Farbstimmung und ist gleich dem Auftrag aus spiele/collage/prompt.js.

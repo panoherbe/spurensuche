@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Beispielbilder für das KI-Bild (Option 1) im Demonstrator, in zwei Schritten:
+// Beispielbilder für das KI-Bild (optional) im Demonstrator, in zwei Schritten:
 //   node tools/ki-beispiele.js auftraege <datei>        schreibt je Sammelstück × Farbstimmung den Auftrag (wie die App)
 //   node tools/ki-beispiele.js index <stapel-ordner>    übernimmt die erzeugten Bilder nach inhalte/ki-beispiele/
 // Dazwischen erzeugt tools/ki-dienst.py --stapel die Bilder auf dem Rechner mit Grafikkarte. Die Bilder sind simuliert:

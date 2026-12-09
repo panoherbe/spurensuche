@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""KI-Bilddienst für Option 1 (KI-Bild): ein offenes Bildmodell hinter einer kleinen HTTP-Schnittstelle.
+"""KI-Bilddienst für das optionale KI-Bild: ein offenes Bildmodell hinter einer kleinen HTTP-Schnittstelle.
 
 Die Spurensuche selbst enthält kein Modell. Sie schickt dem Dienst nur einen Auftrag, den sie aus geprüften Bausteinen
 gebaut hat (spiele/collage/prompt.js), und zeigt das Bild mit der Kennzeichnung „KI-generiert“. Der Dienst ist

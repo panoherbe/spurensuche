@@ -2,9 +2,9 @@
 
 > **Simuliert.** Alle Rückmeldungen in diesem Beispiel sind skriptgesteuert erzeugt (keine echten Kinder, keine echte Schule). Sie liefen trotzdem den echten Weg: über die Schnittstelle der App in die Datenbank, als CSV aus der Lehrkräfte-Ansicht, dann durch `tools/aenderungsbericht.js`. Der Bericht zeigt, wie ein echter aussieht.
 
-**Stand der App:** W2 (Vergleich mit W1)  **Antworten:** 96 zu 12 Spielen  **Erstellt:** 09.12.2026  **Freigabe der Auftraggeberin:** offen
+**Stand der App:** W2 (Vergleich mit W1)  **Antworten:** 96 zu 12 Spielen  **Erstellt:** 09.12.2026  **Freigabe des Auftraggebers:** offen
 
-Kurz: Teil A rechnet das Werkzeug aus den Rückmeldungen der App; Teil B ist ein Entwurf nach festen Regeln, den das Team prüft und um Beobachtungsbögen und Ideenkarten ergänzt. Die Auftraggeberin gibt den Bericht frei, spätestens fünf Werktage nach dem Workshop.
+Kurz: Teil A rechnet das Werkzeug aus den Rückmeldungen der App; Teil B ist ein Entwurf nach festen Regeln, den das Team prüft und um Beobachtungsbögen und Ideenkarten ergänzt. Der Auftraggeber gibt den Bericht frei, spätestens fünf Werktage nach dem Workshop.
 
 ## Teil A: Rückmeldungen aus der App
 
@@ -27,7 +27,7 @@ Kurz: Teil A rechnet das Werkzeug aus den Rückmeldungen der App; Teil B ist ein
 
 | Nr. | Quelle | Spiel | Befund | Entscheidung | Grund | Priorität | Zielstand | Verknüpfung | Erledigt |
 |---|---|---|---|---|---|---|---|---|---|
-| W2-01 | App | goeltzschtal/3 Vom Lehm zum Ziegel | nur 63 % verstanden, zum vorigen Stand +0 Punkte: die Änderung hat nicht gewirkt | umsetzen | zweimal nicht besser: neue Fassung des Spiels statt weiterer Korrektur (Teil D) | hoch | nächster Stand | (Commit) | ☐ |
+| W2-01 | App | goeltzschtal/3 Vom Lehm zum Ziegel | nur 63 % verstanden, zum vorigen Stand +0 Punkte: die Änderung hat nicht gewirkt | umsetzen | nicht besser als im vorigen Stand: neue Fassung des Spiels statt weiterer Korrektur (Teil D) | hoch | nächster Stand | (Commit) | ☐ |
 | W2-02 | App | frauenkirche/2 Die Geschichte der Kirche | 63 % „zu leicht“ | später | Lernziel erreicht; schwerere Stufe für Klasse 7–8 nach den Spielen mit Verständnisproblemen | niedrig | nach Absprache | (Commit) | ☐ |
 | W2-B… | Beobachtung | | (aus den Beobachtungsbögen, von Hand) | | | | | | ☐ |
 | W2-K… | Ideenkarte | | (aus den Ideenkarten mit Klebepunkten, von Hand) | | | | | | ☐ |

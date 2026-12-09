@@ -245,7 +245,7 @@ main > form.karte, main > .karte { margin-bottom: 16px; }
 .vorschau-rahmen { aspect-ratio: 1; width: calc(100% - 28px); margin: 14px 14px 22px; border-radius: 6px; overflow: hidden; background: var(--sp-flaeche-2); border: 3px solid var(--sp-kontur);
   box-shadow: 0 0 0 9px var(--sp-sonne), 0 0 0 12px var(--sp-kontur), 0 8px 0 12px var(--sp-kontur); display: flex; align-items: center; justify-content: center; }
 .vorschau-rahmen img, .vorschau-rahmen canvas { width: 100%; height: 100%; object-fit: contain; }
-/* KI-Bild (Option 1): Auftrag als Zitat, Ergebnis neben dem Auftrag, Kennzeichnung auch außerhalb des Bildes */
+/* KI-Bild (optional): Auftrag als Zitat, Ergebnis neben dem Auftrag, Kennzeichnung auch außerhalb des Bildes */
 .ki-bereich { margin-top: 28px; }
 .ki-auftrag { padding: 10px 14px; border-left: 6px solid var(--sp-sonne); background: var(--sp-flaeche-2); border-radius: var(--sp-radius-klein); font-style: italic; }
 .ki-ergebnis { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); margin-top: 16px; }

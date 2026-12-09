@@ -1,4 +1,4 @@
-// KI-Bild (Option 1): Auftrag nur aus geprüften Bausteinen (spiele/collage/prompt.js), Warteschlange vor dem
+// KI-Bild (optional): Auftrag nur aus geprüften Bausteinen (spiele/collage/prompt.js), Warteschlange vor dem
 // Bildmodell, feste Frist. Die App wartet höchstens 30 Sekunden; antwortet der Dienst nicht rechtzeitig, ist voll oder
 // fällt aus, bleibt es bei der Item-Collage. Das Bildmodell läuft getrennt (tools/ki-dienst.py oder ein anderer Dienst
 // mit derselben Schnittstelle) und ist über SPUR_KI_DIENST austauschbar. Ohne Dienst liefert der Server vorab erzeugte

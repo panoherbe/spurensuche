@@ -331,7 +331,7 @@
     },
     "/api/v1/ki-bild": {
       "post": {
-        "summary": "KI-Bild (Option 1): Auftrag nur aus Bausteinen (Sammelstück als Hauptmotiv, Farbstimmung), kein Freitext; Warteschlange vor dem Bildmodell, Frist 29 s; ohne Bilddienst vorab erzeugte Beispielbilder (simuliert). Bei Fehler zeigt die App die Collage.",
+        "summary": "KI-Bild (optional): Auftrag nur aus Bausteinen (Sammelstück als Hauptmotiv, Farbstimmung), kein Freitext; Warteschlange vor dem Bildmodell, Frist 29 s; ohne Bilddienst vorab erzeugte Beispielbilder (simuliert). Bei Fehler zeigt die App die Collage.",
         "tags": [
           "Gerät"
         ],

@@ -39,7 +39,7 @@ und Nutzer in den Messungen sind simuliert.
 |---|---|---|
 | Orte auf einer Karte, freie Reihenfolge | Sachsen-Karte aus offenen Daten, vier echte Orte, kein Ort gesperrt | – |
 | Kurze Spiele, die sich wiederverwenden lassen | fünf Spielformate, zwölf Aufgaben, ein fester Bauplan für neue Spiele | alle 12 Aufgaben laden im Browser und halten den Bauplan ein, 0 Fehler |
-| Spielen ohne Netz | die ganze App und alle Orte liegen im Gerät; Ergebnisse gehen später hinaus, nichts doppelt | 155 Dateien, 4,9 MB im Gerät (nach der Gestaltung für Kinder am 16.11. neu gemessen; im Messlauf 147 Dateien, 4,7 MB); ohne Netz neu geladen und gespielt; in der Prüfinstanz danach ohne Doppelzählung übertragen; am 09.12. dasselbe in Chromium, Firefox und WebKit (Kern von Safari) |
+| Spielen ohne Netz | die ganze App und alle Orte liegen im Gerät; Ergebnisse gehen später hinaus, nichts doppelt | 157 Dateien, 5,2 MB im Gerät (mit dem QR-Decoder am 09.12. neu gemessen; im Messlauf 147 Dateien, 4,7 MB); ohne Netz neu geladen und gespielt; in der Prüfinstanz danach ohne Doppelzählung übertragen; am 09.12. dasselbe in Chromium, Firefox und WebKit (Kern von Safari) |
 | Vor Ort oder im Klassenzimmer | QR-Code, Code vom Schild oder Standort; je Ort eine Fassung für die Schule | QR-Codes von fremder Software (zbar) gelesen: 17 von 17; seit 09.12. liest die App sie selbst, auch wo der Browser keine QR-Erkennung hat: 17 von 17 in Chromium, Firefox und WebKit, gedruckt und als nachgestelltes Kamerabild |
 | Sammeln und ein eigenes Bild | Sammelbuch zeigt, wo es was gibt (kein Zufall); Bild 2048 × 2048 aus den Sammelstücken, mit Reglern | Test: Schule wartet auf die Freigabe, die Ausstellung sieht nur Freigegebenes |
 | Bild mit KI (Option) | Auftrag an die KI nur aus Bausteinen (ein Sammelstück, die Farbstimmung), kein Textfeld; der Auftrag steht neben dem Bild; jedes Bild trägt „KI-generiert“; offenes Bildmodell (FLUX.2 [klein] 4B, Apache-2.0) als eigener, austauschbarer Dienst; nach 30 Sekunden ohne Bild gilt die Collage | auf einer Grafikkarte (RTX 3060): Bild in 4,2 s (Median, Klick bis Bild); 9 Aufträge gleichzeitig plus einer: 7 Bilder, für die übrigen nach 29 s die Collage; ohne Netz die Collage sofort (09.12.2026, simuliert); in der Vorführung 80 vorab erzeugte Beispielbilder |
@@ -62,9 +62,9 @@ die [Archivprobe mit Bildbeiträgen vom 27.11.2026](nachweis/2026-11-27-archiv/L
 [Nachmessung von Rauchtest und Vorführung](nachweis/2026-12-09-vorfuehrung/LIESMICH.md).
 Simuliert heißt: Ein Programm spielt die Nutzerinnen und Nutzer nach, im Browser oder direkt am Server.
 
-Ein MB sind hier 1.000.000 Byte: Das Paket mit 155 Dateien hat 4.915.380 Byte (letzte Nachmessung), das mit 147
-Dateien im Messlauf 4.721.242 Byte. Die Belege und die Info-Seite der App rechnen mit 1.048.576 Byte je MB und zeigen
-deshalb 4,7 und 4,5 MB.
+Ein MB sind hier 1.000.000 Byte: Das Paket mit 157 Dateien hat 5.201.662 Byte (letzte Nachmessung, 09.12.2026), das
+mit 147 Dateien im Messlauf 4.721.242 Byte. Die Belege und die Info-Seite der App rechnen mit 1.048.576 Byte je MB und
+zeigen deshalb 5,0 und 4,5 MB.
 
 ## In zwei Minuten selbst prüfen
 
@@ -128,6 +128,8 @@ eigene Illustrationen kommen in einem Projekt dazu.
   mit einer echten Kamera auf einem iPad.
 - **KI-Bild:** Die zweite Moderationsstufe (jedes Bild vor der Anzeige automatisch prüfen) ist hier nicht gebaut; die
   80 Beispielbilder sind von Hand gesichtet. Gemessen auf einer Grafikkarte für Endkunden, nicht auf einem Server.
+- **Browser-Matrix:** In WebKit (Kern von Safari) sind der QR-Decoder und der Offline-Abgleich geprüft, der Kamera-Weg
+  der App nicht: Im Prüfcontainer unter Linux spielt WebKit keinen Bildstrom ab.
 - **Prüfungen von außen:** axe-core findet nur einen Teil der Barrierefreiheitsprobleme; ein Audit nach EN 301 549 und
   ein Penetrationstest gehören zu einem Projekt.
 - **Lasttest:** Server und Netz liefen im selben Rechner; Funknetze an Schulen und echte Endgeräte waren nicht Teil der
@@ -176,5 +178,8 @@ exportierbar.
 **Lizenz:** © 2026 Panagiotis Herbe. Programmcode GNU AGPL-3.0-only seit dem ersten Commit ([`LICENSE`](LICENSE));
 Texte, Aufgaben und eigene Zeichnungen CC BY-SA 4.0; Fotos der Orte aus Wikimedia Commons unter freien Lizenzen, je
 Bild in [`inhalte/BILDNACHWEIS.md`](inhalte/BILDNACHWEIS.md); Karte nach Natural Earth (gemeinfrei); Schriften
-Atkinson Hyperlegible Next (Lesetext) und Grandstander (Überschriften und Knöpfe), beide SIL Open Font License 1.1.
+Atkinson Hyperlegible Next (Lesetext) und Grandstander (Überschriften und Knöpfe), beide SIL Open Font License 1.1;
+QR-Decoder jsQR 1.4.0 unter Apache-2.0 ([`app/js/fremd/LICENSE-jsQR.txt`](app/js/fremd/LICENSE-jsQR.txt)); die 80
+KI-Beispielbilder in `inhalte/ki-beispiele/` sind mit FLUX.2 [klein] 4B (Apache-2.0) erzeugt und stehen wie die übrigen
+Inhalte unter CC BY-SA 4.0.
 Auftraggeber erhalten im Auftrag die vertraglich vereinbarten Rechte.

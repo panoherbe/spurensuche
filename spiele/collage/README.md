@@ -28,9 +28,11 @@ const { png, vorschau, metadaten } = await erzeugeCollage(items, { anordnung: 'k
 - Inhaltsrichtlinie: Die Sticker kommen aus `assets/spiele/items/` (gleiche Herkunft); für die Vorschau als Bild braucht
   die Seite `img-src blob:`.
 
-## Vorschau: KI-Bild (Erweiterung, nicht angebunden)
+## KI-Bild (optional)
 
-`prompt.js` setzt aus den gewählten Sammelstücken und den Reglern einen Prompt zusammen, nur aus geprüften Bausteinen in
-`inhalte/prompt-bausteine.json` (kein Freitextfeld; Ausschluss von Menschen, Gesichtern, Schrift, Logos). Deutsch zum Zeigen
-und Vorlesen, englisch für ein Bildmodell. Ein Bild entsteht erst mit einem angebundenen, austauschbaren Bildmodell; es wäre
-als „KI-generiert“ gekennzeichnet (`metadaten.art: "ki-generiert"`). Bis dahin gilt die Item-Collage.
+`prompt.js` setzt den Auftrag an die KI nur aus geprüften Bausteinen in `inhalte/prompt-bausteine.json` zusammen (kein
+Freitextfeld; Ausschluss von Menschen, Gesichtern, Schrift, Logos, Waffen): `bauePrompt` aus Sammelstücken und Reglern,
+`baueKiPrompt` aus einem Sammelstück als Hauptmotiv und der Farbstimmung (so in der App). Deutsch zum Zeigen und
+Vorlesen, englisch für das Bildmodell. Das Bild malt ein austauschbarer Dienst (`server/ki.js`, `tools/ki-dienst.py`);
+die App zeigt es mit „KI-generiert“ und dem Auftrag daneben. Ohne Dienst, bei Ausfall oder nach 30 Sekunden gilt die
+Item-Collage. Messung: `nachweis/2026-12-09-ki/`.

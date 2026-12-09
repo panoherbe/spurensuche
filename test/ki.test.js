@@ -1,4 +1,4 @@
-// KI-Bild (Option 1), Server: Auftrag nur aus Bausteinen, Warteschlange, Frist und jeder Rückfallweg (die App zeigt
+// KI-Bild (optional), Server: Auftrag nur aus Bausteinen, Warteschlange, Frist und jeder Rückfallweg (die App zeigt
 // dann die Collage). Der Bilddienst ist hier eine Attrappe (liefert ein kleines WebP, hängt oder ist nicht da).
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';

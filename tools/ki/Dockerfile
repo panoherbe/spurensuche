@@ -1,4 +1,4 @@
-# KI-Bilddienst (Option 1, nur zum Prüfen und als Muster): offenes Bildmodell FLUX.2 [klein] 4B hinter tools/ki-dienst.py.
+# KI-Bilddienst (optional, nur zum Prüfen und als Muster): offenes Bildmodell FLUX.2 [klein] 4B hinter tools/ki-dienst.py.
 # Nicht Teil der Spurensuche selbst; die App spricht ihn über SPUR_KI_DIENST an und fällt ohne ihn auf die Collage zurück.
 # Braucht eine NVIDIA-Grafikkarte mit 12 GB. Das Modell (Apache-2.0) wird nicht ins Bild gelegt, sondern als
 # Hugging-Face-Zwischenspeicher eingehängt (HF_HOME).
