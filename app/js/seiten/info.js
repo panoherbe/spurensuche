@@ -25,6 +25,7 @@ export async function zeige({ haupt, konfig, api }) {
         h('li', {}, 'Texte, Aufgaben und Zeichnungen: Creative Commons BY-SA 4.0, als offene Bildungsmaterialien weiterverwendbar.'),
         h('li', {}, 'Fotos der Orte: Wikimedia Commons, freie Lizenzen je Bild (Bildnachweis im Quellcode, inhalte/BILDNACHWEIS.md).'),
         h('li', {}, 'Schriften Atkinson Hyperlegible Next und Grandstander: SIL Open Font License 1.1.'),
+        h('li', {}, 'QR-Decoder jsQR 1.4.0 (für Browser ohne eingebaute QR-Erkennung): Apache License 2.0.'),
         h('li', {}, KARTE.quelle))),
   );
   return 'Über die Spurensuche';

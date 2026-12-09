@@ -1,0 +1,50 @@
+# Browser-Matrix: derselbe Prüflauf in Chromium, Firefox und WebKit (Playwright, nur zum Prüfen) gegen die Instanz mit
+# Testinhalten. Alle teilen sich einen Netzbereich; der Prüflauf selbst stellt localhost:8080 bereit und leitet an die
+# Instanz (8079) weiter, damit er das Netz für Seite UND Service Worker wirklich kappen kann. Nach außen kein Port.
+#   UID_GID="$(id -u):$(id -g)" docker compose -p spur-matrix -f compose.browser.yaml up --build --abort-on-container-exit --exit-code-from pruefer
+#   docker compose -p spur-matrix -f compose.browser.yaml down -v
+services:
+  netz:
+    image: node:24-alpine
+    command: ["sleep", "infinity"]
+
+  spur:
+    build: .
+    network_mode: "service:netz"
+    environment:
+      SPUR_INHALTE: /inhalt
+      SPUR_PORT: "8079"
+      SPUR_OEFFENTLICHE_URL: http://localhost:8080
+      SPUR_HOST: 127.0.0.1
+      SPUR_ATTRAPPE: "1"
+      SPUR_VERWALTUNG_SCHLUESSEL: TEST-VERWALTUNG
+      SPUR_AUSSTELLUNG_TOKEN: test-ausstellung
+      SPUR_MESSWERTE_TOKEN: test-messwerte
+    volumes:
+      - ./test/fixtures/inhalt:/inhalt:ro
+    tmpfs:
+      - /daten:mode=1777
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8079/api/v1/status"]
+      interval: 3s
+      retries: 20
+    depends_on: [netz]
+
+  pruefer:
+    # Playwright mit Chromium, Firefox und WebKit; dieselbe Version wie das npm-Paket unten
+    image: mcr.microsoft.com/playwright:v1.65.3-noble
+    network_mode: "service:netz"
+    working_dir: /app
+    user: "${UID_GID:-1000:1000}"
+    environment:
+      AUSGABE: ${AUSGABE:-nachweis/tmp}
+      PLAYWRIGHT: /tmp/pw/node_modules/playwright-core/index.mjs
+      NODE_NO_WARNINGS: "1"
+      HOME: /tmp
+      TZ: Europe/Berlin
+    volumes:
+      - .:/app
+    depends_on:
+      spur:
+        condition: service_healthy
+    command: ["sh", "-c", "npm install --silent --no-audit --no-fund --prefix /tmp/pw playwright-core@1.65.3 && node tools/qr-pngs.js \"$$AUSGABE/qr\" http://localhost:8080/ && node test/e2e/browsermatrix.js"]

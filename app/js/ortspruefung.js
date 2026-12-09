@@ -29,24 +29,72 @@ export function qrAdresse(basisUrl, ort) {
   return u.toString();
 }
 
-export const kannScannen = () => typeof window !== 'undefined' && 'BarcodeDetector' in window && !!navigator.mediaDevices?.getUserMedia;
+// Kamera-Scan: wo der Browser einen QR-fähigen BarcodeDetector hat (Chrome auf Android, ChromeOS, macOS), nutzt die App
+// ihn; sonst (Safari/iPadOS, Firefox, Chrome unter Windows und Linux) liest der mitgelieferte Decoder jsQR 1.4.0
+// (Apache-2.0, `fremd/jsQR.js`, unverändert aus dem npm-Paket) die Einzelbilder. Er wird erst geladen, wenn er gebraucht
+// wird, und liegt wie die übrige App im Offline-Speicher.
+export const kannScannen = () => typeof window !== 'undefined' && !!navigator.mediaDevices?.getUserMedia;
+
+async function eingebauterErkenner() {
+  if (typeof window === 'undefined' || !('BarcodeDetector' in window)) return null;
+  try {
+    const formate = await window.BarcodeDetector.getSupportedFormats();
+    return formate.includes('qr_code') ? new window.BarcodeDetector({ formats: ['qr_code'] }) : null;
+  } catch { return null; }
+}
+
+let decoder = null;
+/** Lädt den mitgelieferten QR-Decoder (einmal je Seite) und liefert die Funktion `jsQR`. */
+export function ladeDecoder() {
+  if (window.jsQR) return Promise.resolve(window.jsQR);
+  decoder ??= new Promise((ok, nein) => {
+    const s = document.createElement('script');
+    s.src = new URL('./fremd/jsQR.js', import.meta.url).href;
+    s.onload = () => (window.jsQR ? ok(window.jsQR) : nein(new Error('QR-Decoder fehlt')));
+    s.onerror = () => { decoder = null; nein(new Error('QR-Decoder nicht geladen')); };
+    document.head.append(s);
+  });
+  return decoder;
+}
+
+/** Liest einen QR-Code aus Bildpunkten (ImageData) mit dem mitgelieferten Decoder; Text oder null. */
+export async function leseBild(bild) {
+  const jsQR = await ladeDecoder();
+  return jsQR(bild.data, bild.width, bild.height, { inversionAttempts: 'dontInvert' })?.data ?? null;
+}
+
+/** Welcher Weg in diesem Browser liest: 'browser' (BarcodeDetector) oder 'decoder' (jsQR). */
+export async function scanWeg() { return (await eingebauterErkenner()) ? 'browser' : 'decoder'; }
 
 /**
- * Scannt mit der Kamera, bis ein QR-Code erkannt ist oder `signal` abbricht. Das Videobild bleibt im Gerät.
+ * Scannt mit der Kamera, bis ein QR-Code erkannt ist oder `signal` abbricht. Das Videobild bleibt im Gerät; beim
+ * Decoder-Weg wird jedes Einzelbild nur verkleinert in eine Zeichenfläche im Speicher kopiert und sofort ausgewertet.
  */
 export async function scanne(video, signal) {
-  const erkenner = new window.BarcodeDetector({ formats: ['qr_code'] });
+  const erkenner = await eingebauterErkenner();
+  const jsQR = erkenner ? null : await ladeDecoder();
   const strom = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false });
   const stopp = () => { for (const spur of strom.getTracks()) spur.stop(); video.srcObject = null; };
   signal?.addEventListener('abort', stopp, { once: true });
+  const flaeche = erkenner ? null : document.createElement('canvas');
+  const ctx = flaeche?.getContext('2d', { willReadFrequently: true });
   try {
     video.srcObject = strom;
     video.setAttribute('playsinline', '');
     video.muted = true;
     await video.play();
     while (!signal?.aborted) {
-      const treffer = await erkenner.detect(video).catch(() => []);
-      if (treffer.length) return treffer[0].rawValue;
+      if (erkenner) {
+        const treffer = await erkenner.detect(video).catch(() => []);
+        if (treffer.length) return treffer[0].rawValue;
+      } else if (video.videoWidth) {
+        const m = Math.min(1, 800 / Math.max(video.videoWidth, video.videoHeight));
+        flaeche.width = Math.round(video.videoWidth * m);
+        flaeche.height = Math.round(video.videoHeight * m);
+        ctx.drawImage(video, 0, 0, flaeche.width, flaeche.height);
+        const text = jsQR(ctx.getImageData(0, 0, flaeche.width, flaeche.height).data, flaeche.width, flaeche.height, { inversionAttempts: 'dontInvert' })?.data;
+        if (text) return text;
+      }
       await new Promise((ok) => setTimeout(ok, 200));
     }
     throw new DOMException('Abgebrochen', 'AbortError');
