@@ -230,13 +230,13 @@ async function kiBereich({ api, gesammelt, optionen, regler, modul, gewaehlt }) 
       leere(ergebnis,
         h('figure', { class: 'vorschau-rahmen ki-bild-rahmen' }, h('img', { src: bildUrl, alt: `KI-generiertes Bild: ${p.de}` }), h('span', { class: 'ki-marke' }, 'KI-generiert')),
         h('div', {},
-          h('h3', {}, 'Euer Auftrag an die KI'), h('p', { class: 'ki-auftrag', 'data-vorlesen': '' }, r.prompt?.de ?? p.de),
+          h('h3', {}, 'Euer Auftrag an die KI'), h('p', { class: 'ki-auftrag', 'data-vorlesen': '' }, r.prompt?.de ?? p.de), h('p', { class: 'erklaerung' }, 'An das Bildmodell geht derselbe Auftrag auf Englisch.'),
           h('p', { class: 'leise' }, r.simuliert
             ? `Beispielbild (simuliert): vorab mit dem offenen Bildmodell ${MODELLNAME(r.modell)} aus genau diesem Auftrag erzeugt. Im Projekt malt das Modell auf eigenem Server in Deutschland, wenn ihr es anfordert.`
             : `Gemalt vom offenen Bildmodell ${MODELLNAME(r.modell)} auf eigenem Server.`),
           h('p', { class: 'hinweisfeld' }, 'Sprecht darüber: Was hat die KI aus euren Bausteinen gemacht? Was fehlt, was ist dazugekommen, was stimmt nicht?')));
       ausgang = 'bild';
-      status.textContent = 'Fertig: ein KI-generiertes Bild. Für die Ausstellung zählt eure Collage oben.';
+      status.textContent = 'Fertig: ein KI-generiertes Bild. Mit dem KI-Modul wird es euer Bildbeitrag (an die Galeriewand erst nach Freigabe); in dieser Vorführung bleibt die Collage oben euer Bild.';
     } catch (f) {
       await collageStattdessen(f?.daten?.grund);
       element.dataset.kiGrund = f?.daten?.grund ?? (f?.status === 0 ? 'netz' : 'dienst');
