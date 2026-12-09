@@ -127,7 +127,8 @@ eigene Illustrationen kommen in einem Projekt dazu.
   und macOS), sonst den mitgelieferten Decoder jsQR (Apache-2.0). Im Prüflauf mit nachgestellter Kamera gemessen, nicht
   mit einer echten Kamera auf einem iPad.
 - **KI-Bild:** Die zweite Moderationsstufe (jedes Bild vor der Anzeige automatisch prüfen) ist hier nicht gebaut; die
-  80 Beispielbilder sind von Hand gesichtet. Gemessen auf einer Grafikkarte für Endkunden, nicht auf einem Server.
+  80 Beispielbilder sind von Hand gesichtet. Gemessen auf einer Grafikkarte für Endkunden, nicht auf einem Server. Das
+  KI-Bild wird hier nicht als Bild für die Ausstellung gespeichert; im Projekt kann es nach Freigabe die Collage ersetzen.
 - **Browser-Matrix:** In WebKit (Kern von Safari) sind der QR-Decoder und der Offline-Abgleich geprüft, der Kamera-Weg
   der App nicht: Im Prüfcontainer unter Linux spielt WebKit keinen Bildstrom ab.
 - **Prüfungen von außen:** axe-core findet nur einen Teil der Barrierefreiheitsprobleme; ein Audit nach EN 301 549 und

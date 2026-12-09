@@ -236,7 +236,7 @@ async function kiBereich({ api, gesammelt, optionen, regler, modul, gewaehlt }) 
             : `Gemalt vom offenen Bildmodell ${MODELLNAME(r.modell)} auf eigenem Server.`),
           h('p', { class: 'hinweisfeld' }, 'Sprecht darüber: Was hat die KI aus euren Bausteinen gemacht? Was fehlt, was ist dazugekommen, was stimmt nicht?')));
       ausgang = 'bild';
-      status.textContent = 'Fertig: ein KI-generiertes Bild. Mit dem KI-Modul wird es euer Bildbeitrag (an die Galeriewand erst nach Freigabe); in dieser Vorführung bleibt die Collage oben euer Bild.';
+      status.textContent = 'Fertig: ein KI-generiertes Bild. Im Projekt kann es euer Bild für die Ausstellung werden, erst nach Freigabe. Hier bleibt die Collage oben euer Bild.';
     } catch (f) {
       await collageStattdessen(f?.daten?.grund);
       element.dataset.kiGrund = f?.daten?.grund ?? (f?.status === 0 ? 'netz' : 'dienst');
