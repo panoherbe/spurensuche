@@ -122,18 +122,26 @@ for (const [name, typ] of [['chromium', chromium], ['firefox', firefox], ['webki
         const t0 = performance.now();
         const gedruckt = await m.leseBild(ga.getImageData(0, 0, a.width, a.height));
         const msGedruckt = performance.now() - t0;
-        // Kamerabild nachgestellt: 640 × 480, grauer Grund, 9° gedreht, auf 280 px verkleinert, Rauschen ±24
+        // Kamerabild nachgestellt wie beim Scannen (die App liest alle 200 ms ein neues Einzelbild): 8 Einzelbilder je
+        // Code, 640 × 480, grauer Grund, je Bild andere Drehung (−14° bis +14°) und Größe (240–320 px), Rauschen ±24.
+        // „kamera“ = in mindestens einem der 8 Bilder gelesen (≈ 1,6 Sekunden Scan); dazu die Quote je Einzelbild.
         const b = document.createElement('canvas'); b.width = 640; b.height = 480;
         const gb = b.getContext('2d', { willReadFrequently: true });
-        gb.fillStyle = '#8a8a8a'; gb.fillRect(0, 0, 640, 480);
-        gb.save(); gb.translate(330, 235); gb.rotate(0.16); gb.drawImage(img, -140, -140, 280, 280); gb.restore();
-        const d = gb.getImageData(0, 0, 640, 480);
-        let saat = 7; const zufall = () => { saat = (saat * 1103515245 + 12345) & 0x7fffffff; return saat / 0x7fffffff; };
-        for (let i = 0; i < d.data.length; i += 4) { const r = (zufall() - 0.5) * 48; for (let k = 0; k < 3; k++) d.data[i + k] = Math.max(0, Math.min(255, d.data[i + k] + r)); }
-        const t1 = performance.now();
-        const kamera = await m.leseBild(d);
-        const msKamera = performance.now() - t1;
-        zeilen.push({ datei, version, gedruckt: gedruckt === text, kamera: kamera === text, msGedruckt: Math.round(msGedruckt), msKamera: Math.round(msKamera) });
+        let saat = 7; const zufall = () => { saat = (saat * 48271) % 2147483647; return saat / 2147483647; };
+        let kamera = null; let bilderGelesen = 0; let msKamera = 0;
+        for (let k = 0; k < 8; k++) {
+          const winkel = (-0.24 + 0.48 * (k / 7)); const kante = 240 + 80 * ((k * 3) % 8) / 7;
+          gb.fillStyle = '#8a8a8a'; gb.fillRect(0, 0, 640, 480);
+          gb.save(); gb.translate(320 + (k % 3) * 20 - 20, 240 + (k % 2) * 16 - 8); gb.rotate(winkel); gb.drawImage(img, -kante / 2, -kante / 2, kante, kante); gb.restore();
+          const d = gb.getImageData(0, 0, 640, 480);
+          for (let i = 0; i < d.data.length; i += 4) { const r = (zufall() - 0.5) * 48; for (let q = 0; q < 3; q++) d.data[i + q] = Math.max(0, Math.min(255, d.data[i + q] + r)); }
+          const t1 = performance.now();
+          const gelesen = await m.leseBild(d);
+          msKamera += performance.now() - t1;
+          if (gelesen === text) { bilderGelesen += 1; kamera ??= gelesen; }
+        }
+        msKamera /= 8;
+        zeilen.push({ datei, version, gedruckt: gedruckt === text, kamera: kamera === text, kameraBilder: `${bilderGelesen} von 8`, msGedruckt: Math.round(msGedruckt), msKameraJeBild: Math.round(msKamera) });
       }
       return { weg, barcodeDetector: 'BarcodeDetector' in window, zeilen };
     }, { liste: qrListe, bilder: qrBilder });
@@ -147,8 +155,9 @@ for (const [name, typ] of [['chromium', chromium], ['firefox', firefox], ['webki
   // 2. QR-Scan in der App mit nachgestellter Kamera
   const kontext2 = await browser.newContext({ viewport: { width: 820, height: 1180 } });
   await kontext2.addInitScript(() => {
-    if (!navigator.mediaDevices) return;
-    navigator.mediaDevices.getUserMedia = async () => {
+    if (!window.MediaDevices) return;
+    // am Prototyp ersetzen: WebKit liefert für navigator.mediaDevices nicht immer dasselbe Objekt
+    Object.defineProperty(MediaDevices.prototype, 'getUserMedia', { configurable: true, writable: true, value: async () => {
       const { qrMatrix } = await import('/app/js/kern/qr.js');
       const { qrAdresse } = await import('/app/js/ortspruefung.js');
       const { matrix } = qrMatrix(qrAdresse(location.origin + '/', { id: 'testort-nord', qr: 'NORD-1234' }));
@@ -169,7 +178,7 @@ for (const [name, typ] of [['chromium', chromium], ['firefox', firefox], ['webki
       for (const spur of strom.getTracks()) spur.addEventListener('ended', () => clearInterval(zeit));
       window.__kameraAttrappe = true;
       return strom;
-    };
+    } });
   });
   const s2 = await kontext2.newPage();
   s2.on('pageerror', (e) => p.konsole.push(`Ausnahme: ${e.message}`));
@@ -184,7 +193,10 @@ for (const [name, typ] of [['chromium', chromium], ['firefox', firefox], ['webki
     await warteText(s2, 'Seid ihr vor Ort?');
     await klick(s2, 'QR-Code scannen');
     const t = Date.now();
-    await warteText(s2, 'QR-Code gescannt', 20000);
+    try { await warteText(s2, 'QR-Code gescannt', 20000); } catch (e) {
+      const zustand = await s2.evaluate(() => { const v = document.querySelector('dialog video'); return { attrappe: window.__kameraAttrappe ?? false, mediaDevices: !!navigator.mediaDevices, captureStream: typeof HTMLCanvasElement.prototype.captureStream, status: document.querySelector('dialog [role=status]')?.textContent, video: v ? { breite: v.videoWidth, hoehe: v.videoHeight, bereit: v.readyState, pausiert: v.paused } : null }; }).catch((x) => ({ fehler: x.message }));
+      throw new Error(`${e.message.split('\n')[0]} · Zustand: ${JSON.stringify(zustand)}`);
+    }
     const ms = Date.now() - t;
     pruefe(await s2.evaluate(() => window.__kameraAttrappe === true), 'Kamera-Attrappe nicht benutzt');
     return `bestätigt nach ${ms} ms`;

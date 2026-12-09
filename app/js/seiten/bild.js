@@ -17,7 +17,7 @@ const STATUS = {
 };
 
 export async function zeige(ctx) {
-  const { haupt, inhalte, neuZeichnen } = ctx;
+  const { haupt, inhalte, neuZeichnen, api } = ctx;
   const team = aktuellesTeam();
   const finale = inhalte.ortNach.get(inhalte.finale);
   if (!finaleGeschafft(inhalte)) {
@@ -49,8 +49,10 @@ export async function zeige(ctx) {
   const vorschau = h('div', { class: 'vorschau-rahmen', role: 'img', 'aria-label': 'Vorschau eures Bildes' });
   const status = h('p', { class: 'leise', role: 'status' });
   let laufendeVorschau = 0;
+  let ki = null;
 
   async function aktualisiere() {
+    ki?.aktualisiere();
     const nr = ++laufendeVorschau;
     const items = gesammelt.filter((i) => gewaehlt.has(i.id));
     if (!items.length) { leere(vorschau, h('p', { class: 'leise' }, 'Wählt mindestens ein Sammelstück.')); return; }
@@ -104,6 +106,7 @@ export async function zeige(ctx) {
     }
   }, { art: 'gross', sym: 'bild' });
 
+  ki = await kiBereich({ api, gesammelt, optionen, regler, modul, gewaehlt });
   leere(haupt,
     h('h1', { 'data-vorlesen': '' }, 'Euer Bild für die Ausstellung'),
     h('p', { 'data-vorlesen': '' }, t({
@@ -112,7 +115,8 @@ export async function zeige(ctx) {
     })),
     h('div', { class: 'bild-bereich' },
       h('div', {}, vorschau, status),
-      h('div', {}, auswahl, reglerFelder, h('div', { class: 'knopfreihe' }, fertig))));
+      h('div', {}, auswahl, reglerFelder, h('div', { class: 'knopfreihe' }, fertig))),
+    ki?.element);
   aktualisiere();
   return 'Euer Bild';
 }
@@ -151,4 +155,105 @@ function zeigeFertig({ haupt, neuZeichnen }, b, team) {
           }, { art: 'leise' }) : null),
         freigeben)));
   return 'Euer Bild';
+}
+
+// --- KI-Bild (Option 1) ------------------------------------------------------------------------------------------
+// Der Auftrag an die KI entsteht nur aus Bausteinen: ein Sammelstück als Hauptmotiv und die Farbstimmung der Collage.
+// Kein Freitext. Der Auftrag steht neben dem Bild; jedes KI-Bild trägt „KI-generiert“ (im Bild und daneben). Antwortet
+// die KI nicht innerhalb von 30 Sekunden, ist sie voll, aus oder ohne Netz, zeigt die App die Collage.
+const KI_FRIST_MS = 30_000;
+const MODELLNAME = (m) => (/FLUX\.2-klein-4B/i.test(m ?? '') ? 'FLUX.2 [klein] 4B' : (m ?? 'offenes Bildmodell'));
+const KI_GRUND = {
+  frist: 'Die KI hat nicht innerhalb von 30 Sekunden geantwortet.',
+  'kein-beispiel': 'Für diese Wahl gibt es im Demonstrator kein vorab erzeugtes Beispielbild.',
+  aus: 'Das KI-Bild ist hier nicht eingerichtet.',
+};
+
+async function kiBereich({ api, gesammelt, optionen, regler, modul, gewaehlt }) {
+  if (!api?.kiBild || !gesammelt.length) return null;
+  let bausteine = null; let baueKiPrompt = null;
+  try {
+    ({ baueKiPrompt } = await import(url('spiele/collage/prompt.js')));
+    bausteine = await (await fetch(url('inhalte/prompt-bausteine.json'))).json();
+  } catch { return null; }
+  if (!baueKiPrompt) return null;
+  const mitBaustein = gesammelt.filter((i) => bausteine.items?.[i.id]);
+  if (!mitBaustein.length) return null;
+  let motiv = mitBaustein[0].id;
+  const stimmungName = () => regler.find((r) => r.id === 'farbstimmung')?.werte.find((w) => w.id === optionen.farbstimmung)?.name ?? optionen.farbstimmung;
+  const auftrag = h('p', { id: 'ki-auftrag', class: 'ki-auftrag', 'data-vorlesen': '' });
+  const stimmung = h('p', { class: 'leise' });
+  const status = h('p', { role: 'status', class: 'leise' });
+  const ergebnis = h('div', { class: 'ki-ergebnis', hidden: true });
+  const motive = h('fieldset', {}, h('legend', {}, 'Baustein 1: Hauptmotiv'), h('div', { class: 'wahl' }, mitBaustein.map((i, k) => {
+    const id = `ki-motiv-${i.id}`;
+    return [h('input', { type: 'radio', name: 'ki-motiv', id, checked: k === 0, onchange: () => { motiv = i.id; aktualisiere(); } }), h('label', { for: id }, i.name)];
+  })));
+  const prompt = () => baueKiPrompt(motiv, { farbstimmung: optionen.farbstimmung }, bausteine);
+  function aktualisiere() {
+    auftrag.textContent = prompt()?.de ?? '';
+    stimmung.textContent = `Baustein 2: Farbstimmung „${stimmungName()}“ (wie bei der Collage oben).`;
+  }
+
+  async function marke(datenUrl) {
+    const img = new Image(); img.src = datenUrl; await img.decode();
+    const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight;
+    const g = c.getContext('2d'); g.drawImage(img, 0, 0);
+    const s = Math.round(c.width / 28); g.font = `600 ${s}px "Atkinson Hyperlegible Next", sans-serif`;
+    const text = 'KI-generiert'; const b = g.measureText(text).width + s; const x = c.width - b - s / 2; const y = c.height - s * 2.1;
+    g.fillStyle = 'rgba(255,255,255,0.88)'; g.fillRect(x, y, b, s * 1.6); g.fillStyle = '#1d1d1b'; g.fillText(text, x + s / 2, y + s * 1.15);
+    return new Promise((ok) => c.toBlob((blob) => ok(URL.createObjectURL(blob)), 'image/png'));
+  }
+
+  async function collageStattdessen(grund) {
+    const items = gesammelt.filter((i) => gewaehlt.has(i.id));
+    let bildUrl = null;
+    try { const r = await modul.erzeugeCollage(items.length ? items : gesammelt.slice(0, 1), { ...optionen, kantenlaenge: 512 }); bildUrl = URL.createObjectURL(r.vorschau ?? r.png); } catch { /* ohne Vorschau */ }
+    leere(ergebnis,
+      h('figure', { class: 'vorschau-rahmen' }, bildUrl ? h('img', { src: bildUrl, alt: 'Collage aus euren Sammelstücken (ohne KI)' }) : null),
+      h('div', {}, h('p', { class: 'hinweisfeld', role: 'alert' }, `${KI_GRUND[grund] ?? 'Die KI ist gerade nicht erreichbar.'} Euer Bild ist die Collage.`),
+        h('p', { class: 'leise' }, 'Die Collage entsteht ohne KI, nach festen Regeln, auch ohne Netz.')));
+  }
+
+  const malen = knopf('KI-Bild malen lassen', async (ev) => {
+    const p = prompt(); if (!p) return;
+    const knopfEl = ev.currentTarget; knopfEl.disabled = true;
+    element.dataset.kiErgebnis = 'laeuft'; delete element.dataset.kiMs; delete element.dataset.kiGrund;
+    let ausgang = 'collage';
+    const start = performance.now();
+    const uhr = setInterval(() => { status.textContent = `Die KI malt … noch höchstens ${Math.max(0, Math.ceil((KI_FRIST_MS - (performance.now() - start)) / 1000))} Sekunden, sonst gilt die Collage.`; }, 1000);
+    status.textContent = 'Die KI malt … höchstens 30 Sekunden, sonst gilt die Collage.';
+    ergebnis.hidden = true;
+    try {
+      const r = await api.kiBild({ motiv: p.motiv, farbstimmung: p.farbstimmung }, AbortSignal.timeout(KI_FRIST_MS));
+      const bildUrl = await marke(r.bild);
+      leere(ergebnis,
+        h('figure', { class: 'vorschau-rahmen ki-bild-rahmen' }, h('img', { src: bildUrl, alt: `KI-generiertes Bild: ${p.de}` }), h('span', { class: 'ki-marke' }, 'KI-generiert')),
+        h('div', {},
+          h('h3', {}, 'Euer Auftrag an die KI'), h('p', { class: 'ki-auftrag', 'data-vorlesen': '' }, r.prompt?.de ?? p.de),
+          h('p', { class: 'leise' }, r.simuliert
+            ? `Beispielbild (simuliert): vorab mit dem offenen Bildmodell ${MODELLNAME(r.modell)} aus genau diesem Auftrag erzeugt. Im Projekt malt das Modell auf eigenem Server in Deutschland, wenn ihr es anfordert.`
+            : `Gemalt vom offenen Bildmodell ${MODELLNAME(r.modell)} auf eigenem Server.`),
+          h('p', { class: 'hinweisfeld' }, 'Sprecht darüber: Was hat die KI aus euren Bausteinen gemacht? Was fehlt, was ist dazugekommen, was stimmt nicht?')));
+      ausgang = 'bild';
+      status.textContent = 'Fertig: ein KI-generiertes Bild. Für die Ausstellung zählt eure Collage oben.';
+    } catch (f) {
+      await collageStattdessen(f?.daten?.grund);
+      element.dataset.kiGrund = f?.daten?.grund ?? (f?.status === 0 ? 'netz' : 'dienst');
+      status.textContent = 'Statt des KI-Bilds: die Collage.';
+    } finally {
+      clearInterval(uhr);
+      element.dataset.kiMs = String(Math.round(performance.now() - start));
+      element.dataset.kiErgebnis = ausgang;
+      ergebnis.hidden = false;
+      knopfEl.disabled = false;
+    }
+  }, { art: 'zweit', sym: 'bild' });
+
+  const element = h('section', { class: 'karte ki-bereich', 'aria-labelledby': 'ki-titel' },
+    h('h2', { id: 'ki-titel' }, 'KI-Bild ausprobieren'),
+    h('p', { 'data-vorlesen': '' }, 'Die KI malt aus euren Bausteinen ein Bild. Ihr tippt nichts ein: Den Auftrag bauen ein Sammelstück und die Farbstimmung. Ihr seht ihn neben dem Bild.'),
+    motive, stimmung, h('h3', {}, 'Auftrag an die KI'), auftrag, h('div', { class: 'knopfreihe' }, malen), status, ergebnis);
+  aktualisiere();
+  return { element, aktualisiere };
 }

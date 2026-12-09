@@ -154,6 +154,22 @@ export class VorfuehrApi {
     await this.speichern();
     return { erfasst: true, erfassung: true, doppelt: false };
   }
+  /** KI-Bild ohne Server: das vorab erzeugte Beispielbild zu genau diesem Auftrag (simuliert), sonst „kein Beispiel“. */
+  async kiBild({ motiv, farbstimmung }, signal) {
+    const { baueKiPrompt } = await import(new URL('spiele/collage/prompt.js', document.baseURI).href);
+    const holen = (pfad) => fetch(new URL(pfad, document.baseURI), { signal, cache: 'no-cache' });
+    let bausteine; let index;
+    try { bausteine = await (await holen('inhalte/prompt-bausteine.json')).json(); index = await (await holen('inhalte/ki-beispiele/index.json')).json(); }
+    catch (f) { throw this.fehler(f?.name === 'TimeoutError' || f?.name === 'AbortError' ? 0 : 404, 'Das KI-Bild ist hier nicht eingerichtet.', { grund: f?.name === 'TimeoutError' ? 'frist' : 'aus' }); }
+    const p = baueKiPrompt(motiv, { farbstimmung }, bausteine);
+    const b = p && index.bilder?.[p.schluessel];
+    if (!b || b.en !== p.en) throw this.fehler(404, 'Für diese Wahl gibt es im Demonstrator kein Beispielbild.', { grund: 'kein-beispiel' });
+    const t = performance.now();
+    const blob = await (await holen(`inhalte/ki-beispiele/${b.datei}`)).blob();
+    const bild = await new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(blob); });
+    return { art: 'ki-generiert', prompt: { de: p.de, en: p.en }, motiv: p.motiv, farbstimmung: p.farbstimmung, modell: index.modell, simuliert: true, wartezeitMs: 0, rechenzeitMs: b.rechenzeitMs ?? null, gesamtMs: Math.round(performance.now() - t), bild };
+  }
+
   async bildbeitrag(daten, token) {
     const d = await this.daten();
     const g = token ? d.gruppen.find((x) => `vorf-${x.id}` === token) : null;

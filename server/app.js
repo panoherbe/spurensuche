@@ -15,6 +15,7 @@ import { bildInfo } from './bilder.js';
 import { erstelleArchiv } from './archiv.js';
 import { registriereBetrieb, Messreihe } from './betrieb.js';
 import { liesAktiv, liesBeschreibung, paketWurzel, MITGELIEFERT } from './inhaltspaket.js';
+import { erstelleKi, KiFehler } from './ki.js';
 import { COOKIE, hash, hmac, token, kennung, code as neuerCode, normalisiereCode, gleich, leseCookies, cookieKopf, bremse, kopfzeilen, SVG_RICHTLINIE } from './sicherheit.js';
 import { bereinigeEreignisse } from '../app/js/kern/ereignisse.js';
 import { beobachtungen, kompetenzraster, formulierungsentwurf, BEREICHE, STUFEN } from '../app/js/kern/raster.js';
@@ -120,6 +121,8 @@ export async function erstelleApp(cfg) {
   const kopf = kopfzeilen();
   const fehlversuche = bremse(cfg.maxFehlversuche ?? 20);
   const familienBremse = bremse(cfg.maxFamilienbilder ?? 30);
+  const ki = erstelleKi({ dienst: cfg.ki?.dienst ?? null, parallel: cfg.ki?.parallel ?? 1, fristMs: cfg.ki?.fristMs ?? 29_000, wurzel: () => datenWurzel });
+  const kiBremse = bremse(cfg.maxKiAuftraege ?? 120);
   const messung = { start: Date.now(), anfragen: new Map(), dauer: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], grenzen: [5, 10, 25, 50, 100, 250, 500, 1000, 2500, Infinity], sync: { angenommen: 0, doppelt: 0 } };
   const messreihe = new Messreihe(messung.grenzen);
   const dateiCache = new Map();
@@ -303,6 +306,15 @@ export async function erstelleApp(cfg) {
   });
 
   // Gerät einer Gruppe: Beitritt mit Code, danach Übertragung mit Gerätetoken
+  // KI-Bild (Option 1): nur Kennungen von Bausteinen, kein Freitext; Antwort mit Bild als data:-URL oder Grund
+  route('POST', '/api/v1/ki-bild', async (req) => {
+    if (!kiBremse.erlaubt(absender(req))) throw new HttpFehler(429, 'Zu viele Bilder in kurzer Zeit. Euer Bild ist die Collage.', { grund: 'bremse' });
+    kiBremse.fehlschlag(absender(req));
+    const { motiv, farbstimmung } = await koerper(req);
+    try { return await ki.erzeuge({ motiv, farbstimmung }); }
+    catch (f) { if (f instanceof KiFehler) throw new HttpFehler(f.status, f.message, { grund: f.grund }); throw f; }
+  });
+
   route('POST', '/api/v1/beitritt', async (req) => {
     if (!fehlversuche.erlaubt(absender(req))) throw new HttpFehler(429, 'Zu viele falsche Codes. Bitte eine Minute warten.');
     if (cfg.lernendeAnmeldung === 'pflicht' && sitzung(req)?.rolle !== 'lernende') throw new HttpFehler(401, 'Bitte zuerst mit dem Schulkonto anmelden');
@@ -845,7 +857,7 @@ export async function erstelleApp(cfg) {
   // --- Statische Dateien ---------------------------------------------------------------------------------------------
 
   function konfiguration() {
-    return { modus: 'server', version: VERSION, inhaltVersion: inhalte.inhaltVersion, stand: cfg.standBezeichnung ?? null, anmeldung: { anmeldedienst: !!oidc, zugangsschluessel: true, attrappe: !!attrappe }, lernendeAnmeldung: cfg.lernendeAnmeldung };
+    return { modus: 'server', version: VERSION, inhaltVersion: inhalte.inhaltVersion, stand: cfg.standBezeichnung ?? null, anmeldung: { anmeldedienst: !!oidc, zugangsschluessel: true, attrappe: !!attrappe }, lernendeAnmeldung: cfg.lernendeAnmeldung, ki: { dienst: !!cfg.ki?.dienst, fristSekunden: 30 } };
   }
 
   async function statisch(req, pfad) {

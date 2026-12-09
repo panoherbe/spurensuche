@@ -1,0 +1,652 @@
+{
+  "simuliert": true,
+  "hinweis": "Vorab erzeugte Beispielbilder (simuliert): Jedes Bild entstand aus genau dem Auftrag daneben, den die App aus geprüften Bausteinen baut. Im Projekt erzeugt ein Bildmodell auf eigenem Server das Bild in dem Moment, in dem die Gruppe es anfordert.",
+  "modell": "black-forest-labs/FLUX.2-klein-4B",
+  "lizenzModell": "Apache-2.0",
+  "schritte": 4,
+  "kante": 768,
+  "erzeugt": "2026-12-09T23:09:30+0100",
+  "grafikkarte": "NVIDIA GeForce RTX 3060",
+  "bilder": {
+    "basteibruecke--morgen": {
+      "datei": "basteibruecke--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine Steinbrücke mit Bögen zwischen hohen Sandsteinfelsen, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a stone arch bridge between tall sandstone rocks, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 799710,
+      "rechenzeitMs": 6379,
+      "sha256": "1f0daa40a3fd6f11c159422b5c6ed08a407806a31e173b68476c06e5429ef0ad"
+    },
+    "basteibruecke--sommer": {
+      "datei": "basteibruecke--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine Steinbrücke mit Bögen zwischen hohen Sandsteinfelsen, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a stone arch bridge between tall sandstone rocks, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 521261,
+      "rechenzeitMs": 4857,
+      "sha256": "868bd26c2f8c2281bd8099738d041313fa73a7ff1064af6132d8642f038ba7e6"
+    },
+    "basteibruecke--abend": {
+      "datei": "basteibruecke--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine Steinbrücke mit Bögen zwischen hohen Sandsteinfelsen, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a stone arch bridge between tall sandstone rocks, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 184766,
+      "rechenzeitMs": 4067,
+      "sha256": "dc58191cce0665fa2fde057dd4645676ec3c3b1728722209c5820f7e44326d9f"
+    },
+    "basteibruecke--nacht": {
+      "datei": "basteibruecke--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine Steinbrücke mit Bögen zwischen hohen Sandsteinfelsen, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a stone arch bridge between tall sandstone rocks, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 491464,
+      "rechenzeitMs": 4099,
+      "sha256": "4e272fc3eebb336a06ff7da2a7a58827579d3fc1f11a7ef226acf167f9bf48a0"
+    },
+    "basteibruecke--sandstein": {
+      "datei": "basteibruecke--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine Steinbrücke mit Bögen zwischen hohen Sandsteinfelsen, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a stone arch bridge between tall sandstone rocks, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 860341,
+      "rechenzeitMs": 4090,
+      "sha256": "b7f2f513f917da00ed20958ca64f2dea9ccc124e0b4636902aa2e2d3f4836a91"
+    },
+    "felsturm--morgen": {
+      "datei": "felsturm--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein schmaler Felsturm aus Sandstein mit einer Kiefer obendrauf, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a slender sandstone rock tower with a pine tree on top, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 604733,
+      "rechenzeitMs": 4076,
+      "sha256": "d05f889a9092ec926852dc429d238474014735b821847b6f9e48e0b5fff16dc4"
+    },
+    "felsturm--sommer": {
+      "datei": "felsturm--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein schmaler Felsturm aus Sandstein mit einer Kiefer obendrauf, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a slender sandstone rock tower with a pine tree on top, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 780314,
+      "rechenzeitMs": 4103,
+      "sha256": "17060688a582075b53efc1f836b58fbc9af57d6c7a21e0f8f4f5292e29099cbc"
+    },
+    "felsturm--abend": {
+      "datei": "felsturm--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein schmaler Felsturm aus Sandstein mit einer Kiefer obendrauf, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a slender sandstone rock tower with a pine tree on top, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 28591,
+      "rechenzeitMs": 4097,
+      "sha256": "bd2e022bd0592f4831fd014d086e4ccaf42a2c7ad36d403d0db48cf2b1b16c3a"
+    },
+    "felsturm--nacht": {
+      "datei": "felsturm--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein schmaler Felsturm aus Sandstein mit einer Kiefer obendrauf, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a slender sandstone rock tower with a pine tree on top, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 348493,
+      "rechenzeitMs": 4106,
+      "sha256": "e512005bc9506cc02946b6338e7f4a1847e322494aeca0a1c2f625c5232ac241"
+    },
+    "felsturm--sandstein": {
+      "datei": "felsturm--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein schmaler Felsturm aus Sandstein mit einer Kiefer obendrauf, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a slender sandstone rock tower with a pine tree on top, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 547760,
+      "rechenzeitMs": 4117,
+      "sha256": "84d311693612c3fcd42a84e4b4d54dc2cfb0444757747ae0acfe6feacd008cab"
+    },
+    "wanderschuh--morgen": {
+      "datei": "wanderschuh--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein brauner Wanderschuh mit roten Schnürsenkeln, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brown hiking boot with red laces, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 932109,
+      "rechenzeitMs": 4113,
+      "sha256": "c5cffd09ff0509c4531df19f3417cdb83a16d8e9f7afb234c87a5906bf9ecd3f"
+    },
+    "wanderschuh--sommer": {
+      "datei": "wanderschuh--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein brauner Wanderschuh mit roten Schnürsenkeln, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brown hiking boot with red laces, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 283530,
+      "rechenzeitMs": 4097,
+      "sha256": "3330bcec296f93e876c4a39734ea94eb020f76d268906bbf1797aa6117c2b084"
+    },
+    "wanderschuh--abend": {
+      "datei": "wanderschuh--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein brauner Wanderschuh mit roten Schnürsenkeln, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brown hiking boot with red laces, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 376383,
+      "rechenzeitMs": 4116,
+      "sha256": "bc5fae658230b4b7731d10982414dfcb3bddf367d4e942d3926d9b65194ee407"
+    },
+    "wanderschuh--nacht": {
+      "datei": "wanderschuh--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein brauner Wanderschuh mit roten Schnürsenkeln, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brown hiking boot with red laces, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 849085,
+      "rechenzeitMs": 4109,
+      "sha256": "d1abbb69763a77793c6262d730bc45e5fea216876d22e860f3f3eb0d8e73c58f"
+    },
+    "wanderschuh--sandstein": {
+      "datei": "wanderschuh--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein brauner Wanderschuh mit roten Schnürsenkeln, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brown hiking boot with red laces, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 365792,
+      "rechenzeitMs": 4107,
+      "sha256": "cd68384d0ab0c801c6633c5ccb23ebed5d36615c903a12f228fe24ea79832aa8"
+    },
+    "alter-stein--morgen": {
+      "datei": "alter-stein--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein alter, dunkler Sandsteinblock, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: an old dark sandstone block, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 928889,
+      "rechenzeitMs": 4115,
+      "sha256": "c6e05559b9d76801bf7e0a9f368a33e56e3a10b8153bfaa2299519d13749b4d1"
+    },
+    "alter-stein--sommer": {
+      "datei": "alter-stein--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein alter, dunkler Sandsteinblock, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: an old dark sandstone block, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 909742,
+      "rechenzeitMs": 4114,
+      "sha256": "42259d269b42f7aa6569f35991d479e5fb48950ce82ff8b5b6d7bf37dd41b836"
+    },
+    "alter-stein--abend": {
+      "datei": "alter-stein--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein alter, dunkler Sandsteinblock, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: an old dark sandstone block, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 614563,
+      "rechenzeitMs": 4110,
+      "sha256": "c6d29f0676d62164f05e74ef731e389c84c99dbda668edba51c5d47ed2ad847f"
+    },
+    "alter-stein--nacht": {
+      "datei": "alter-stein--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein alter, dunkler Sandsteinblock, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: an old dark sandstone block, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 523561,
+      "rechenzeitMs": 4122,
+      "sha256": "d8a77bcb0dd93b1f501d7bfcd080538ff8d84b43eba3b960fecd393b96be1df3"
+    },
+    "alter-stein--sandstein": {
+      "datei": "alter-stein--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein alter, dunkler Sandsteinblock, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: an old dark sandstone block, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 345940,
+      "rechenzeitMs": 4113,
+      "sha256": "58a44c6ce2099a32fd0b2f8a327b364db3b636ce49c2b1511d7c4159e0c94ba7"
+    },
+    "kuppel--morgen": {
+      "datei": "kuppel--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine große glockenförmige Kirchenkuppel aus hellem Sandstein, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a large bell-shaped church dome made of pale sandstone, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 716406,
+      "rechenzeitMs": 4107,
+      "sha256": "412a1a3a5877fd067f4c1d2daee4cf8b0b337ce25ef67e85bd65cd98fe0dd793"
+    },
+    "kuppel--sommer": {
+      "datei": "kuppel--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine große glockenförmige Kirchenkuppel aus hellem Sandstein, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a large bell-shaped church dome made of pale sandstone, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 489925,
+      "rechenzeitMs": 4118,
+      "sha256": "cf5a4cbe7c00976b88cfa8b711326bd6811cf646fb57571fa31c8f0838f1b219"
+    },
+    "kuppel--abend": {
+      "datei": "kuppel--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine große glockenförmige Kirchenkuppel aus hellem Sandstein, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a large bell-shaped church dome made of pale sandstone, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 212166,
+      "rechenzeitMs": 4107,
+      "sha256": "cdeb3656b373ba24761b14b8872bf4e40e5926a8faaea71784cdb69c875ca380"
+    },
+    "kuppel--nacht": {
+      "datei": "kuppel--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine große glockenförmige Kirchenkuppel aus hellem Sandstein, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a large bell-shaped church dome made of pale sandstone, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 81792,
+      "rechenzeitMs": 4071,
+      "sha256": "2ffd001153baf16e775617ca580dc6602273797d09afdfc03299ddfabb48f77c"
+    },
+    "kuppel--sandstein": {
+      "datei": "kuppel--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine große glockenförmige Kirchenkuppel aus hellem Sandstein, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a large bell-shaped church dome made of pale sandstone, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 82621,
+      "rechenzeitMs": 4085,
+      "sha256": "ec59144aebbc323b3ef999d3f12eb781eaa986bcd07947e1716ea86a78ebd486"
+    },
+    "turmkreuz--morgen": {
+      "datei": "turmkreuz--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein goldenes Kreuz mit Strahlenkranz, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a golden cross with a halo of rays, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 974544,
+      "rechenzeitMs": 4089,
+      "sha256": "a3ef2a9a7ac7bd1a386748f6350a403263e686a467856117284dee6e93ad7f9e"
+    },
+    "turmkreuz--sommer": {
+      "datei": "turmkreuz--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein goldenes Kreuz mit Strahlenkranz, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a golden cross with a halo of rays, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 616067,
+      "rechenzeitMs": 4074,
+      "sha256": "003b07efd30ad2c13ed811ec9badab77f22f8362c2062124b638ae973d712d90"
+    },
+    "turmkreuz--abend": {
+      "datei": "turmkreuz--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein goldenes Kreuz mit Strahlenkranz, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a golden cross with a halo of rays, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 2780,
+      "rechenzeitMs": 4088,
+      "sha256": "391ec3af66b3e8bfb48e60e319ce4da81213cff214cc57765548dfd0390bdb97"
+    },
+    "turmkreuz--nacht": {
+      "datei": "turmkreuz--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein goldenes Kreuz mit Strahlenkranz, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a golden cross with a halo of rays, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 294670,
+      "rechenzeitMs": 4072,
+      "sha256": "7f06b0a4afebdb6e4988154c435ca996570c47244183e7bf541e09b67acc271f"
+    },
+    "turmkreuz--sandstein": {
+      "datei": "turmkreuz--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein goldenes Kreuz mit Strahlenkranz, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a golden cross with a halo of rays, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 399291,
+      "rechenzeitMs": 4054,
+      "sha256": "cd3429240b723f2e3dc66768e8d1f8652d1a4bc85ea5c07cf229d4de9a639aae"
+    },
+    "dampflok--morgen": {
+      "datei": "dampflok--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine kleine schwarze Dampflok mit roten Rädern, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a small black steam locomotive with red wheels, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 215165,
+      "rechenzeitMs": 4068,
+      "sha256": "71ed8477a099648c7fccb2fcee35b2216db5e98ca85284f182ead7f3d677a64b"
+    },
+    "dampflok--sommer": {
+      "datei": "dampflok--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine kleine schwarze Dampflok mit roten Rädern, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a small black steam locomotive with red wheels, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 483418,
+      "rechenzeitMs": 4062,
+      "sha256": "f3040d1206d99ee8201b5003b335d8b208db3fda86d7d45f312afce4e817f41b"
+    },
+    "dampflok--abend": {
+      "datei": "dampflok--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine kleine schwarze Dampflok mit roten Rädern, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a small black steam locomotive with red wheels, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 568815,
+      "rechenzeitMs": 4053,
+      "sha256": "ef8e56b9e16ddd3c649ecf6eef4b337de72ed19ab9f2adfcd55179361d942e4d"
+    },
+    "dampflok--nacht": {
+      "datei": "dampflok--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine kleine schwarze Dampflok mit roten Rädern, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a small black steam locomotive with red wheels, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 644621,
+      "rechenzeitMs": 4067,
+      "sha256": "4cf3ee7be1b66cee75418e317b43b80db264c0e2afdf75cf0c103fd9af4470be"
+    },
+    "dampflok--sandstein": {
+      "datei": "dampflok--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine kleine schwarze Dampflok mit roten Rädern, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a small black steam locomotive with red wheels, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 897968,
+      "rechenzeitMs": 4064,
+      "sha256": "058a6fa9b6ac1ab62d0ee674c679f487e5e987c465d8c11ac7e52a19b5ac2260"
+    },
+    "goeltzschtalbruecke--morgen": {
+      "datei": "goeltzschtalbruecke--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lange Eisenbahnbrücke aus roten Ziegeln mit vielen Bögen, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a long red-brick railway viaduct with many arches, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 981280,
+      "rechenzeitMs": 4053,
+      "sha256": "9e57551a121fd90239e8f3684619c4c800dbabd48f375847e1afe984d2cfb39a"
+    },
+    "goeltzschtalbruecke--sommer": {
+      "datei": "goeltzschtalbruecke--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lange Eisenbahnbrücke aus roten Ziegeln mit vielen Bögen, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a long red-brick railway viaduct with many arches, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 901875,
+      "rechenzeitMs": 4067,
+      "sha256": "4cccbb80d78edc22e556585273547db9c636daf55b36b0dad3b4fe6e7a58d1fb"
+    },
+    "goeltzschtalbruecke--abend": {
+      "datei": "goeltzschtalbruecke--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lange Eisenbahnbrücke aus roten Ziegeln mit vielen Bögen, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a long red-brick railway viaduct with many arches, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 579756,
+      "rechenzeitMs": 4063,
+      "sha256": "27f615b1391d588fabe9a6a24b97cb6706b55662385d0fcc8b8b6d1f1036995c"
+    },
+    "goeltzschtalbruecke--nacht": {
+      "datei": "goeltzschtalbruecke--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lange Eisenbahnbrücke aus roten Ziegeln mit vielen Bögen, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a long red-brick railway viaduct with many arches, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 233150,
+      "rechenzeitMs": 4053,
+      "sha256": "bc9772a0837f4e1c33bdacb7161db1645578c5a3df9a101bc42d2e26874822aa"
+    },
+    "goeltzschtalbruecke--sandstein": {
+      "datei": "goeltzschtalbruecke--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lange Eisenbahnbrücke aus roten Ziegeln mit vielen Bögen, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a long red-brick railway viaduct with many arches, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 636523,
+      "rechenzeitMs": 4065,
+      "sha256": "3929b5b6f04a5df11e38373cdea33a8a3fd836f95b99f3d53ec2598364601aab"
+    },
+    "ziegel--morgen": {
+      "datei": "ziegel--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein roter Ziegelstein, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red brick, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 579439,
+      "rechenzeitMs": 4064,
+      "sha256": "fb20d2552fbae712a0f4cc53ca4190d20e84f2e656bf852f1a16257356a02607"
+    },
+    "ziegel--sommer": {
+      "datei": "ziegel--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein roter Ziegelstein, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red brick, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 926976,
+      "rechenzeitMs": 4055,
+      "sha256": "d175d660c1b4ffa557cd4f89774e388b538a605c351afb30a5344adf072993e3"
+    },
+    "ziegel--abend": {
+      "datei": "ziegel--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein roter Ziegelstein, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red brick, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 350437,
+      "rechenzeitMs": 4066,
+      "sha256": "9319bc74cd8343208f5c70883958190fb5002ab78a015783df52df45b945239b"
+    },
+    "ziegel--nacht": {
+      "datei": "ziegel--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein roter Ziegelstein, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red brick, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 75867,
+      "rechenzeitMs": 4064,
+      "sha256": "9c84d02ac302ae42f43c9045c8b299c541465e53ef9141717b6f681d483310fc"
+    },
+    "ziegel--sandstein": {
+      "datei": "ziegel--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein roter Ziegelstein, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red brick, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 421238,
+      "rechenzeitMs": 4054,
+      "sha256": "bc08f59efe60e25924d30d7fef4e5b7a6cf0f97e0d6e82740e05722126ec9834"
+    },
+    "ortsschild--morgen": {
+      "datei": "ortsschild--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein gelbes Ortsschild ohne Schrift, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blank yellow town sign, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 922158,
+      "rechenzeitMs": 4067,
+      "sha256": "91786d5a7e3f0a7ac3dce01efcaa72e5ee105339f51653aba0d255da83333abc"
+    },
+    "ortsschild--sommer": {
+      "datei": "ortsschild--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein gelbes Ortsschild ohne Schrift, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blank yellow town sign, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 621981,
+      "rechenzeitMs": 4065,
+      "sha256": "697264d9996c00c4509a504c693b1cd2188abf97111655e70e6a1e3ad4900f20"
+    },
+    "ortsschild--abend": {
+      "datei": "ortsschild--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein gelbes Ortsschild ohne Schrift, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blank yellow town sign, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 39374,
+      "rechenzeitMs": 4053,
+      "sha256": "4f8878e73debf6a2871cf81be9422df7a02cc5b67af02f467882b6e278876622"
+    },
+    "ortsschild--nacht": {
+      "datei": "ortsschild--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein gelbes Ortsschild ohne Schrift, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blank yellow town sign, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 620920,
+      "rechenzeitMs": 4065,
+      "sha256": "973a4b28ce9725f19a8283a5700755acd9c6b38e1ba0a92480a817d562faf85f"
+    },
+    "ortsschild--sandstein": {
+      "datei": "ortsschild--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein gelbes Ortsschild ohne Schrift, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blank yellow town sign, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 430053,
+      "rechenzeitMs": 4064,
+      "sha256": "b88e76c00842a8cc846d519f5365b0a7b7397a662a32f1ea6c911cae555bb343"
+    },
+    "schiefer-turm--morgen": {
+      "datei": "schiefer-turm--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein weißer runder Turm, der ein wenig schief steht, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a white round tower leaning slightly, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 553455,
+      "rechenzeitMs": 4051,
+      "sha256": "ce9a1a8ae6bfbfa4da77ab37458cf7222ef54c7d3032a407a2d4cccb428f3fcc"
+    },
+    "schiefer-turm--sommer": {
+      "datei": "schiefer-turm--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein weißer runder Turm, der ein wenig schief steht, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a white round tower leaning slightly, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 900992,
+      "rechenzeitMs": 4067,
+      "sha256": "ed35b524c6b8ce6d9378440be3c495f323c51d1909cf7d28d20882c84414908a"
+    },
+    "schiefer-turm--abend": {
+      "datei": "schiefer-turm--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein weißer runder Turm, der ein wenig schief steht, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a white round tower leaning slightly, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 493093,
+      "rechenzeitMs": 4064,
+      "sha256": "50e9c9452c45f07e3ae1843454ab6a936ee1d8d539b64289ffc43f8640339a43"
+    },
+    "schiefer-turm--nacht": {
+      "datei": "schiefer-turm--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein weißer runder Turm, der ein wenig schief steht, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a white round tower leaning slightly, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 218523,
+      "rechenzeitMs": 4053,
+      "sha256": "1767b73af1c978135af4d9abe4a07c99c528fb3f627ef46fb9422e9b5eba9d3a"
+    },
+    "schiefer-turm--sandstein": {
+      "datei": "schiefer-turm--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein weißer runder Turm, der ein wenig schief steht, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a white round tower leaning slightly, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 75446,
+      "rechenzeitMs": 4065,
+      "sha256": "cf260f368a5e4166e5ad71e4f60136e7280009ca0ed31c98662d8a4033ee7c86"
+    },
+    "lot--morgen": {
+      "datei": "lot--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein Senklot aus Messing an einer Schnur, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brass plumb bob on a string, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 459186,
+      "rechenzeitMs": 4062,
+      "sha256": "0b343bd329889c42be45149827176df6b7c4a292ed00b4bea566b4130b9d7f35"
+    },
+    "lot--sommer": {
+      "datei": "lot--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein Senklot aus Messing an einer Schnur, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brass plumb bob on a string, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 138121,
+      "rechenzeitMs": 4055,
+      "sha256": "cdb890f4ddabddea285ce16b162fbda864a7bbe6386127012fbb7673850d7501"
+    },
+    "lot--abend": {
+      "datei": "lot--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein Senklot aus Messing an einer Schnur, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brass plumb bob on a string, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 579546,
+      "rechenzeitMs": 4067,
+      "sha256": "a113138c222e1987173564f03a442144b457c028ff1aae11952f21e65977d862"
+    },
+    "lot--nacht": {
+      "datei": "lot--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein Senklot aus Messing an einer Schnur, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brass plumb bob on a string, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 891628,
+      "rechenzeitMs": 4065,
+      "sha256": "2b2e654ee96955dc071c9006273f0f1362999a67cf92899c41573c9cff50ac80"
+    },
+    "lot--sandstein": {
+      "datei": "lot--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein Senklot aus Messing an einer Schnur, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a brass plumb bob on a string, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 329249,
+      "rechenzeitMs": 4051,
+      "sha256": "1fda5298f038add80431d6ae0e8f26d6e5a24d99de9d25b102a8015775257b4e"
+    },
+    "abzeichen-bastei--morgen": {
+      "datei": "abzeichen-bastei--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine grüne Rosette, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a green rosette badge, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 147367,
+      "rechenzeitMs": 4066,
+      "sha256": "5f0d44d1b8b6a4812e5ea880962fc0970322718fccf1ad90d2fc3d9fd8eaccb2"
+    },
+    "abzeichen-bastei--sommer": {
+      "datei": "abzeichen-bastei--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine grüne Rosette, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a green rosette badge, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 913688,
+      "rechenzeitMs": 4063,
+      "sha256": "5cc83b7ad301523e72e9aa457fc0cdf482726bfafb55cdddd65e0050fe50420a"
+    },
+    "abzeichen-bastei--abend": {
+      "datei": "abzeichen-bastei--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine grüne Rosette, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a green rosette badge, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 759725,
+      "rechenzeitMs": 4058,
+      "sha256": "ba39ce74388fc2eee055021501774a5a0b6d1f701a1b9f4d7775b9261d384b68"
+    },
+    "abzeichen-bastei--nacht": {
+      "datei": "abzeichen-bastei--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine grüne Rosette, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a green rosette badge, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 218419,
+      "rechenzeitMs": 4070,
+      "sha256": "37fce6540d6c7a0b17ad24f71b6d328d50a76e5d331b736562ea4d1649574e5e"
+    },
+    "abzeichen-bastei--sandstein": {
+      "datei": "abzeichen-bastei--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine grüne Rosette, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a green rosette badge, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 620318,
+      "rechenzeitMs": 4066,
+      "sha256": "c67e9114b76617ae0cdbc04e5767822bcd8872077419b1b18131cae87f3ed04e"
+    },
+    "abzeichen-frauenkirche--morgen": {
+      "datei": "abzeichen-frauenkirche--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine blaue Rosette, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blue rosette badge, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 456222,
+      "rechenzeitMs": 4053,
+      "sha256": "f917d48e36602d9c20f1ef18cde20bf22cf7c22758245fa19ccc74a881685ff4"
+    },
+    "abzeichen-frauenkirche--sommer": {
+      "datei": "abzeichen-frauenkirche--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine blaue Rosette, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blue rosette badge, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 177773,
+      "rechenzeitMs": 4066,
+      "sha256": "28d1389e1d7e3b0cffa1c8020d2cb86a3e10bbfb0ef171678f8fd24c9eabb691"
+    },
+    "abzeichen-frauenkirche--abend": {
+      "datei": "abzeichen-frauenkirche--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine blaue Rosette, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blue rosette badge, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 272574,
+      "rechenzeitMs": 4066,
+      "sha256": "d36bb6047d3df49fd2a995169f6801fa9d4c78588222ea0e27feaec64e4cfa17"
+    },
+    "abzeichen-frauenkirche--nacht": {
+      "datei": "abzeichen-frauenkirche--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine blaue Rosette, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blue rosette badge, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 546568,
+      "rechenzeitMs": 4053,
+      "sha256": "7d58ab724e54cdf7d3bc84333ba28a11752988e66fc100d4f2260659f8cea89e"
+    },
+    "abzeichen-frauenkirche--sandstein": {
+      "datei": "abzeichen-frauenkirche--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine blaue Rosette, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a blue rosette badge, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 857525,
+      "rechenzeitMs": 4069,
+      "sha256": "eee3ed04e4f28f81722e74197739a2367a5bce3578e92e0314e7d723eb05027e"
+    },
+    "abzeichen-goeltzschtal--morgen": {
+      "datei": "abzeichen-goeltzschtal--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine rote Rosette, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red rosette badge, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 489597,
+      "rechenzeitMs": 4061,
+      "sha256": "c6d69017888bb5a5c140e00c041f211345e44033dfd3f8647cd700bd1c3e8b81"
+    },
+    "abzeichen-goeltzschtal--sommer": {
+      "datei": "abzeichen-goeltzschtal--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine rote Rosette, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red rosette badge, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 665178,
+      "rechenzeitMs": 4054,
+      "sha256": "0284d84cc9679033b15f50237f2de1d70f5ea80b4a1f283721bf2c145720eb2e"
+    },
+    "abzeichen-goeltzschtal--abend": {
+      "datei": "abzeichen-goeltzschtal--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine rote Rosette, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red rosette badge, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 233967,
+      "rechenzeitMs": 4068,
+      "sha256": "2119d36e15616c5dea659225b206ab1162557417b0e043e234ca10467170fbe5"
+    },
+    "abzeichen-goeltzschtal--nacht": {
+      "datei": "abzeichen-goeltzschtal--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine rote Rosette, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red rosette badge, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 553869,
+      "rechenzeitMs": 4065,
+      "sha256": "abaf87ce716e461e75d48d43f9fca6a0abd27c474995e39f9a6b510a237166bd"
+    },
+    "abzeichen-goeltzschtal--sandstein": {
+      "datei": "abzeichen-goeltzschtal--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine rote Rosette, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a red rosette badge, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 83120,
+      "rechenzeitMs": 4054,
+      "sha256": "d3481615d23647e6ecae43f3935fbd8efc8f5e0822a9e51c823278eeb0cba607"
+    },
+    "abzeichen-bautzen--morgen": {
+      "datei": "abzeichen-bautzen--morgen.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lila Rosette, im weichen Morgenlicht mit Wolken. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a purple rosette badge, in soft morning light with clouds. no people, no faces, no text, no logos, no weapons.",
+      "seed": 664400,
+      "rechenzeitMs": 4070,
+      "sha256": "6bc8b33e4dea81152622469807566963fc9dcaa7b5c80d40ac257af0ba58def5"
+    },
+    "abzeichen-bautzen--sommer": {
+      "datei": "abzeichen-bautzen--sommer.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lila Rosette, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a purple rosette badge, on a bright sunny summer day. no people, no faces, no text, no logos, no weapons.",
+      "seed": 305923,
+      "rechenzeitMs": 4066,
+      "sha256": "10529a2e8639fb3470c4f0d6b5ab482c0302ec54b21ba0c0849a789fab5b8dcc"
+    },
+    "abzeichen-bautzen--abend": {
+      "datei": "abzeichen-bautzen--abend.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lila Rosette, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a purple rosette badge, in a warm sunset over hills. no people, no faces, no text, no logos, no weapons.",
+      "seed": 271964,
+      "rechenzeitMs": 4055,
+      "sha256": "07790cfd1c2b795d330f55287a5bf21b1dc3aceb14963f6cf9e60a406f4cdfda"
+    },
+    "abzeichen-bautzen--nacht": {
+      "datei": "abzeichen-bautzen--nacht.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lila Rosette, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a purple rosette badge, under a starry sky with a moon. no people, no faces, no text, no logos, no weapons.",
+      "seed": 596558,
+      "rechenzeitMs": 4070,
+      "sha256": "54d636d0824f58d419f4c6047ae5c78b7f0951e3b261f95dc1c0f69431f11ce1"
+    },
+    "abzeichen-bautzen--sandstein": {
+      "datei": "abzeichen-bautzen--sandstein.webp",
+      "de": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lila Rosette, in warmen Sandsteinfarben. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos.",
+      "en": "friendly children's book illustration, clean outlines, warm colours: a purple rosette badge, in warm sandstone colours. no people, no faces, no text, no logos, no weapons.",
+      "seed": 841915,
+      "rechenzeitMs": 4066,
+      "sha256": "bd11d3fa9ea50dec5f6d2a94f175d4e5b86f379feb1b5c9f91ce9f43c422e216"
+    }
+  }
+}

@@ -32,7 +32,7 @@ services:
 
   pruefer:
     # Playwright mit Chromium, Firefox und WebKit; dieselbe Version wie das npm-Paket unten
-    image: mcr.microsoft.com/playwright:v1.65.3-noble
+    image: mcr.microsoft.com/playwright:v1.65.2-noble
     network_mode: "service:netz"
     working_dir: /app
     user: "${UID_GID:-1000:1000}"
@@ -47,4 +47,4 @@ services:
     depends_on:
       spur:
         condition: service_healthy
-    command: ["sh", "-c", "npm install --silent --no-audit --no-fund --prefix /tmp/pw playwright-core@1.65.3 && node tools/qr-pngs.js \"$$AUSGABE/qr\" http://localhost:8080/ && node test/e2e/browsermatrix.js"]
+    command: ["sh", "-c", "npm install --silent --no-audit --no-fund --prefix /tmp/pw playwright-core@1.65.2 && node tools/qr-pngs.js \"$$AUSGABE/qr\" http://localhost:8080/ && node test/e2e/browsermatrix.js"]

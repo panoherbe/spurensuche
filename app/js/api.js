@@ -8,14 +8,15 @@ export class ApiFehler extends Error {
 
 const basis = () => new URL('./', document.baseURI);
 
-async function aufruf(pfad, { methode = 'GET', daten, token, roh = false } = {}) {
+async function aufruf(pfad, { methode = 'GET', daten, token, roh = false, signal } = {}) {
   const kopf = { Accept: 'application/json' };
   if (daten !== undefined) kopf['Content-Type'] = 'application/json';
   if (token) kopf.Authorization = `Bearer ${token}`;
   let r;
   try {
-    r = await fetch(new URL(pfad.replace(/^\//, ''), basis()), { method: methode, headers: kopf, body: daten === undefined ? undefined : JSON.stringify(daten), credentials: 'same-origin', cache: 'no-store' });
-  } catch {
+    r = await fetch(new URL(pfad.replace(/^\//, ''), basis()), { method: methode, headers: kopf, body: daten === undefined ? undefined : JSON.stringify(daten), credentials: 'same-origin', cache: 'no-store', signal });
+  } catch (f) {
+    if (f?.name === 'TimeoutError' || f?.name === 'AbortError') throw new ApiFehler(0, 'Zeit abgelaufen', { grund: 'frist' });
     throw new ApiFehler(0, 'Keine Verbindung. Die Daten bleiben im Gerät und werden später übertragen.');
   }
   if (roh && r.ok) return r;
@@ -33,6 +34,7 @@ export class HttpApi {
   geraet(token) { return aufruf('api/v1/geraet', { token }); }
   sync(token, daten) { return aufruf('api/v1/sync', { methode: 'POST', daten, token }); }
   bildbeitrag(daten, token = null) { return aufruf('api/v1/bildbeitraege', { methode: 'POST', daten, token }); }
+  kiBild(daten, signal) { return aufruf('api/v1/ki-bild', { methode: 'POST', daten, signal }); }
 
   // Anmeldung
   ich() { return aufruf('api/v1/ich'); }

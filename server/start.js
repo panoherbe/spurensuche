@@ -58,6 +58,7 @@ const cfg = {
   aufbewahrungWochen: Number(e.SPUR_AUFBEWAHRUNG_WOCHEN ?? 12),
   lernendeAnmeldung: e.SPUR_LERNENDE_ANMELDUNG === 'pflicht' ? 'pflicht' : 'optional',
   werkstatt: ja(e.SPUR_WERKSTATT),
+  ki: { dienst: e.SPUR_KI_DIENST || null, parallel: Number(e.SPUR_KI_PARALLEL ?? 1) },
   standBezeichnung: (e.SPUR_STAND_BEZEICHNUNG ?? '').slice(0, 40) || null,
   versionBild: (e.SPUR_VERSION_BILD ?? '').replace(/[^\w.+-]/g, '').slice(0, 40) || null,
   betriebSchluessel: e.SPUR_BETRIEB_SCHLUESSEL || null,

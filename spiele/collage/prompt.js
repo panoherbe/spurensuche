@@ -29,3 +29,21 @@ export function bauePrompt(itemIds, optionen, bausteine) {
     items: ids,
   };
 }
+
+/**
+ * KI-Bild (Option 1): Auftrag aus genau einem Sammelstück als Hauptmotiv und der Farbstimmung, wieder nur aus geprüften
+ * Bausteinen. Liefert { de, en, motiv, farbstimmung, schluessel } oder null, wenn das Motiv keinen Baustein hat.
+ * Der Schlüssel benennt das Paar (motiv--farbstimmung), etwa für vorab erzeugte Beispielbilder.
+ */
+export function baueKiPrompt(motiv, optionen, bausteine) {
+  if (!bausteine?.items?.[motiv]) return null;
+  const o = einstellungen(optionen);
+  const satz = (sprache) => `${bausteine.stil[sprache]}: ${bausteine.items[motiv][sprache]}, ${bausteine.farbstimmung[o.farbstimmung][sprache]}`;
+  return {
+    de: `${satz('de')}. ${bausteine.ausschluss.de}.`,
+    en: `${satz('en')}. ${bausteine.ausschluss.en}.`,
+    motiv,
+    farbstimmung: o.farbstimmung,
+    schluessel: `${motiv}--${o.farbstimmung}`,
+  };
+}

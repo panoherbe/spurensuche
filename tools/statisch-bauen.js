@@ -25,6 +25,8 @@ for (const d of inhalte.offlineListe.dateien) {
   await cp(quelle, join(ziel, d.pfad));
 }
 for (const datei of ['sw.js', 'manifest.webmanifest', 'betrieb.html', 'status.html']) await cp(join(WURZEL, 'app', datei), join(ziel, datei));
+// KI-Bild: vorab erzeugte Beispielbilder (simuliert), nicht im Offline-Paket (inhalte/ki-beispiele/)
+await cp(join(WURZEL, 'inhalte', 'ki-beispiele'), join(ziel, 'inhalte', 'ki-beispiele'), { recursive: true }).catch(() => {});
 // ohne eigene Vorschläge je Zeitrahmen: leere Liste, damit die Seite keine 404 sieht
 if (!inhalte.offlineListe.dateien.some((d) => d.pfad === 'inhalte/ablaeufe.json')) {
   await mkdir(join(ziel, 'inhalte'), { recursive: true });

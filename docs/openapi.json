@@ -329,6 +329,113 @@
         }
       }
     },
+    "/api/v1/ki-bild": {
+      "post": {
+        "summary": "KI-Bild (Option 1): Auftrag nur aus Bausteinen (Sammelstück als Hauptmotiv, Farbstimmung), kein Freitext; Warteschlange vor dem Bildmodell, Frist 29 s; ohne Bilddienst vorab erzeugte Beispielbilder (simuliert). Bei Fehler zeigt die App die Collage.",
+        "tags": [
+          "Gerät"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "motiv"
+                ],
+                "properties": {
+                  "motiv": {
+                    "type": "string",
+                    "description": "Kennung eines Sammelstücks mit Baustein (inhalte/prompt-bausteine.json)"
+                  },
+                  "farbstimmung": {
+                    "enum": [
+                      "morgen",
+                      "sommer",
+                      "abend",
+                      "nacht",
+                      "sandstein"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "art": {
+                      "const": "ki-generiert"
+                    },
+                    "prompt": {
+                      "type": "object",
+                      "properties": {
+                        "de": {
+                          "type": "string"
+                        },
+                        "en": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "modell": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "simuliert": {
+                      "type": "boolean"
+                    },
+                    "wartezeitMs": {
+                      "type": "integer"
+                    },
+                    "rechenzeitMs": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "gesamtMs": {
+                      "type": "integer"
+                    },
+                    "bild": {
+                      "type": "string",
+                      "description": "data:-URL (WebP, PNG oder JPEG)"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/F400"
+          },
+          "404": {
+            "$ref": "#/components/responses/F404"
+          },
+          "429": {
+            "$ref": "#/components/responses/F429"
+          },
+          "502": {
+            "$ref": "#/components/responses/F502"
+          },
+          "503": {
+            "$ref": "#/components/responses/F503"
+          },
+          "504": {
+            "$ref": "#/components/responses/F504"
+          }
+        }
+      }
+    },
     "/anmeldung/start": {
       "get": {
         "summary": "Anmeldung beim Anmeldedienst beginnen (Weiterleitung)",
@@ -3119,6 +3226,36 @@
       },
       "F429": {
         "description": "zu viele Versuche",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Fehler"
+            }
+          }
+        }
+      },
+      "F502": {
+        "description": "Bilddienst nicht erreichbar",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Fehler"
+            }
+          }
+        }
+      },
+      "F503": {
+        "description": "Warteschlange voll",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Fehler"
+            }
+          }
+        }
+      },
+      "F504": {
+        "description": "Frist abgelaufen",
         "content": {
           "application/json": {
             "schema": {

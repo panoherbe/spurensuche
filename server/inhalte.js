@@ -13,7 +13,8 @@ export const OFFLINE_ORDNER = {
 const SEITEN = ['index.html', 'lehrkraefte.html'];
 // ausgelassen: versteckte Dateien, Entwürfe, Testordner, Lies-mich-Dateien, die Werkstatt-Seite und Arbeitsordner
 // der Spiele mit Unterstrich (Prüfung, Nachweis, Vorschau, Werkzeuge); nur spiele/_gemeinsam brauchen die Geräte
-const AUSGESCHLOSSEN = /(^|\/)(\.[^/]*|_entwurf[^/]*|tests?)(\/|$)|(^|\/)README\.md$|(^|\/)werkstatt\.|(^|\/)_(?!gemeinsam(\/|$))[^/]*\//;
+// ki-beispiele: Beispielbilder für das KI-Bild brauchen ohnehin Netz; sie gehören nicht ins Offline-Paket
+const AUSGESCHLOSSEN = /(^|\/)(\.[^/]*|_entwurf[^/]*|tests?|ki-beispiele)(\/|$)|(^|\/)README\.md$|(^|\/)werkstatt\.|(^|\/)_(?!gemeinsam(\/|$))[^/]*\//;
 
 async function dateienIn(wurzel, ordner) {
   const aus = [];
