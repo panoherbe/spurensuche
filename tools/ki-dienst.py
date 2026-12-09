@@ -26,6 +26,7 @@ import json
 import sys
 import threading
 import time
+import traceback
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 MODELL = "black-forest-labs/FLUX.2-klein-4B"
@@ -98,6 +99,7 @@ class Dienst(BaseHTTPRequestHandler):
             prompt = str(auftrag["prompt"])[:1000]
             daten, ms = male(prompt, int(auftrag.get("seed", 0)), int(auftrag.get("kante", 768)))
         except Exception as e:  # noqa: BLE001 – der Dienst antwortet immer, die App fällt auf die Collage zurück
+            traceback.print_exc()
             return self._json(500, {"fehler": type(e).__name__})
         self.send_response(200)
         self.send_header("Content-Type", "image/webp")

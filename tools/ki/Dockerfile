@@ -6,6 +6,8 @@ FROM python:3.12-slim-bookworm
 RUN pip install --no-cache-dir torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128 \
  && pip install --no-cache-dir diffusers==0.43.0 transformers==5.27.0 accelerate==1.16.0 bitsandbytes==0.50.2 \
       safetensors==0.8.0 sentencepiece==0.2.3 huggingface_hub==2.6.0 pillow==13.0.0
+# Triton (in PyTorch) übersetzt beim ersten Lauf kleine Hilfsprogramme und braucht dafür einen C-Compiler
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev && rm -rf /var/lib/apt/lists/*
 COPY ki-dienst.py /dienst/ki-dienst.py
 ENV PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
 EXPOSE 8188
