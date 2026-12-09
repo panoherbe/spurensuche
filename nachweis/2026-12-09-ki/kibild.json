@@ -1,0 +1,310 @@
+{
+  "zeitpunkt": "2026-12-09T22:36:39.065Z",
+  "axe": "4.10.2",
+  "schritte": [
+    "ki-bild",
+    "ki-rueckfall"
+  ],
+  "fehler": [],
+  "barrierefreiheit": {
+    "ki-bild": {
+      "verstoesse": [],
+      "bestanden": 25,
+      "unvollstaendig": 1
+    },
+    "ki-rueckfall": {
+      "verstoesse": [],
+      "bestanden": 25,
+      "unvollstaendig": 1
+    }
+  },
+  "messung": {
+    "simuliert": true,
+    "hinweis": "Familie und Aufträge sind simuliert (skriptgesteuert); Bildmodell, Schnittstelle und Oberfläche sind echt.",
+    "dienst": {
+      "dienst": true,
+      "fristSekunden": 30
+    },
+    "baukasten": {
+      "motive": 16,
+      "textfelder": 0,
+      "proben": [
+        {
+          "motiv": "basteibruecke",
+          "farbstimmung": "sommer",
+          "auftrag": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine Steinbrücke mit Bögen zwischen hohen Sandsteinfelsen, an einem hellen Sommertag mit Sonne. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos."
+        },
+        {
+          "motiv": "alter-stein",
+          "farbstimmung": "nacht",
+          "auftrag": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: ein alter, dunkler Sandsteinblock, unter einem Sternenhimmel mit Mond. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos."
+        },
+        {
+          "motiv": "abzeichen-bautzen",
+          "farbstimmung": "abend",
+          "auftrag": "Bild im Stil einer freundlichen Kinderbuch-Illustration mit klaren Umrissen und warmen Farben: eine lila Rosette, im warmen Abendrot über Hügeln. ohne Menschen, ohne Gesichter, ohne Schrift, ohne Logos."
+        }
+      ]
+    },
+    "oberflaeche": [
+      {
+        "motiv": "basteibruecke",
+        "farbstimmung": "morgen",
+        "ms": 5809,
+        "ergebnis": "bild"
+      },
+      {
+        "motiv": "alter-stein",
+        "farbstimmung": "sommer",
+        "ms": 4912,
+        "ergebnis": "bild"
+      },
+      {
+        "motiv": "dampflok",
+        "farbstimmung": "abend",
+        "ms": 4184,
+        "ergebnis": "bild"
+      },
+      {
+        "motiv": "ortsschild",
+        "farbstimmung": "nacht",
+        "ms": 4167,
+        "ergebnis": "bild"
+      },
+      {
+        "motiv": "abzeichen-bastei",
+        "farbstimmung": "sandstein",
+        "ms": 4121,
+        "ergebnis": "bild"
+      }
+    ],
+    "schnittstelle": [
+      {
+        "motiv": "basteibruecke",
+        "farbstimmung": "morgen",
+        "status": 200,
+        "rechenzeitMs": 4039,
+        "wartezeitMs": 0,
+        "gesamtMs": 4103,
+        "clientMs": 4109,
+        "bytes": 36533,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "turmkreuz",
+        "farbstimmung": "sommer",
+        "status": 200,
+        "rechenzeitMs": 4069,
+        "wartezeitMs": 0,
+        "gesamtMs": 4119,
+        "clientMs": 4122,
+        "bytes": 25520,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "schiefer-turm",
+        "farbstimmung": "abend",
+        "status": 200,
+        "rechenzeitMs": 4075,
+        "wartezeitMs": 0,
+        "gesamtMs": 4128,
+        "clientMs": 4130,
+        "bytes": 29969,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "abzeichen-bautzen",
+        "farbstimmung": "nacht",
+        "status": 200,
+        "rechenzeitMs": 4064,
+        "wartezeitMs": 1,
+        "gesamtMs": 4109,
+        "clientMs": 4110,
+        "bytes": 22673,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "kuppel",
+        "farbstimmung": "sandstein",
+        "status": 200,
+        "rechenzeitMs": 4078,
+        "wartezeitMs": 0,
+        "gesamtMs": 4125,
+        "clientMs": 4126,
+        "bytes": 26039,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "ortsschild",
+        "farbstimmung": "morgen",
+        "status": 200,
+        "rechenzeitMs": 4076,
+        "wartezeitMs": 1,
+        "gesamtMs": 4117,
+        "clientMs": 4119,
+        "bytes": 12524,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "abzeichen-goeltzschtal",
+        "farbstimmung": "sommer",
+        "status": 200,
+        "rechenzeitMs": 4064,
+        "wartezeitMs": 0,
+        "gesamtMs": 4108,
+        "clientMs": 4110,
+        "bytes": 19049,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "alter-stein",
+        "farbstimmung": "abend",
+        "status": 200,
+        "rechenzeitMs": 4078,
+        "wartezeitMs": 1,
+        "gesamtMs": 4134,
+        "clientMs": 4135,
+        "bytes": 26057,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "ziegel",
+        "farbstimmung": "nacht",
+        "status": 200,
+        "rechenzeitMs": 4080,
+        "wartezeitMs": 0,
+        "gesamtMs": 4127,
+        "clientMs": 4131,
+        "bytes": 20183,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      },
+      {
+        "motiv": "abzeichen-frauenkirche",
+        "farbstimmung": "sandstein",
+        "status": 200,
+        "rechenzeitMs": 4064,
+        "wartezeitMs": 1,
+        "gesamtMs": 4107,
+        "clientMs": 4108,
+        "bytes": 18569,
+        "modell": "black-forest-labs/FLUX.2-klein-4B",
+        "simuliert": false
+      }
+    ],
+    "spitzenlast": {
+      "gleichzeitig": 9,
+      "bilder": 7,
+      "collageNachFrist": 2,
+      "sonstige": [],
+      "langsamstesBildMs": 28912,
+      "rueckfallMs": [
+        29006,
+        29004
+      ],
+      "oberflaeche": {
+        "ergebnis": "collage",
+        "grund": "frist",
+        "ms": 29177,
+        "marke": null,
+        "alt": "Collage aus euren Sammelstücken (ohne KI)",
+        "auftragDaneben": null,
+        "hinweis": "Die Collage entsteht ohne KI, nach festen Regeln, auch ohne Netz."
+      },
+      "einzeln": [
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 0,
+          "ms": 4141
+        },
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 4136,
+          "ms": 8262
+        },
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 8257,
+          "ms": 12373
+        },
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 12367,
+          "ms": 16524
+        },
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 16518,
+          "ms": 20645
+        },
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 20639,
+          "ms": 24784
+        },
+        {
+          "status": 200,
+          "grund": null,
+          "wartezeitMs": 24778,
+          "ms": 28912
+        },
+        {
+          "status": 504,
+          "grund": "frist",
+          "wartezeitMs": null,
+          "ms": 29006
+        },
+        {
+          "status": 504,
+          "grund": "frist",
+          "wartezeitMs": null,
+          "ms": 29004
+        }
+      ]
+    },
+    "ohneNetz": {
+      "ergebnis": "collage",
+      "grund": "netz",
+      "ms": 229,
+      "marke": null,
+      "alt": "Collage aus euren Sammelstücken (ohne KI)",
+      "auftragDaneben": null,
+      "hinweis": "Die Collage entsteht ohne KI, nach festen Regeln, auch ohne Netz."
+    },
+    "zustand": {
+      "ok": true,
+      "version": "0.1.0",
+      "installiert": "0.1.0",
+      "schema": 2,
+      "inhaltVersion": "b57168095b6d0a62",
+      "inhaltFehler": 0,
+      "zeit": "2026-12-09T22:36:39.065Z",
+      "gestartet": "2026-12-09T22:34:41.140Z",
+      "betrieb": {
+        "zustand": "gut",
+        "anmeldedienst": "nicht-eingerichtet",
+        "inhalte": "gut"
+      },
+      "anmeldung": {
+        "anmeldedienst": true,
+        "zugangsschluessel": true,
+        "attrappe": true
+      },
+      "lernendeAnmeldung": "optional"
+    }
+  }
+}

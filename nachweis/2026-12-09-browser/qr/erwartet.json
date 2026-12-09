@@ -1,0 +1,104 @@
+[
+  {
+    "datei": "qr-00.png",
+    "text": "NORD-1234",
+    "version": 1,
+    "maske": 4
+  },
+  {
+    "datei": "qr-01.png",
+    "text": "K7QH-M3PZ",
+    "version": 1,
+    "maske": 1
+  },
+  {
+    "datei": "qr-02.png",
+    "text": "http://localhost:8080/index.html#/beitritt?code=K7QH-M3PZ",
+    "version": 4,
+    "maske": 4
+  },
+  {
+    "datei": "qr-03.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxx",
+    "version": 3,
+    "maske": 2
+  },
+  {
+    "datei": "qr-04.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 4,
+    "maske": 0
+  },
+  {
+    "datei": "qr-05.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 5,
+    "maske": 0
+  },
+  {
+    "datei": "qr-06.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 6,
+    "maske": 0
+  },
+  {
+    "datei": "qr-07.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 6,
+    "maske": 0
+  },
+  {
+    "datei": "qr-08.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 7,
+    "maske": 1
+  },
+  {
+    "datei": "qr-09.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 8,
+    "maske": 2
+  },
+  {
+    "datei": "qr-10.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 9,
+    "maske": 0
+  },
+  {
+    "datei": "qr-11.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 9,
+    "maske": 0
+  },
+  {
+    "datei": "qr-12.png",
+    "text": "http://localhost:8080/#/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "version": 10,
+    "maske": 0
+  },
+  {
+    "datei": "qr-13.png",
+    "text": "http://localhost:8080/#/ort/bastei?code=BASTEI-1851",
+    "version": 4,
+    "maske": 3
+  },
+  {
+    "datei": "qr-14.png",
+    "text": "http://localhost:8080/#/ort/frauenkirche?code=DRESDEN-2005",
+    "version": 4,
+    "maske": 4
+  },
+  {
+    "datei": "qr-15.png",
+    "text": "http://localhost:8080/#/ort/goeltzschtal?code=VOGTLAND-1851",
+    "version": 4,
+    "maske": 2
+  },
+  {
+    "datei": "qr-16.png",
+    "text": "http://localhost:8080/#/ort/bautzen?code=BUDYSIN-1490",
+    "version": 4,
+    "maske": 2
+  }
+]

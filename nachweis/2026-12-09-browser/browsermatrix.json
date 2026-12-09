@@ -1,0 +1,734 @@
+{
+  "simuliert": true,
+  "hinweis": "Gruppen, Lehrkraft und Kamerabild sind simuliert (skriptgesteuert); die QR-Codes sind die der App.",
+  "browser": {
+    "chromium": {
+      "schritte": [
+        {
+          "name": "QR-Decoder: alle Codes, gedruckt und als Kamerabild",
+          "ok": true,
+          "ms": 22645,
+          "wert": "17 von 17 Codes je zweimal gelesen (Weg: decoder)"
+        },
+        {
+          "name": "QR-Scan in der App (Kamera simuliert)",
+          "ok": true,
+          "ms": 199,
+          "wert": "bestätigt nach 59 ms"
+        },
+        {
+          "name": "Schulgruppe: Beitritt, zwei Aufgaben vor Ort",
+          "ok": true,
+          "ms": 231,
+          "wert": {
+            "testort-nord": 0,
+            "testort-sued": 0
+          }
+        },
+        {
+          "name": "Offline-Paket vollständig im Gerät",
+          "ok": true,
+          "ms": 10,
+          "wert": {
+            "gesteuert": true,
+            "dateien": 80,
+            "vorhanden": 80,
+            "bytes": 866819
+          }
+        },
+        {
+          "name": "Netz weg: neu laden, weiterspielen",
+          "ok": true,
+          "ms": 624,
+          "wert": {
+            "anzeige": "Offline · 4 warten",
+            "server": {
+              "testort-nord": 0,
+              "testort-sued": 0
+            }
+          }
+        },
+        {
+          "name": "Netz zurück: übertragen, ohne Doppelzählung",
+          "ok": true,
+          "ms": 2059,
+          "wert": {
+            "nachher": {
+              "testort-nord": 2,
+              "testort-sued": 1
+            },
+            "zweimal": {
+              "testort-nord": 2,
+              "testort-sued": 1
+            }
+          }
+        }
+      ],
+      "fehler": [],
+      "konsole": [],
+      "version": "159.0.8154.6",
+      "qr": {
+        "weg": "decoder",
+        "barcodeDetector": false,
+        "zeilen": [
+          {
+            "datei": "qr-00.png",
+            "version": 1,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "1 von 8",
+            "msGedruckt": 28,
+            "msKameraJeBild": 139
+          },
+          {
+            "datei": "qr-01.png",
+            "version": 1,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "1 von 8",
+            "msGedruckt": 2,
+            "msKameraJeBild": 136
+          },
+          {
+            "datei": "qr-02.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 130
+          },
+          {
+            "datei": "qr-03.png",
+            "version": 3,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "2 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 151
+          },
+          {
+            "datei": "qr-04.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 12,
+            "msKameraJeBild": 153
+          },
+          {
+            "datei": "qr-05.png",
+            "version": 5,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "3 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 156
+          },
+          {
+            "datei": "qr-06.png",
+            "version": 6,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "6 von 8",
+            "msGedruckt": 6,
+            "msKameraJeBild": 154
+          },
+          {
+            "datei": "qr-07.png",
+            "version": 6,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "6 von 8",
+            "msGedruckt": 7,
+            "msKameraJeBild": 157
+          },
+          {
+            "datei": "qr-08.png",
+            "version": 7,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "2 von 8",
+            "msGedruckt": 9,
+            "msKameraJeBild": 156
+          },
+          {
+            "datei": "qr-09.png",
+            "version": 8,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 10,
+            "msKameraJeBild": 163
+          },
+          {
+            "datei": "qr-10.png",
+            "version": 9,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 13,
+            "msKameraJeBild": 160
+          },
+          {
+            "datei": "qr-11.png",
+            "version": 9,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 12,
+            "msKameraJeBild": 156
+          },
+          {
+            "datei": "qr-12.png",
+            "version": 10,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "3 von 8",
+            "msGedruckt": 12,
+            "msKameraJeBild": 158
+          },
+          {
+            "datei": "qr-13.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 156
+          },
+          {
+            "datei": "qr-14.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 157
+          },
+          {
+            "datei": "qr-15.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 6,
+            "msKameraJeBild": 199
+          },
+          {
+            "datei": "qr-16.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 153
+          }
+        ]
+      },
+      "bildstrom": {
+        "spielt": true
+      },
+      "offlinePaket": {
+        "gesteuert": true,
+        "dateien": 80,
+        "vorhanden": 80,
+        "bytes": 866819
+      }
+    },
+    "firefox": {
+      "schritte": [
+        {
+          "name": "QR-Decoder: alle Codes, gedruckt und als Kamerabild",
+          "ok": true,
+          "ms": 28139,
+          "wert": "17 von 17 Codes je zweimal gelesen (Weg: decoder)"
+        },
+        {
+          "name": "QR-Scan in der App (Kamera simuliert)",
+          "ok": true,
+          "ms": 397,
+          "wert": "bestätigt nach 62 ms"
+        },
+        {
+          "name": "Schulgruppe: Beitritt, zwei Aufgaben vor Ort",
+          "ok": true,
+          "ms": 398,
+          "wert": {
+            "testort-nord": 0,
+            "testort-sued": 0
+          }
+        },
+        {
+          "name": "Offline-Paket vollständig im Gerät",
+          "ok": true,
+          "ms": 15,
+          "wert": {
+            "gesteuert": true,
+            "dateien": 80,
+            "vorhanden": 80,
+            "bytes": 866819
+          }
+        },
+        {
+          "name": "Netz weg: neu laden, weiterspielen",
+          "ok": true,
+          "ms": 720,
+          "wert": {
+            "anzeige": "Offline · 4 warten",
+            "server": {
+              "testort-nord": 0,
+              "testort-sued": 0
+            }
+          }
+        },
+        {
+          "name": "Netz zurück: übertragen, ohne Doppelzählung",
+          "ok": true,
+          "ms": 3594,
+          "wert": {
+            "nachher": {
+              "testort-nord": 2,
+              "testort-sued": 1
+            },
+            "zweimal": {
+              "testort-nord": 2,
+              "testort-sued": 1
+            }
+          }
+        }
+      ],
+      "fehler": [],
+      "konsole": [],
+      "version": "159.0",
+      "qr": {
+        "weg": "decoder",
+        "barcodeDetector": false,
+        "zeilen": [
+          {
+            "datei": "qr-00.png",
+            "version": 1,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "1 von 8",
+            "msGedruckt": 22,
+            "msKameraJeBild": 188
+          },
+          {
+            "datei": "qr-01.png",
+            "version": 1,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "1 von 8",
+            "msGedruckt": 2,
+            "msKameraJeBild": 185
+          },
+          {
+            "datei": "qr-02.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 179
+          },
+          {
+            "datei": "qr-03.png",
+            "version": 3,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "2 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 185
+          },
+          {
+            "datei": "qr-04.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 187
+          },
+          {
+            "datei": "qr-05.png",
+            "version": 5,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "3 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 183
+          },
+          {
+            "datei": "qr-06.png",
+            "version": 6,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "6 von 8",
+            "msGedruckt": 7,
+            "msKameraJeBild": 194
+          },
+          {
+            "datei": "qr-07.png",
+            "version": 6,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "6 von 8",
+            "msGedruckt": 8,
+            "msKameraJeBild": 193
+          },
+          {
+            "datei": "qr-08.png",
+            "version": 7,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "2 von 8",
+            "msGedruckt": 8,
+            "msKameraJeBild": 194
+          },
+          {
+            "datei": "qr-09.png",
+            "version": 8,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 9,
+            "msKameraJeBild": 201
+          },
+          {
+            "datei": "qr-10.png",
+            "version": 9,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 13,
+            "msKameraJeBild": 232
+          },
+          {
+            "datei": "qr-11.png",
+            "version": 9,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 11,
+            "msKameraJeBild": 192
+          },
+          {
+            "datei": "qr-12.png",
+            "version": 10,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 13,
+            "msKameraJeBild": 197
+          },
+          {
+            "datei": "qr-13.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 190
+          },
+          {
+            "datei": "qr-14.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 198
+          },
+          {
+            "datei": "qr-15.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 194
+          },
+          {
+            "datei": "qr-16.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 5,
+            "msKameraJeBild": 197
+          }
+        ]
+      },
+      "bildstrom": {
+        "spielt": true
+      },
+      "offlinePaket": {
+        "gesteuert": true,
+        "dateien": 80,
+        "vorhanden": 80,
+        "bytes": 866819
+      }
+    },
+    "webkit": {
+      "schritte": [
+        {
+          "name": "QR-Decoder: alle Codes, gedruckt und als Kamerabild",
+          "ok": true,
+          "ms": 15730,
+          "wert": "17 von 17 Codes je zweimal gelesen (Weg: decoder)"
+        },
+        {
+          "name": "QR-Scan in der App (Kamera simuliert)",
+          "ok": null,
+          "nichtPruefbar": "Bildstrom im video-Element spielt in diesem Browser-Build nicht ab (spielt nicht ab); Kamera-Weg hier nicht prüfbar, Decoder in Schritt 1 geprüft"
+        },
+        {
+          "name": "Schulgruppe: Beitritt, zwei Aufgaben vor Ort",
+          "ok": true,
+          "ms": 1122,
+          "wert": {
+            "testort-nord": 0,
+            "testort-sued": 0
+          }
+        },
+        {
+          "name": "Offline-Paket vollständig im Gerät",
+          "ok": true,
+          "ms": 8,
+          "wert": {
+            "gesteuert": true,
+            "dateien": 80,
+            "vorhanden": 80,
+            "bytes": 866819
+          }
+        },
+        {
+          "name": "Netz weg: neu laden, weiterspielen",
+          "ok": true,
+          "ms": 667,
+          "wert": {
+            "anzeige": "Offline · 4 warten",
+            "server": {
+              "testort-nord": 0,
+              "testort-sued": 0
+            }
+          }
+        },
+        {
+          "name": "Netz zurück: übertragen, ohne Doppelzählung",
+          "ok": true,
+          "ms": 2086,
+          "wert": {
+            "nachher": {
+              "testort-nord": 2,
+              "testort-sued": 1
+            },
+            "zweimal": {
+              "testort-nord": 2,
+              "testort-sued": 1
+            }
+          }
+        }
+      ],
+      "fehler": [],
+      "konsole": [],
+      "version": "27.2",
+      "qr": {
+        "weg": "decoder",
+        "barcodeDetector": false,
+        "zeilen": [
+          {
+            "datei": "qr-00.png",
+            "version": 1,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "1 von 8",
+            "msGedruckt": 31,
+            "msKameraJeBild": 115
+          },
+          {
+            "datei": "qr-01.png",
+            "version": 1,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "1 von 8",
+            "msGedruckt": 1,
+            "msKameraJeBild": 103
+          },
+          {
+            "datei": "qr-02.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 101
+          },
+          {
+            "datei": "qr-03.png",
+            "version": 3,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "2 von 8",
+            "msGedruckt": 2,
+            "msKameraJeBild": 99
+          },
+          {
+            "datei": "qr-04.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 102
+          },
+          {
+            "datei": "qr-05.png",
+            "version": 5,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "3 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 103
+          },
+          {
+            "datei": "qr-06.png",
+            "version": 6,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "6 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 103
+          },
+          {
+            "datei": "qr-07.png",
+            "version": 6,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "6 von 8",
+            "msGedruckt": 4,
+            "msKameraJeBild": 105
+          },
+          {
+            "datei": "qr-08.png",
+            "version": 7,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "2 von 8",
+            "msGedruckt": 6,
+            "msKameraJeBild": 103
+          },
+          {
+            "datei": "qr-09.png",
+            "version": 8,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 6,
+            "msKameraJeBild": 106
+          },
+          {
+            "datei": "qr-10.png",
+            "version": 9,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 6,
+            "msKameraJeBild": 101
+          },
+          {
+            "datei": "qr-11.png",
+            "version": 9,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 7,
+            "msKameraJeBild": 106
+          },
+          {
+            "datei": "qr-12.png",
+            "version": 10,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 7,
+            "msKameraJeBild": 106
+          },
+          {
+            "datei": "qr-13.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 107
+          },
+          {
+            "datei": "qr-14.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "5 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 98
+          },
+          {
+            "datei": "qr-15.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 99
+          },
+          {
+            "datei": "qr-16.png",
+            "version": 4,
+            "gedruckt": true,
+            "kamera": true,
+            "kameraBilder": "4 von 8",
+            "msGedruckt": 3,
+            "msKameraJeBild": 102
+          }
+        ]
+      },
+      "bildstrom": {
+        "spielt": false,
+        "grund": "spielt nicht ab"
+      },
+      "offlinePaket": {
+        "gesteuert": true,
+        "dateien": 80,
+        "vorhanden": 80,
+        "bytes": 866819
+      }
+    }
+  },
+  "zeitpunkt": "2026-12-09T22:30:38.934Z",
+  "zusammenfassung": {
+    "chromium": {
+      "version": "159.0.8154.6",
+      "schritte": "6 von 6",
+      "nichtPruefbar": [],
+      "fehler": 0,
+      "qrWeg": "decoder"
+    },
+    "firefox": {
+      "version": "159.0",
+      "schritte": "6 von 6",
+      "nichtPruefbar": [],
+      "fehler": 0,
+      "qrWeg": "decoder"
+    },
+    "webkit": {
+      "version": "27.2",
+      "schritte": "5 von 5",
+      "nichtPruefbar": [
+        "QR-Scan in der App (Kamera simuliert)"
+      ],
+      "fehler": 0,
+      "qrWeg": "decoder"
+    }
+  }
+}

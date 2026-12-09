@@ -1,0 +1,21 @@
+{
+  "simuliert": true,
+  "hinweis": "Gruppen und Antworten sind simuliert (skriptgesteuert, fester Startwert); Inhalte, Schnittstelle, Datenbank und CSV sind die echten.",
+  "staende": {
+    "W1": {
+      "gruppen": 8,
+      "spiele": 12,
+      "angenommen": 96
+    },
+    "W2": {
+      "gruppen": 8,
+      "spiele": 12,
+      "angenommen": 96
+    }
+  },
+  "csv": {
+    "zeilen": 192,
+    "bytes": 16274
+  },
+  "zeitpunkt": "2026-12-09T22:17:46.471Z"
+}

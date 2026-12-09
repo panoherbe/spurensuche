@@ -25,19 +25,26 @@ und Vorführung auf einer Seite: [panoherbe.com/projekte/spurensuche](https://pa
 
 <sub>Bilder im Format iPad hochkant aus den Prüfläufen vom 16.11.2026; Spielstand und Gruppen simuliert.</sub>
 
+<p align="center"><img src="medien/5-ki-bild.png" width="70%" alt="KI-Bild aus Bausteinen: links das Bild einer Dampflok im Abendrot mit der Marke KI-generiert, rechts der Auftrag an die KI und die Frage zur Reflexion"></p>
+
+<sub>Option KI-Bild: Auftrag aus Bausteinen, Bild mit Kennzeichnung, Auftrag daneben. Ausschnitt aus der Messung vom
+09.12.2026 mit dem Bildmodell auf einer Grafikkarte; Familie simuliert.</sub>
+
 ## Was Sie brauchen, läuft hier schon
 
 Kurz: Jede Zeile läuft heute im Prototyp. Die Zahlen in der rechten Spalte sind gemessen und belegt; die Nutzerinnen
 und Nutzer in den Messungen sind simuliert.
 
-| Sie brauchen | Läuft hier schon | Gemessen vom 15. bis 27.11.2026 |
+| Sie brauchen | Läuft hier schon | Gemessen vom 15.11. bis 09.12.2026 |
 |---|---|---|
 | Orte auf einer Karte, freie Reihenfolge | Sachsen-Karte aus offenen Daten, vier echte Orte, kein Ort gesperrt | – |
 | Kurze Spiele, die sich wiederverwenden lassen | fünf Spielformate, zwölf Aufgaben, ein fester Bauplan für neue Spiele | alle 12 Aufgaben laden im Browser und halten den Bauplan ein, 0 Fehler |
-| Spielen ohne Netz | die ganze App und alle Orte liegen im Gerät; Ergebnisse gehen später hinaus, nichts doppelt | 155 Dateien, 4,9 MB im Gerät (nach der Gestaltung für Kinder am 16.11. neu gemessen; im Messlauf 147 Dateien, 4,7 MB); ohne Netz neu geladen und gespielt; in der Prüfinstanz danach ohne Doppelzählung übertragen |
-| Vor Ort oder im Klassenzimmer | QR-Code, Code vom Schild oder Standort; je Ort eine Fassung für die Schule | QR-Codes von fremder Software (zbar) gelesen: 17 von 17 |
+| Spielen ohne Netz | die ganze App und alle Orte liegen im Gerät; Ergebnisse gehen später hinaus, nichts doppelt | 155 Dateien, 4,9 MB im Gerät (nach der Gestaltung für Kinder am 16.11. neu gemessen; im Messlauf 147 Dateien, 4,7 MB); ohne Netz neu geladen und gespielt; in der Prüfinstanz danach ohne Doppelzählung übertragen; am 09.12. dasselbe in Chromium, Firefox und WebKit (Kern von Safari) |
+| Vor Ort oder im Klassenzimmer | QR-Code, Code vom Schild oder Standort; je Ort eine Fassung für die Schule | QR-Codes von fremder Software (zbar) gelesen: 17 von 17; seit 09.12. liest die App sie selbst, auch wo der Browser keine QR-Erkennung hat: 17 von 17 in Chromium, Firefox und WebKit, gedruckt und als nachgestelltes Kamerabild |
 | Sammeln und ein eigenes Bild | Sammelbuch zeigt, wo es was gibt (kein Zufall); Bild 2048 × 2048 aus den Sammelstücken, mit Reglern | Test: Schule wartet auf die Freigabe, die Ausstellung sieht nur Freigegebenes |
+| Bild mit KI (Option) | Auftrag an die KI nur aus Bausteinen (ein Sammelstück, die Farbstimmung), kein Textfeld; der Auftrag steht neben dem Bild; jedes Bild trägt „KI-generiert“; offenes Bildmodell (FLUX.2 [klein] 4B, Apache-2.0) als eigener, austauschbarer Dienst; nach 30 Sekunden ohne Bild gilt die Collage | auf einer Grafikkarte (RTX 3060): Bild in 4,2 s (Median, Klick bis Bild); 9 Aufträge gleichzeitig plus einer: 7 Bilder, für die übrigen nach 29 s die Collage; ohne Netz die Collage sofort (09.12.2026, simuliert); in der Vorführung 80 vorab erzeugte Beispielbilder |
 | Auswertung für Lehrkräfte | Gruppen, Freigabe, laufende Übersicht, Beobachtungen, Kompetenzraster, PDF-Bericht, Textentwürfe, Löschen | 33 von 33 automatischen Tests bestanden (am 16.11. erneut 33 von 33) |
+| Workshops mit Kindern | Rückmeldung nach jedem Spiel (drei Fragen, ohne Namen), Vorlagen für [Beobachtungsbogen, Ideenkarten und Änderungsbericht](docs/workshop/LIESMICH.md); den Bericht erzeugt ein Werkzeug aus der CSV der App | 192 Rückmeldungen aus zwei Workshop-Ständen über die Schnittstelle der App, als CSV heruntergeladen, daraus der [Beispielbericht](docs/workshop/BEISPIEL-AENDERUNGSBERICHT.md) (09.12.2026, simuliert) |
 | Datenschutz | keine Daten über einzelne Kinder; Familien ohne Konto; Gruppendaten nach zwölf Wochen gelöscht | Test: Name und E-Mail der Schulanmeldung werden nie gespeichert |
 | Barrierefreiheit | Vorlesen, einfache Sprache, Tempo, hoher Kontrast, dunkel, große Schrift | 0 von axe-core 4.10.2 gefundene Verstöße (WCAG 2.1 AA) in 77 Ansichten; nach der Gestaltung für Kinder am 16.11. erneut 77 Ansichten, 0 Verstöße; dazu jedes Spiel nur mit der Tastatur in drei Browsern: 537 Zustände, 0 Verstöße (bis WCAG 2.2 AA) |
 | Schulanmeldung | Standard OpenID Connect; fällt der Dienst aus, läuft die Stunde weiter | gegen Keycloak 26.0 geprüft: 5 von 5 Fällen ([Probelauf](nachweis/2026-11-15/keycloak/keycloak.json)); Ausfall und Schlüsselwechsel im Test |
@@ -49,7 +56,10 @@ und Nutzer in den Messungen sind simuliert.
 Belege: das [Messprotokoll vom 15.11.2026](nachweis/2026-11-15-gesamt/PROTOKOLL.md), die
 [Nachmessung vom 16.11.2026 nach der Gestaltung für Kinder](nachweis/2026-11-16-kinder/LIESMICH.md), die
 [Nachmessung nach den letzten Korrekturen, ebenfalls 16.11.2026](nachweis/2026-11-16-kinder-2/LIESMICH.md)
-und die [Archivprobe mit Bildbeiträgen vom 27.11.2026](nachweis/2026-11-27-archiv/LIESMICH.md).
+die [Archivprobe mit Bildbeiträgen vom 27.11.2026](nachweis/2026-11-27-archiv/LIESMICH.md), vom 09.12.2026 die
+[Browser-Matrix](nachweis/2026-12-09-browser/LIESMICH.md), das [KI-Bild](nachweis/2026-12-09-ki/LIESMICH.md), die
+[Probe zum Änderungsbericht](nachweis/2026-12-09-workshop/LIESMICH.md) und die
+[Nachmessung von Rauchtest und Vorführung](nachweis/2026-12-09-vorfuehrung/LIESMICH.md).
 Simuliert heißt: Ein Programm spielt die Nutzerinnen und Nutzer nach, im Browser oder direkt am Server.
 
 Ein MB sind hier 1.000.000 Byte: Das Paket mit 155 Dateien hat 4.915.380 Byte (letzte Nachmessung), das mit 147
@@ -116,6 +126,8 @@ eigene Illustrationen kommen in einem Projekt dazu.
 - **QR-Code in der App:** nutzt die eingebaute Erkennung des Browsers, wo es sie gibt (Chrome auf Android, ChromeOS
   und macOS), sonst den mitgelieferten Decoder jsQR (Apache-2.0). Im Prüflauf mit nachgestellter Kamera gemessen, nicht
   mit einer echten Kamera auf einem iPad.
+- **KI-Bild:** Die zweite Moderationsstufe (jedes Bild vor der Anzeige automatisch prüfen) ist hier nicht gebaut; die
+  80 Beispielbilder sind von Hand gesichtet. Gemessen auf einer Grafikkarte für Endkunden, nicht auf einem Server.
 - **Prüfungen von außen:** axe-core findet nur einen Teil der Barrierefreiheitsprobleme; ein Audit nach EN 301 549 und
   ein Penetrationstest gehören zu einem Projekt.
 - **Lasttest:** Server und Netz liefen im selben Rechner; Funknetze an Schulen und echte Endgeräte waren nicht Teil der

@@ -1,0 +1,2 @@
+rauchtest=0
+vorfuehrung=0
