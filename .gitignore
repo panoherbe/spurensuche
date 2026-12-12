@@ -6,8 +6,6 @@ nachweis/tmp/
 ._*
 *.log
 .env
-!.env.beispiel
-betrieb/versionen
 # Bildschirmfotos der Probeläufe bleiben lokal (die Bilder für das README kommen aus dem offiziellen Messlauf)
 nachweis/2026-11-15/browser/bilder/
 nachweis/2026-11-15/betrieb/browser/bilder/

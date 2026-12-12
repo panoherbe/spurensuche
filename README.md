@@ -4,7 +4,7 @@
 Netz. Lehrkräfte sehen, wie ihre Gruppen zusammenarbeiten: ohne Noten und ohne Namen. Das läuft heute als Prototyp,
 den Sie in der Vorführung selbst ausprobieren können.**
 
-> **Demo-Version.** Dieses Repository zeigt seit dem 12.12.2026 nur noch Beschreibung, Inhalte, Bilder und
+> **Demo-Version.** Dieses Repository zeigt seit Dezember 2026 nur noch Beschreibung, Inhalte, Bilder und
 > Messprotokolle. Fassungen bis Commit `04707d5` stehen unter AGPL-3.0; ab der Fassung danach sind alle Rechte
 > vorbehalten ([`LICENSE`](LICENSE)). Die volle Anwendung zeige ich in der
 > [Vorführung](https://panoherbe.com/projekte/spurensuche/vorfuehrung/index.html); Vollzugang zum Code für Vergabestellen
@@ -56,12 +56,12 @@ und Nutzer in den Messungen sind simuliert.
 | Schulanmeldung | Standard OpenID Connect; fällt der Dienst aus, läuft die Stunde weiter | gegen Keycloak 26.0 geprüft: 5 von 5 Fällen ([Probelauf](nachweis/2026-11-15/keycloak/keycloak.json)); Ausfall und Schlüsselwechsel im Test |
 | Bilder für die Ausstellung | Freigabe durch die Lehrkraft, offene Schnittstelle, Archiv im offenen Format BagIt | Archiv mit 48 freigegebenen Bildbeiträgen (je 2048 × 2048 mit Vorschau): exportiert, in eine leere Instanz übernommen, dort unter denselben Kennungen Byte für Byte gleich abrufbar, wieder exportiert, alle 195 Prüfsummen gleich; abgelehnte und wartende Bilder nicht im Paket (27.11.2026, simuliert) |
 | Viele Klassen zugleich | ein kleiner Server (2 CPU-Kerne, 2 GB) | 400 simulierte Gruppen gleichzeitig, 45 Minuten: 105.566 Anfragen, 0 Fehler; 95 % der Übertragungen in 2 ms, 99 % in 17 ms; mit 600 Gruppen: 0 Fehler |
-| Betrieb ohne uns | ein Container-Image für die App und die tägliche verschlüsselte Sicherung, ein kleiner Betriebsdienst am Server, Anleitung, Export im offenen Archivformat | frischer Klon → laufende Instanz in 2,3 s (Basis-Image lag vor); Sicherung zurückgespielt: alle 19 Tabellen mit gleicher Prüfsumme |
+| Betrieb ohne uns | ein Container-Image für die App und die tägliche verschlüsselte Sicherung, ein kleiner Betriebsdienst am Server, Anleitung, Export im offenen Archivformat | frischer Klon der vollen Fassung → laufende Instanz in 2,3 s (Basis-Image lag vor); Sicherung zurückgespielt: alle 19 Tabellen mit gleicher Prüfsumme |
 | Betrieb ohne Entwicklerwissen | Betriebsseite mit Ampel (jeder Punkt sagt „Was tun“) und vier Knöpfen: Neu starten, Sicherung zurückspielen, Inhalt tauschen, Letzte Version zurückspielen; Handbuch für den Telefondienst | Knöpfe im Prüflauf gedrückt: wieder erreichbar nach 1,0 s, Sicherung zurückgespielt (Meldung nach 1,1 s), letzte Version zurück in 31,1 s; mit dem Werkzeug am Server: Zurückspielen 12,2 s; eine absichtlich defekte Prüfversion wurde nach 114 s automatisch zurückgenommen (simuliert) |
 
 Belege: das [Messprotokoll vom 15.11.2026](nachweis/2026-11-15-gesamt/PROTOKOLL.md), die
 [Nachmessung vom 16.11.2026 nach der Gestaltung für Kinder](nachweis/2026-11-16-kinder/LIESMICH.md), die
-[Nachmessung nach den letzten Korrekturen, ebenfalls 16.11.2026](nachweis/2026-11-16-kinder-2/LIESMICH.md)
+[Nachmessung nach den letzten Korrekturen, ebenfalls 16.11.2026](nachweis/2026-11-16-kinder-2/LIESMICH.md),
 die [Archivprobe mit Bildbeiträgen vom 27.11.2026](nachweis/2026-11-27-archiv/LIESMICH.md), vom 09.12.2026 die
 [Browser-Matrix](nachweis/2026-12-09-browser/LIESMICH.md), das [KI-Bild](nachweis/2026-12-09-ki/LIESMICH.md), die
 [Probe zum Änderungsbericht](nachweis/2026-12-09-workshop/LIESMICH.md) und die
@@ -85,7 +85,7 @@ Zeit: Selbst ausprobieren, panoherbe.com/projekte/spurensuche.
 | 0:33 | Dafür gibt es ein Sammelstück. | Sterne, das Sammelstück, es klebt sich ins Sammelbuch |
 | 0:46 | Am Ende baut ihr ein Bild. *(klein darunter: Spielstand für den Rundgang vorbereitet.)* | alle Orte geschafft, das Bild aus den Sammelstücken, eine andere Anordnung |
 | 1:00 | Lehrkräfte sehen Gruppen, nie einzelne Kinder. *(klein darunter: Beispielklasse, Gruppen simuliert.)* | die laufende Übersicht der Lehrkraft |
-| 1:07 | Abspann: Selbst ausprobieren. panoherbe.com/projekte/spurensuche. Im Browser, ohne Konto. | darunter: Panagiotis Herbe · Code AGPL-3.0-only · Texte und Zeichnungen CC BY-SA 4.0 · Fotos: Wikimedia Commons, Urheber und Lizenz je Bild im Repository |
+| 1:07 | Abspann: Selbst ausprobieren. panoherbe.com/projekte/spurensuche. Im Browser, ohne Konto. | darunter: Panagiotis Herbe · Code AGPL-3.0-only (Abspann der Aufnahme vom 16.11.2026; gilt für die Fassungen bis `04707d5`, seither alle Rechte vorbehalten) · Texte und Zeichnungen CC BY-SA 4.0 · Fotos: Wikimedia Commons, Urheber und Lizenz je Bild im Repository |
 
 ## Was der Prototyp noch nicht ist
 
@@ -123,12 +123,13 @@ Container-Image für App und Sicherung, ein kleiner Betriebsdienst, alle Daten e
 Installationsanleitung, Betriebshandbuch und Schnittstellen (OpenAPI 3.1) zeige ich Vergabestellen auf Anfrage.
 
 Die Messprotokolle bleiben hier öffentlich unter [`nachweis/`](nachweis/): je Ordner ein `LIESMICH.md` mit Datum,
-Code-Stand und Ergebnis. Pfade zu Code und Werkzeugen darin (etwa `tools/…`, `test/…`) beziehen sich auf die Fassungen
-bis `04707d5`. Die Vorlagen für Workshops mit Kindern stehen in [`docs/workshop/`](docs/workshop/LIESMICH.md).
+Code-Stand und Ergebnis. Pfade außerhalb von `nachweis/` darin (etwa `tools/…`, `test/…`, `spiele/…`) beziehen sich auf die
+Fassungen bis `04707d5`. Die Vorlagen für Workshops mit Kindern stehen in [`docs/workshop/`](docs/workshop/LIESMICH.md).
 
 **Lizenz:** © 2026 Panagiotis Herbe. Programmcode: Fassungen bis Commit `04707d5` GNU AGPL-3.0-only; ab der Fassung
 danach alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Texte, Aufgaben, eigene Zeichnungen und die 80 KI-Beispielbilder
 (erzeugt mit FLUX.2 [klein] 4B, Apache-2.0) in `inhalte/` und `assets/`: CC BY-SA 4.0; Fotos der Orte aus Wikimedia
 Commons unter freien Lizenzen, je Bild in [`inhalte/BILDNACHWEIS.md`](inhalte/BILDNACHWEIS.md); Karte nach Natural Earth
-(gemeinfrei); Schriften Atkinson Hyperlegible Next und Grandstander unter SIL Open Font License 1.1. Auftraggeber
+(gemeinfrei); Schriften Atkinson Hyperlegible Next (in `assets/`) und Grandstander (in der vollen Fassung) unter SIL Open Font
+License 1.1. Auftraggeber
 erhalten im Auftrag die vertraglich vereinbarten Rechte.

@@ -13,9 +13,8 @@ Eigene Werke, ohne Bildgenerator gezeichnet (Panagiotis Herbe):
   vollen Fassung); die Zeichnungen stehen zusätzlich
   unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
 
-Schriften: Atkinson Hyperlegible Next für den Lesetext, SIL Open Font License 1.1 (`assets/spiele/schrift/OFL.txt`,
-`app/schrift/OFL.txt`); Grandstander für Überschriften und Knöpfe, SIL Open Font License 1.1
-(`app/schrift/OFL-Grandstander.txt`).
+Schriften: Atkinson Hyperlegible Next für den Lesetext, SIL Open Font License 1.1 (`assets/spiele/schrift/OFL.txt`); Grandstander für Überschriften und Knöpfe, SIL Open Font
+License 1.1 (Lizenzdatei in der vollen Fassung).
 Stand der Lizenzangaben: 16.11.2026; jede Lizenz verlinkt auf ihren Lizenztext (seit 19.11.2026, ebenso die
 Bildquellen in App und Spielen).
 

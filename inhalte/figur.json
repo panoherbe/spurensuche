@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "beschreibung": "Teile der Spielfigur. Optionen mit freiDurch werden frei, sobald die Gruppe dieses Sammelstück hat (transparent, nie zufällig). Zeichnungen: spiele/figur/teile.js, CC BY-SA 4.0.",
+  "beschreibung": "Teile der Spielfigur. Optionen mit freiDurch werden frei, sobald die Gruppe dieses Sammelstück hat (transparent, nie zufällig). Zeichnungen: in der vollen Fassung als Programmcode, CC BY-SA 4.0.",
   "standard": {
     "haut": "haut-3",
     "frisur": "kurz",
