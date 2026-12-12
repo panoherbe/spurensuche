@@ -1,8 +1,14 @@
 # Spurensuche Sachsen
 
 **Schulklassen und Familien entdecken Orte in Sachsen mit kurzen Spielen, vor Ort oder im Klassenzimmer, auch ohne
-Netz. Lehrkräfte sehen, wie ihre Gruppen zusammenarbeiten: ohne Noten und ohne Namen. Das läuft heute, als offener
-Prototyp, den Sie selbst ausprobieren und prüfen können.**
+Netz. Lehrkräfte sehen, wie ihre Gruppen zusammenarbeiten: ohne Noten und ohne Namen. Das läuft heute als Prototyp,
+den Sie in der Vorführung selbst ausprobieren können.**
+
+> **Demo-Version.** Dieses Repository zeigt seit dem 12.12.2026 nur noch Beschreibung, Inhalte, Bilder und
+> Messprotokolle. Fassungen bis Commit `04707d5` stehen unter AGPL-3.0; ab der Fassung danach sind alle Rechte
+> vorbehalten ([`LICENSE`](LICENSE)). Die volle Anwendung zeige ich in der
+> [Vorführung](https://panoherbe.com/projekte/spurensuche/vorfuehrung/index.html); Vollzugang zum Code für Vergabestellen
+> auf Anfrage.
 
 ![Rundgang durch die Spurensuche in sechs Szenen: die Karte mit den Orten, die Gruppe wählt einen Ort, ein Bildpuzzle im Team, ein Sammelstück als Belohnung, das Bild aus den Sammelstücken, die Übersicht der Lehrkraft; zum Schluss ein Abspann mit Name und Lizenzen](medien/rundgang.gif)
 
@@ -30,12 +36,12 @@ und Vorführung auf einer Seite: [panoherbe.com/projekte/spurensuche](https://pa
 <sub>Option KI-Bild: Auftrag aus Bausteinen, Bild mit Kennzeichnung, Auftrag daneben. Ausschnitt aus der Messung vom
 09.12.2026 mit dem Bildmodell auf einer Grafikkarte; Familie simuliert.</sub>
 
-## Was Sie brauchen, läuft hier schon
+## Was Sie brauchen, läuft schon
 
 Kurz: Jede Zeile läuft heute im Prototyp. Die Zahlen in der rechten Spalte sind gemessen und belegt; die Nutzerinnen
 und Nutzer in den Messungen sind simuliert.
 
-| Sie brauchen | Läuft hier schon | Gemessen vom 15.11. bis 09.12.2026 |
+| Sie brauchen | Läuft im Prototyp | Gemessen vom 15.11. bis 09.12.2026 |
 |---|---|---|
 | Orte auf einer Karte, freie Reihenfolge | Sachsen-Karte aus offenen Daten, vier echte Orte, kein Ort gesperrt | – |
 | Kurze Spiele, die sich wiederverwenden lassen | fünf Spielformate, zwölf Aufgaben, ein fester Bauplan für neue Spiele | alle 12 Aufgaben laden im Browser und halten den Bauplan ein, 0 Fehler |
@@ -66,39 +72,6 @@ Ein MB sind hier 1.000.000 Byte: Das Paket mit 157 Dateien hat 5.201.662 Byte (l
 mit 147 Dateien im Messlauf 4.721.242 Byte. Die Belege und die Info-Seite der App rechnen mit 1.048.576 Byte je MB und
 zeigen deshalb 5,0 und 4,5 MB.
 
-## In zwei Minuten selbst prüfen
-
-Kurz: am schnellsten im Browser, ohne Konto und ohne Installation; wer mag, startet die App mit Docker auf dem eigenen
-Rechner oder lässt die Tests laufen.
-
-1. **Im Browser:** die [Vorführung](https://panoherbe.com/projekte/spurensuche/vorfuehrung/index.html) mit
-   Beispielklasse, ohne Server.
-2. **Auf dem eigenen Rechner** (Linux mit Docker):
-
-   ```bash
-   git clone https://github.com/panoherbe/spurensuche.git && cd spurensuche
-   betrieb/spur einrichten
-   ```
-
-   Dann `http://localhost:8080` öffnen. Das Werkzeug legt die Einstellungsdatei `.env` an, erzeugt alle Schlüssel
-   (der Schlüssel der Verwaltung steht dort unter `SPUR_VERWALTUNG_SCHLUESSEL`), baut und startet. Wie es weitergeht:
-   [`docs/INSTALLATION.md`](docs/INSTALLATION.md).
-3. **Die Tests laufen lassen** (Docker, ohne Installation von Node.js):
-
-   ```bash
-   docker run --rm -v "$PWD":/app -w /app node:24-alpine node --test test/*.test.js
-   ```
-
-## Was Sie heute schon prüfen können
-
-Kurz: Code, Messwerte, Tests und Unterlagen für den Betrieb liegen schon offen.
-
-Den ganzen Quellcode, das Messprotokoll mit allen Zahlen, die Tests und die Unterlagen für den Betrieb: Installation,
-Betriebshandbuch für den Telefondienst, technischer Betrieb, Datenschutz, Anmeldung, Regeln der Auswertung,
-Schnittstelle (OpenAPI), Fehlerkatalog. Die Betriebsseite lässt sich in der Vorführung anklicken
-([betrieb.html](https://panoherbe.com/projekte/spurensuche/vorfuehrung/betrieb.html), Schlüssel `BETRIEB-DEMO`; die
-Werte dort sind nachgebildet).
-
 ## Text des Rundgangs
 
 Kurz: die Sätze im Video zum Nachlesen. Sechs Szenen, je ein Satz, danach der Abspann. Rechts unten steht die ganze
@@ -124,7 +97,7 @@ eigene Illustrationen kommen in einem Projekt dazu.
 - **Schulanmeldung:** gegen einen Testanbieter (Keycloak) geprüft. Die Vorgaben des Betreibers werden im Projekt
   eingebaut.
 - **QR-Code in der App:** nutzt die eingebaute Erkennung des Browsers, wo es sie gibt (Chrome auf Android, ChromeOS
-  und macOS), sonst den mitgelieferten Decoder jsQR (Apache-2.0). Im Prüflauf mit nachgestellter Kamera gemessen, nicht
+  und macOS), sonst einen mitgelieferten QR-Decoder. Im Prüflauf mit nachgestellter Kamera gemessen, nicht
   mit einer echten Kamera auf einem iPad.
 - **KI-Bild:** Die zweite Moderationsstufe (jedes Bild vor der Anzeige automatisch prüfen) ist hier nicht gebaut; die
   80 Beispielbilder sind von Hand gesichtet. Gemessen auf einer Grafikkarte für Endkunden, nicht auf einem Server. Das
@@ -145,42 +118,17 @@ Panagiotis Herbe · kontakt [at] panoherbe.com · [panoherbe.com](https://panohe
 
 ## Für Ihre IT
 
-Kurz: Progressive Web App und ein kleiner Server mit SQLite, beides ohne Fremdbibliotheken (Node.js 24, keine
-npm-Pakete zur Laufzeit); ein Container-Image für App und Sicherung, dazu ein kleiner Betriebsdienst; alle Daten
-exportierbar.
+Kurz: Progressive Web App und ein kleiner Server mit SQLite (Node.js 24, keine npm-Pakete zur Laufzeit), ein
+Container-Image für App und Sicherung, ein kleiner Betriebsdienst, alle Daten exportierbar (BagIt). Code,
+Installationsanleitung, Betriebshandbuch und Schnittstellen (OpenAPI 3.1) zeige ich Vergabestellen auf Anfrage.
 
-- Aufbau: [`docs/ARCHITEKTUR.md`](docs/ARCHITEKTUR.md)
-- Installation und Betrieb: [`docs/INSTALLATION.md`](docs/INSTALLATION.md), [`docs/BETRIEB.md`](docs/BETRIEB.md),
-  [`docs/KONFIGURATION.md`](docs/KONFIGURATION.md), Handbuch für den Telefondienst
-  [`docs/BETRIEBSHANDBUCH.md`](docs/BETRIEBSHANDBUCH.md)
-- Datenschutz und Anmeldung: [`docs/DATENSCHUTZ.md`](docs/DATENSCHUTZ.md), [`docs/ANMELDUNG.md`](docs/ANMELDUNG.md)
-- Auswertung: [`docs/AUSWERTUNG.md`](docs/AUSWERTUNG.md)
-- Schnittstellen: [`docs/openapi.json`](docs/openapi.json) (OpenAPI 3.1),
-  [`docs/SCHNITTSTELLE.md`](docs/SCHNITTSTELLE.md) (Spiele und Inhalte), [`docs/FEHLERKATALOG.md`](docs/FEHLERKATALOG.md)
-- Abhängigkeiten und Lizenzen: [`docs/ABHAENGIGKEITEN.md`](docs/ABHAENGIGKEITEN.md)
-- Tests: `docker run --rm -v "$PWD":/app -w /app node:24-alpine node --test test/*.test.js`; Browser-Prüfläufe,
-  Lasttest und der ganze Messlauf: [`docs/TESTUMGEBUNG.md`](docs/TESTUMGEBUNG.md), `tools/messlauf.sh`
-- Nachweise: [`nachweis/2026-11-27-archiv/`](nachweis/2026-11-27-archiv/LIESMICH.md) (Archivprobe mit 48 freigegebenen
-  Bildbeiträgen, `847e724`: Export, Übernahme in eine leere Instanz, Gegenprobe mit `sha256sum -c`, simuliert),
-  [`nachweis/2026-11-16-kinder-2/`](nachweis/2026-11-16-kinder-2/LIESMICH.md) (letzte Korrekturen an Karte,
-  Vorführung und Sammelbild, `5e1df13`: Tests, Browser-Prüfläufe und Prüflauf der Spiele erneut, 33 von 33,
-  77 Ansichten ohne Verstoß, Spiele 81 von 81 ohne Überlauf, Paket 155 Dateien, Bilder und Rundgang mit Abspann neu),
-  [`nachweis/2026-11-16-kinder/`](nachweis/2026-11-16-kinder/LIESMICH.md) (Gestaltung für Kinder, `1cffbad`:
-  Tests, alle Browser-Prüfläufe des Messlaufs und der Prüflauf der Spiele erneut, 33 von 33, 77 Ansichten ohne Verstoß,
-  Spiele 81 von 81 gelöst und ohne Überlauf, Paket 155 Dateien, Bilder und Rundgang neu),
-  [`nachweis/2026-11-15-gesamt/`](nachweis/2026-11-15-gesamt/) (offizieller Messlauf, Code-Stand: Tag
-  `messlauf-2026-11-15`; spätere Commits änderten Texte, Lizenzangaben und die Bremse gegen das Durchprobieren von
-  Codes, die Tests liefen danach erneut mit 33 von 33), [`nachweis/2026-11-15-gestaltung/`](nachweis/2026-11-15-gestaltung/)
-  (neue Gestaltung mit eigener Schrift, `b34b4bd`: Tests und alle Browser-Prüfläufe des Messlaufs erneut, 33 von 33,
-  77 Ansichten ohne Verstoß, Paket 150 Dateien, Bilder neu),
-  [`nachweis/2026-11-15-konzeptbilder/`](nachweis/2026-11-15-konzeptbilder/) (Nachlauf zweier Bilder),
-  [`nachweis/2026-11-15/`](nachweis/2026-11-15/) (Probeläufe)
+Die Messprotokolle bleiben hier öffentlich unter [`nachweis/`](nachweis/): je Ordner ein `LIESMICH.md` mit Datum,
+Code-Stand und Ergebnis. Pfade zu Code und Werkzeugen darin (etwa `tools/…`, `test/…`) beziehen sich auf die Fassungen
+bis `04707d5`. Die Vorlagen für Workshops mit Kindern stehen in [`docs/workshop/`](docs/workshop/LIESMICH.md).
 
-**Lizenz:** © 2026 Panagiotis Herbe. Programmcode GNU AGPL-3.0-only seit dem ersten Commit ([`LICENSE`](LICENSE));
-Texte, Aufgaben und eigene Zeichnungen CC BY-SA 4.0; Fotos der Orte aus Wikimedia Commons unter freien Lizenzen, je
-Bild in [`inhalte/BILDNACHWEIS.md`](inhalte/BILDNACHWEIS.md); Karte nach Natural Earth (gemeinfrei); Schriften
-Atkinson Hyperlegible Next (Lesetext) und Grandstander (Überschriften und Knöpfe), beide SIL Open Font License 1.1;
-QR-Decoder jsQR 1.4.0 unter Apache-2.0 ([`app/js/fremd/LICENSE-jsQR.txt`](app/js/fremd/LICENSE-jsQR.txt)); die 80
-KI-Beispielbilder in `inhalte/ki-beispiele/` sind mit FLUX.2 [klein] 4B (Apache-2.0) erzeugt und stehen wie die übrigen
-Inhalte unter CC BY-SA 4.0.
-Auftraggeber erhalten im Auftrag die vertraglich vereinbarten Rechte.
+**Lizenz:** © 2026 Panagiotis Herbe. Programmcode: Fassungen bis Commit `04707d5` GNU AGPL-3.0-only; ab der Fassung
+danach alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Texte, Aufgaben, eigene Zeichnungen und die 80 KI-Beispielbilder
+(erzeugt mit FLUX.2 [klein] 4B, Apache-2.0) in `inhalte/` und `assets/`: CC BY-SA 4.0; Fotos der Orte aus Wikimedia
+Commons unter freien Lizenzen, je Bild in [`inhalte/BILDNACHWEIS.md`](inhalte/BILDNACHWEIS.md); Karte nach Natural Earth
+(gemeinfrei); Schriften Atkinson Hyperlegible Next und Grandstander unter SIL Open Font License 1.1. Auftraggeber
+erhalten im Auftrag die vertraglich vereinbarten Rechte.

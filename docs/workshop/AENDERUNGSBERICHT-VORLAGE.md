@@ -2,7 +2,7 @@
 
 Kurz: Der Bericht führt **jede** Rückmeldung eines Workshops mit Entscheidung, Grund, Priorität und Zielstand. Er
 ist spätestens **fünf Werktage** nach dem Workshop fertig; der Auftraggeber gibt ihn frei. Teil A rechnet
-`tools/aenderungsbericht.js` aus den Rückmeldungen der App aus, Teil B und C trägt die Moderation ein.
+das Werkzeug der App (volle Fassung; öffentlich bis Commit `04707d5`) aus den Rückmeldungen aus, oder von Hand aus der CSV; Teil B und C trägt die Moderation ein.
 
 **Workshop:** W__, __.__.____, vor Ort / online  **Stand der App:** ______  **Fokusgruppe:** __ Lernende, __ Lehrkräfte
 **Erstellt:** __.__.____  **Freigegeben vom Auftraggeber:** __.__.____ (Name, Funktion)

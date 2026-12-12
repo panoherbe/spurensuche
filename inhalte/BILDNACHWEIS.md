@@ -7,9 +7,10 @@ ohne Kamera-Metadaten als WebP gespeichert.
 Eigene Werke, ohne Bildgenerator gezeichnet (Panagiotis Herbe):
 
 - Sammelstücke und die Vergleichsbilder in `assets/spiele/vergleich/` (Frauenkirche, Kind, Ziegel): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
-- Spielfigur und Ulla Uhu sind Programmcode (AGPL-3.0-only); die Zeichnungen stehen zusätzlich unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
+- Spielfigur und Ulla Uhu sind als Programmcode gezeichnet (bis Commit `04707d5` unter AGPL-3.0-only öffentlich, danach in der vollen Fassung); die Zeichnungen stehen zusätzlich unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
 - Wappen der Gruppen (Tierköpfe, Wimpel), Stern, Stempel, Konfetti und der Schmuck der Karte (Bäume, Berge, Felsen,
-  Windrose, Weg) in `app/js/zeichnungen.js` sind Programmcode (AGPL-3.0-only); die Zeichnungen stehen zusätzlich
+  Windrose, Weg) sind als Programmcode gezeichnet (bis Commit `04707d5` unter AGPL-3.0-only öffentlich, danach in der
+  vollen Fassung); die Zeichnungen stehen zusätzlich
   unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
 
 Schriften: Atkinson Hyperlegible Next für den Lesetext, SIL Open Font License 1.1 (`assets/spiele/schrift/OFL.txt`,

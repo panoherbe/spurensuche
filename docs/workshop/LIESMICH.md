@@ -22,6 +22,9 @@ Fragen nach jedem Spiel, ohne Namen), aus dem Beobachtungsbogen und von den Idee
 
 ## Vom Workshop zum Bericht
 
+Das Werkzeug gehört zur vollen Fassung der App (öffentlich bis Commit `04707d5`); die Vorlagen hier gelten auch ohne
+es: Teil A lässt sich aus der CSV auch von Hand oder in einer Tabellenkalkulation füllen.
+
 ```
 # Lehrkräfte-Ansicht → Quest → „Rückmeldungen als CSV“ → rueckmeldungen.csv
 node tools/aenderungsbericht.js rueckmeldungen.csv --workshop W2 > AENDERUNGSBERICHT-W2.md
